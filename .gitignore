@@ -1,0 +1,6 @@
+.runtime-cache/
+node_modules/
+.env
+*.log
+work/
+

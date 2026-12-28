@@ -1,0 +1,18 @@
+'use strict';
+(()=>{
+ const pop=document.createElement('div');pop.id='personal-detail-popover';pop.className='personal-detail-popover';pop.setAttribute('popover','manual');pop.setAttribute('role','dialog');pop.setAttribute('aria-label','Detalles del indicador');pop.hidden=true;document.body.append(pop);
+ let card=null,detail=null,anchor=null,pinned=false,timer=null,restoring=false;
+ function cancel(){clearTimeout(timer);}
+ function close(){cancel();const back=pinned?card?.querySelector('[data-personal-detail-open]'):null;if(detail){detail.hidden=true;if(anchor?.parentNode)anchor.replaceWith(detail);}if(pop.hidePopover&&pop.matches(':popover-open'))pop.hidePopover();pop.hidden=true;card=detail=anchor=null;pinned=false;if(back?.isConnected){restoring=true;back.focus({preventScroll:true});restoring=false;}}
+ function position(){if(!card)return;const r=card.getBoundingClientRect(),viewport=document.documentElement.clientWidth,width=Math.min(380,viewport-24),right=r.right+8;pop.style.width=width+'px';const height=Math.min(pop.scrollHeight,innerHeight-24);pop.style.left=Math.max(12,Math.min(viewport-width-12,right+width<=viewport-12?right:r.left))+'px';pop.style.top=Math.max(12,Math.min(innerHeight-height-12,right+width<=viewport-12?r.top:r.bottom+8))+'px';}
+ function show(target,pin=false){cancel();if(card===target){pinned=pinned||pin;if(pin)pop.querySelector('button')?.focus();return;}close();const node=target.querySelector('.personal-card-detail');if(!node)return;card=target;detail=node;pinned=pin;anchor=document.createComment('Detalles del indicador');detail.before(anchor);const head=document.createElement('div');head.className='personal-detail-heading';const title=document.createElement('strong');title.textContent=card.querySelector('h3')?.textContent||'Detalles';const button=document.createElement('button');button.type='button';button.textContent='×';button.setAttribute('aria-label','Cerrar detalles');button.addEventListener('click',close);head.append(title,button);detail.hidden=false;pop.replaceChildren(head,detail);pop.hidden=false;if(pop.showPopover)pop.showPopover();for(const frame of detail.querySelectorAll('[data-personal-lazy-src]'))if(!frame.getAttribute('src'))frame.src=frame.dataset.personalLazySrc;position();if(pin)button.focus();}
+ function later(){cancel();if(!pinned)timer=setTimeout(close,180);}
+ document.addEventListener('pointerover',e=>{if(e.pointerType==='touch'||!matchMedia('(hover: hover)').matches)return;const target=e.target.closest('[data-personal-card]');if(target)show(target);});
+ document.addEventListener('pointerout',e=>{if(card?.contains(e.target)&&!card.contains(e.relatedTarget)&&!pop.contains(e.relatedTarget))later();});
+ pop.addEventListener('pointerenter',cancel);pop.addEventListener('pointerleave',later);
+ document.addEventListener('focusin',e=>{if(restoring)return;const button=e.target.closest('[data-personal-detail-open]');if(button)show(button.closest('[data-personal-card]'));});
+ document.addEventListener('click',e=>{const button=e.target.closest('[data-personal-detail-open]');if(button){show(button.closest('[data-personal-card]'),true);return;}if(card&&!pop.contains(e.target)&&!card.contains(e.target))close();});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
+ document.addEventListener('scroll',e=>{if(card&&!pop.contains(e.target))close();},true);window.addEventListener('resize',close);
+ new MutationObserver(()=>{if(card&&(!card.isConnected||card.hidden))close();}).observe(document.querySelector('#dashboard-view'),{subtree:true,childList:true,attributes:true,attributeFilter:['hidden']});
+})();

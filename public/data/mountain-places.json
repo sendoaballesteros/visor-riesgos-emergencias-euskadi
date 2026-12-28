@@ -1,0 +1,142 @@
+{
+  "source": "© OpenStreetMap contributors · ODbL 1.0",
+  "sourceUrl": "https://www.openstreetmap.org/copyright",
+  "checkedAt": "2026-12-27T09:05:00Z",
+  "items": [
+    {
+      "id": "gorbea",
+      "name": "Gorbeia / Gorbea",
+      "region": "Euskadi",
+      "lat": 43.0339448,
+      "lon": -2.7813683,
+      "elevation": 1482,
+      "osm": "https://www.openstreetmap.org/node/511135960"
+    },
+    {
+      "id": "anboto",
+      "name": "Anboto",
+      "region": "Euskadi",
+      "lat": 43.0879305,
+      "lon": -2.5962445,
+      "elevation": 1330,
+      "osm": "https://www.openstreetmap.org/node/26862484"
+    },
+    {
+      "id": "aizkorri",
+      "name": "Aizkorri · cruz de la cima",
+      "region": "Euskadi",
+      "lat": 42.951335,
+      "lon": -2.3252345,
+      "elevation": 1524,
+      "osm": "https://www.openstreetmap.org/node/5182240730"
+    },
+    {
+      "id": "txindoki",
+      "name": "Larrunarri / Txindoki",
+      "region": "Euskadi",
+      "lat": 43.0227429,
+      "lon": -2.0884285,
+      "elevation": 1341,
+      "osm": "https://www.openstreetmap.org/node/4034337070"
+    },
+    {
+      "id": "san-lorenzo",
+      "name": "San Lorenzo · Valdezcaray",
+      "region": "Sistema Ibérico",
+      "lat": 42.2425821,
+      "lon": -2.9726079,
+      "elevation": 2271.4,
+      "osm": "https://www.openstreetmap.org/node/948486220"
+    },
+    {
+      "id": "tres-mares",
+      "name": "Tres Mares · Alto Campoo",
+      "region": "Cordillera Cantábrica",
+      "lat": 43.0380001,
+      "lon": -4.4041972,
+      "elevation": 2171,
+      "osm": "https://www.openstreetmap.org/node/575830156"
+    },
+    {
+      "id": "toneo",
+      "name": "Toneo · San Isidro",
+      "region": "Cordillera Cantábrica",
+      "lat": 43.0492844,
+      "lon": -5.3903482,
+      "elevation": 2091,
+      "osm": "https://www.openstreetmap.org/node/576347165"
+    },
+    {
+      "id": "ubina",
+      "name": "Peña Ubiña",
+      "region": "Cordillera Cantábrica",
+      "lat": 43.0183339,
+      "lon": -5.9567333,
+      "elevation": 2417,
+      "osm": "https://www.openstreetmap.org/node/1157264807"
+    },
+    {
+      "id": "urriellu",
+      "name": "Picu Urriellu",
+      "region": "Picos de Europa",
+      "lat": 43.200834,
+      "lon": -4.8177018,
+      "elevation": 2518,
+      "osm": "https://www.openstreetmap.org/node/129959999"
+    },
+    {
+      "id": "cerredo",
+      "name": "Torre Cerredo",
+      "region": "Picos de Europa",
+      "lat": 43.1977598,
+      "lon": -4.8528675,
+      "elevation": 2649.23,
+      "osm": "https://www.openstreetmap.org/node/948414574"
+    },
+    {
+      "id": "tres-reyes",
+      "name": "Hiru Erregeen Mahaia / Mesa de los Tres Reyes",
+      "region": "Pirineos",
+      "lat": 42.9193893,
+      "lon": -0.7274923,
+      "elevation": 2446,
+      "osm": "https://www.openstreetmap.org/node/1142984775"
+    },
+    {
+      "id": "aspe",
+      "name": "Aspe",
+      "region": "Pirineos",
+      "lat": 42.7634819,
+      "lon": -0.5657495,
+      "elevation": 2640,
+      "osm": "https://www.openstreetmap.org/node/571121503"
+    },
+    {
+      "id": "perdido",
+      "name": "Monte Perdido",
+      "region": "Pirineos",
+      "lat": 42.6755485,
+      "lon": 0.0343568,
+      "elevation": 3349,
+      "osm": "https://www.openstreetmap.org/node/948790896"
+    },
+    {
+      "id": "balaitous",
+      "name": "Balaitús / Balaïtous",
+      "region": "Pirineos",
+      "lat": 42.8389387,
+      "lon": -0.290257,
+      "elevation": 3146,
+      "osm": "https://www.openstreetmap.org/node/494395635"
+    },
+    {
+      "id": "aneto",
+      "name": "Aneto",
+      "region": "Pirineos",
+      "lat": 42.6311462,
+      "lon": 0.6566507,
+      "elevation": 3404,
+      "osm": "https://www.openstreetmap.org/node/4252339778"
+    }
+  ]
+}

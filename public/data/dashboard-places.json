@@ -1,0 +1,4377 @@
+{
+  "items": [
+    {
+      "id": "town-01-003",
+      "name": "Aramaio",
+      "aliases": [
+        "Aramaio",
+        "Aramaio",
+        "Aramaio",
+        "Limitadua / El Limitado"
+      ],
+      "province": "Araba/Álava",
+      "lat": 43.039957,
+      "lon": -2.644456,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01003"
+    },
+    {
+      "id": "town-48-072",
+      "name": "Otxandio",
+      "aliases": [
+        "Otxandio",
+        "Otxandio",
+        "Otxandio",
+        "Otxandio"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.043982,
+      "lon": -2.664149,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48072"
+    },
+    {
+      "id": "town-48-086",
+      "name": "Sopuerta",
+      "aliases": [
+        "Sopuerta",
+        "Sopuerta",
+        "Sopuerta",
+        "Sopuerta"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.260241,
+      "lon": -3.173396,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48086"
+    },
+    {
+      "id": "town-48-087",
+      "name": "Trucios-Turtzioz",
+      "aliases": [
+        "Trucios-Turtzioz",
+        "Trucios-Turtzioz",
+        "Trucios-Turtzioz",
+        "Trucios-Turtzioz"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.28036,
+      "lon": -3.284676,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48087"
+    },
+    {
+      "id": "town-48-096",
+      "name": "Zalla",
+      "aliases": [
+        "Zalla",
+        "Zalla",
+        "Zalla",
+        "Zalla"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.20457,
+      "lon": -3.146223,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48096"
+    },
+    {
+      "id": "town-48-911",
+      "name": "Ajangiz",
+      "aliases": [
+        "Ajangiz",
+        "Ajangiz",
+        "Ajangiz",
+        "Ajangiz"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.300051,
+      "lon": -2.667117,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48911"
+    },
+    {
+      "id": "town-48-059",
+      "name": "Mañaria",
+      "aliases": [
+        "Mañaria",
+        "Mañaria",
+        "Mañaria",
+        "Mañaria"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.137485,
+      "lon": -2.660792,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48059"
+    },
+    {
+      "id": "town-48-068",
+      "name": "Mundaka",
+      "aliases": [
+        "Mundaka",
+        "Mundaka",
+        "Mundaka",
+        "Mundaka"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.404072,
+      "lon": -2.709205,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48068"
+    },
+    {
+      "id": "town-48-908",
+      "name": "Murueta",
+      "aliases": [
+        "Murueta",
+        "Murueta",
+        "Murueta",
+        "Murueta"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.354463,
+      "lon": -2.684153,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48908"
+    },
+    {
+      "id": "town-48-067",
+      "name": "Muxika",
+      "aliases": [
+        "Muxika",
+        "Muxika",
+        "Muxika",
+        "Muxika"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.258896,
+      "lon": -2.686244,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48067"
+    },
+    {
+      "id": "town-48-909",
+      "name": "Nabarniz",
+      "aliases": [
+        "Nabarniz",
+        "Nabarniz",
+        "Nabarniz",
+        "Nabarniz"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.32298,
+      "lon": -2.584017,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48909"
+    },
+    {
+      "id": "town-48-914",
+      "name": "Arratzu",
+      "aliases": [
+        "Arratzu",
+        "Arratzu",
+        "Arratzu",
+        "Arratzu"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.31241,
+      "lon": -2.633793,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48914"
+    },
+    {
+      "id": "town-48-017",
+      "name": "Bermeo",
+      "aliases": [
+        "Bermeo",
+        "Bermeo",
+        "Bermeo",
+        "Bermeo"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.413159,
+      "lon": -2.754788,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48017"
+    },
+    {
+      "id": "town-48-052",
+      "name": "Larrabetzu",
+      "aliases": [
+        "Larrabetzu",
+        "Larrabetzu",
+        "Larrabetzu",
+        "Larrabetzu"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.267278,
+      "lon": -2.783713,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48052"
+    },
+    {
+      "id": "town-48-054",
+      "name": "Leioa",
+      "aliases": [
+        "Leioa",
+        "Leioa",
+        "Leioa",
+        "Leioa"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.32899,
+      "lon": -2.985987,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48054"
+    },
+    {
+      "id": "town-48-081",
+      "name": "Lezama",
+      "aliases": [
+        "Lezama",
+        "Lezama",
+        "Lezama",
+        "Lezama"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.275892,
+      "lon": -2.829492,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48081"
+    },
+    {
+      "id": "town-48-042",
+      "name": "Gordexola",
+      "aliases": [
+        "Gordexola",
+        "Gordexola",
+        "Gordexola",
+        "Gordexola"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.172759,
+      "lon": -3.080096,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48042"
+    },
+    {
+      "id": "town-48-016",
+      "name": "Berango",
+      "aliases": [
+        "Berango",
+        "Berango",
+        "Berango",
+        "Berango"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.358055,
+      "lon": -2.981416,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48016"
+    },
+    {
+      "id": "bilbao",
+      "name": "Bilbao",
+      "aliases": [
+        "Bilbao",
+        "Bilbao",
+        "Bilbao",
+        "Bilbao"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.263,
+      "lon": -2.935,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48020"
+    },
+    {
+      "id": "town-48-901",
+      "name": "Derio",
+      "aliases": [
+        "Derio",
+        "Derio",
+        "Derio",
+        "Derio"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.305145,
+      "lon": -2.882355,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48901"
+    },
+    {
+      "id": "town-01-002",
+      "name": "Amurrio",
+      "aliases": [
+        "Amurrio",
+        "Amurrio",
+        "Amurrio",
+        "Amurrio"
+      ],
+      "province": "Araba/Álava",
+      "lat": 43.04355,
+      "lon": -2.96447,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01002"
+    },
+    {
+      "id": "town-01-004",
+      "name": "Artziniega",
+      "aliases": [
+        "Artziniega",
+        "Artziniega",
+        "Artziniega",
+        "Artziniega"
+      ],
+      "province": "Araba/Álava",
+      "lat": 43.129662,
+      "lon": -3.141311,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01004"
+    },
+    {
+      "id": "town-01-010",
+      "name": "Ayala / Aiara",
+      "aliases": [
+        "Ayala / Aiara",
+        "Ayala / Aiara",
+        "Ayala / Aiara",
+        "Ayala / Aiara"
+      ],
+      "province": "Araba/Álava",
+      "lat": 43.075329,
+      "lon": -3.07835,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01010"
+    },
+    {
+      "id": "town-01-058",
+      "name": "Legutio",
+      "aliases": [
+        "Legutio",
+        "Legutio",
+        "Legutio",
+        "Legutio"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.98284,
+      "lon": -2.647855,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01058"
+    },
+    {
+      "id": "town-01-036",
+      "name": "Laudio / Llodio",
+      "aliases": [
+        "Laudio / Llodio",
+        "Laudio / Llodio",
+        "Laudio / Llodio",
+        "Laudio / Llodio"
+      ],
+      "province": "Araba/Álava",
+      "lat": 43.145336,
+      "lon": -2.965045,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01036"
+    },
+    {
+      "id": "town-01-042",
+      "name": "Okondo",
+      "aliases": [
+        "Okondo",
+        "Okondo",
+        "Okondo",
+        "Okondo"
+      ],
+      "province": "Araba/Álava",
+      "lat": 43.168232,
+      "lon": -3.017741,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01042"
+    },
+    {
+      "id": "town-01-054",
+      "name": "Urkabustaiz",
+      "aliases": [
+        "Urkabustaiz",
+        "Urkabustaiz",
+        "Urkabustaiz",
+        "Urkabustaiz"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.965894,
+      "lon": -2.920607,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01054"
+    },
+    {
+      "id": "town-01-018",
+      "name": "Zigoitia",
+      "aliases": [
+        "Zigoitia",
+        "Zigoitia",
+        "Zigoitia",
+        "Zigoitia"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.96846,
+      "lon": -2.730633,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01018"
+    },
+    {
+      "id": "town-01-063",
+      "name": "Zuia",
+      "aliases": [
+        "Zuia",
+        "Zuia",
+        "Zuia",
+        "Zuia"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.984408,
+      "lon": -2.83577,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01063"
+    },
+    {
+      "id": "town-01-051",
+      "name": "Agurain / Salvatierra",
+      "aliases": [
+        "Agurain / Salvatierra",
+        "Agurain / Salvatierra",
+        "Agurain / Salvatierra",
+        "Agurain / Salvatierra"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.836218,
+      "lon": -2.386272,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01051"
+    },
+    {
+      "id": "town-01-001",
+      "name": "Alegría-Dulantzi",
+      "aliases": [
+        "Alegría-Dulantzi",
+        "Alegría-Dulantzi",
+        "Alegría-Dulantzi",
+        "Alegría-Dulantzi"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.836681,
+      "lon": -2.503355,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01001"
+    },
+    {
+      "id": "town-01-008",
+      "name": "Arratzua-Ubarrundia",
+      "aliases": [
+        "Arratzua-Ubarrundia",
+        "Arratzua-Ubarrundia",
+        "Arratzua-Ubarrundia",
+        "Arratzua-Ubarrundia"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.924604,
+      "lon": -2.61419,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01008"
+    },
+    {
+      "id": "town-01-009",
+      "name": "Asparrena",
+      "aliases": [
+        "Asparrena",
+        "Asparrena",
+        "Asparrena",
+        "Asparrena"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.882822,
+      "lon": -2.289665,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01009"
+    },
+    {
+      "id": "town-01-501",
+      "name": "Badaiako mankomunitatea / Mancomunidad de Badaia",
+      "aliases": [
+        "Badaiako mankomunitatea / Mancomunidad de Badaia",
+        "Badaiako mankomunitatea / Mancomunidad de Badaia",
+        "Badaiako mankomunitatea / Mancomunidad de Badaia",
+        "Badaiako mankomunitatea / Mancomunidad de Badaia"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.880221,
+      "lon": -2.860472,
+      "type": "territorial-entity",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01501"
+    },
+    {
+      "id": "town-01-013",
+      "name": "Barrundia",
+      "aliases": [
+        "Barrundia",
+        "Barrundia",
+        "Barrundia",
+        "Barrundia"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.911713,
+      "lon": -2.493019,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01013"
+    },
+    {
+      "id": "town-01-021",
+      "name": "Elburgo / Burgelu",
+      "aliases": [
+        "Elburgo / Burgelu",
+        "Elburgo / Burgelu",
+        "Elburgo / Burgelu",
+        "Elburgo / Burgelu"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.845642,
+      "lon": -2.543598,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01021"
+    },
+    {
+      "id": "town-48-050",
+      "name": "Izurtza",
+      "aliases": [
+        "Izurtza",
+        "Izurtza",
+        "Izurtza",
+        "Izurtza"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.153729,
+      "lon": -2.640841,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48050"
+    },
+    {
+      "id": "town-48-095",
+      "name": "Zaldibar",
+      "aliases": [
+        "Zaldibar",
+        "Zaldibar",
+        "Zaldibar",
+        "Zaldibar"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.167216,
+      "lon": -2.526017,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48095"
+    },
+    {
+      "id": "town-48-034",
+      "name": "Ermua",
+      "aliases": [
+        "Ermua",
+        "Ermua",
+        "Ermua",
+        "Ermua"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.186642,
+      "lon": -2.502607,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48034"
+    },
+    {
+      "id": "town-48-058",
+      "name": "Mallabia",
+      "aliases": [
+        "Mallabia",
+        "Mallabia",
+        "Mallabia",
+        "Mallabia"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.205922,
+      "lon": -2.539386,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48058"
+    },
+    {
+      "id": "town-48-092",
+      "name": "Bedia",
+      "aliases": [
+        "Bedia",
+        "Bedia",
+        "Bedia",
+        "Bedia"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.198652,
+      "lon": -2.817471,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48092"
+    },
+    {
+      "id": "town-48-055",
+      "name": "Lemoa",
+      "aliases": [
+        "Lemoa",
+        "Lemoa",
+        "Lemoa",
+        "Lemoa"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.208759,
+      "lon": -2.774116,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48055"
+    },
+    {
+      "id": "town-48-008",
+      "name": "Artzentales",
+      "aliases": [
+        "Artzentales",
+        "Artzentales",
+        "Artzentales",
+        "Artzentales"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.237557,
+      "lon": -3.233868,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48008"
+    },
+    {
+      "id": "town-48-090",
+      "name": "Balmaseda",
+      "aliases": [
+        "Balmaseda",
+        "Balmaseda",
+        "Balmaseda",
+        "Balmaseda"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.1945,
+      "lon": -3.210671,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48090"
+    },
+    {
+      "id": "town-48-037",
+      "name": "Galdames",
+      "aliases": [
+        "Galdames",
+        "Galdames",
+        "Galdames",
+        "Galdames"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.262489,
+      "lon": -3.098959,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48037"
+    },
+    {
+      "id": "town-48-902",
+      "name": "Erandio",
+      "aliases": [
+        "Erandio",
+        "Erandio",
+        "Erandio",
+        "Erandio"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.317564,
+      "lon": -2.955984,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48902"
+    },
+    {
+      "id": "town-48-029",
+      "name": "Etxebarri",
+      "aliases": [
+        "Etxebarri",
+        "Etxebarri",
+        "Etxebarri",
+        "Etxebarri"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.251864,
+      "lon": -2.885182,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48029"
+    },
+    {
+      "id": "town-48-044",
+      "name": "Getxo",
+      "aliases": [
+        "Getxo",
+        "Getxo",
+        "Getxo",
+        "Getxo"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.355496,
+      "lon": -3.009521,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48044"
+    },
+    {
+      "id": "town-48-903",
+      "name": "Loiu",
+      "aliases": [
+        "Loiu",
+        "Loiu",
+        "Loiu",
+        "Loiu"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.316657,
+      "lon": -2.915071,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48903"
+    },
+    {
+      "id": "town-48-071",
+      "name": "Muskiz",
+      "aliases": [
+        "Muskiz",
+        "Muskiz",
+        "Muskiz",
+        "Muskiz"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.325327,
+      "lon": -3.129765,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48071"
+    },
+    {
+      "id": "town-48-083",
+      "name": "Ortuella",
+      "aliases": [
+        "Ortuella",
+        "Ortuella",
+        "Ortuella",
+        "Ortuella"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.302368,
+      "lon": -3.057516,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48083"
+    },
+    {
+      "id": "town-48-078",
+      "name": "Portugalete",
+      "aliases": [
+        "Portugalete",
+        "Portugalete",
+        "Portugalete",
+        "Portugalete"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.320624,
+      "lon": -3.020331,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48078"
+    },
+    {
+      "id": "town-48-082",
+      "name": "Santurtzi",
+      "aliases": [
+        "Santurtzi",
+        "Santurtzi",
+        "Santurtzi",
+        "Santurtzi"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.333967,
+      "lon": -3.048564,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48082"
+    },
+    {
+      "id": "town-48-084",
+      "name": "Sestao",
+      "aliases": [
+        "Sestao",
+        "Sestao",
+        "Sestao",
+        "Sestao"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.309635,
+      "lon": -3.00694,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48084"
+    },
+    {
+      "id": "town-48-904",
+      "name": "Sondika",
+      "aliases": [
+        "Sondika",
+        "Sondika",
+        "Sondika",
+        "Sondika"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.290174,
+      "lon": -2.929545,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48904"
+    },
+    {
+      "id": "town-48-045",
+      "name": "Güeñes",
+      "aliases": [
+        "Güeñes",
+        "Güeñes",
+        "Güeñes",
+        "Güeñes"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.217324,
+      "lon": -3.059661,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48045"
+    },
+    {
+      "id": "town-48-022",
+      "name": "Karrantza Harana / Valle de Carranza",
+      "aliases": [
+        "Karrantza Harana / Valle de Carranza",
+        "Karrantza Harana / Valle de Carranza",
+        "Karrantza Harana / Valle de Carranza",
+        "Karrantza Harana / Valle de Carranza"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.209014,
+      "lon": -3.365047,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48022"
+    },
+    {
+      "id": "town-48-051",
+      "name": "Lanestosa",
+      "aliases": [
+        "Lanestosa",
+        "Lanestosa",
+        "Lanestosa",
+        "Lanestosa"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.221169,
+      "lon": -3.439148,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48051"
+    },
+    {
+      "id": "town-01-019",
+      "name": "Kripan",
+      "aliases": [
+        "Kripan",
+        "Kripan",
+        "Kripan",
+        "Kripan"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.591666,
+      "lon": -2.516079,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01019"
+    },
+    {
+      "id": "town-01-028",
+      "name": "Labastida / Bastida",
+      "aliases": [
+        "Labastida / Bastida",
+        "Labastida / Bastida",
+        "Labastida / Bastida",
+        "Labastida / Bastida"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.605551,
+      "lon": -2.808633,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01028"
+    },
+    {
+      "id": "town-01-031",
+      "name": "Laguardia",
+      "aliases": [
+        "Laguardia",
+        "Laguardia",
+        "Laguardia",
+        "Laguardia"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.551961,
+      "lon": -2.579092,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01031"
+    },
+    {
+      "id": "town-01-032",
+      "name": "Lanciego / Lantziego",
+      "aliases": [
+        "Lanciego / Lantziego",
+        "Lanciego / Lantziego",
+        "Lanciego / Lantziego",
+        "Lanciego / Lantziego"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.543866,
+      "lon": -2.499884,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01032"
+    },
+    {
+      "id": "town-01-033",
+      "name": "Lapuebla de Labarca",
+      "aliases": [
+        "Lapuebla de Labarca",
+        "Lapuebla de Labarca",
+        "Lapuebla de Labarca",
+        "Lapuebla de Labarca"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.494702,
+      "lon": -2.575319,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01033"
+    },
+    {
+      "id": "town-48-079",
+      "name": "Errigoiti",
+      "aliases": [
+        "Errigoiti",
+        "Errigoiti",
+        "Errigoiti",
+        "Errigoiti"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.328119,
+      "lon": -2.729795,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48079"
+    },
+    {
+      "id": "town-48-906",
+      "name": "Forua",
+      "aliases": [
+        "Forua",
+        "Forua",
+        "Forua",
+        "Forua"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.336081,
+      "lon": -2.68699,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48906"
+    },
+    {
+      "id": "town-48-041",
+      "name": "Gautegiz Arteaga",
+      "aliases": [
+        "Gautegiz Arteaga",
+        "Gautegiz Arteaga",
+        "Gautegiz Arteaga",
+        "Gautegiz Arteaga"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.366701,
+      "lon": -2.657457,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48041"
+    },
+    {
+      "id": "town-48-046",
+      "name": "Gernika-Lumo",
+      "aliases": [
+        "Gernika-Lumo",
+        "Gernika-Lumo",
+        "Gernika-Lumo",
+        "Gernika-Lumo"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.312453,
+      "lon": -2.692068,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48046"
+    },
+    {
+      "id": "town-48-048",
+      "name": "Ibarrangelu",
+      "aliases": [
+        "Ibarrangelu",
+        "Ibarrangelu",
+        "Ibarrangelu",
+        "Ibarrangelu"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.392517,
+      "lon": -2.651199,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48048"
+    },
+    {
+      "id": "town-48-907",
+      "name": "Kortezubi",
+      "aliases": [
+        "Kortezubi",
+        "Kortezubi",
+        "Kortezubi",
+        "Kortezubi"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.332826,
+      "lon": -2.63778,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48907"
+    },
+    {
+      "id": "town-48-062",
+      "name": "Mendata",
+      "aliases": [
+        "Mendata",
+        "Mendata",
+        "Mendata",
+        "Mendata"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.277776,
+      "lon": -2.635706,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48062"
+    },
+    {
+      "id": "town-48-066",
+      "name": "Morga",
+      "aliases": [
+        "Morga",
+        "Morga",
+        "Morga",
+        "Morga"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.300842,
+      "lon": -2.760064,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48066"
+    },
+    {
+      "id": "town-20-024",
+      "name": "Bidania-Goiatz",
+      "aliases": [
+        "Bidania-Goiatz",
+        "Bidania-Goiatz",
+        "Bidania-Goiatz",
+        "Bidania-Goiatz"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.137821,
+      "lon": -2.163388,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20024"
+    },
+    {
+      "id": "town-20-031",
+      "name": "Elduain",
+      "aliases": [
+        "Elduain",
+        "Elduain",
+        "Elduain",
+        "Elduain"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.140712,
+      "lon": -2.000488,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20031"
+    },
+    {
+      "id": "town-20-907",
+      "name": "Gaztelu",
+      "aliases": [
+        "Gaztelu",
+        "Gaztelu",
+        "Gaztelu",
+        "Gaztelu"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.116579,
+      "lon": -2.022278,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20907"
+    },
+    {
+      "id": "town-20-041",
+      "name": "Hernialde",
+      "aliases": [
+        "Hernialde",
+        "Hernialde",
+        "Hernialde",
+        "Hernialde"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.154467,
+      "lon": -2.085025,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20041"
+    },
+    {
+      "id": "town-01-034",
+      "name": "Leza",
+      "aliases": [
+        "Leza",
+        "Leza",
+        "Leza",
+        "Leza"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.566068,
+      "lon": -2.633635,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01034"
+    },
+    {
+      "id": "town-01-039",
+      "name": "Moreda de Álava / Moreda Araba",
+      "aliases": [
+        "Moreda de Álava / Moreda Araba",
+        "Moreda de Álava / Moreda Araba",
+        "Moreda de Álava / Moreda Araba",
+        "Moreda de Álava / Moreda Araba"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.524572,
+      "lon": -2.40811,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01039"
+    },
+    {
+      "id": "town-01-041",
+      "name": "Navaridas",
+      "aliases": [
+        "Navaridas",
+        "Navaridas",
+        "Navaridas",
+        "Navaridas"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.545171,
+      "lon": -2.624532,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01041"
+    },
+    {
+      "id": "town-01-043",
+      "name": "Oyón-Oion",
+      "aliases": [
+        "Oyón-Oion",
+        "Oyón-Oion",
+        "Oyón-Oion",
+        "Oyón-Oion"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.544678,
+      "lon": -2.432789,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01043"
+    },
+    {
+      "id": "town-01-052",
+      "name": "Samaniego",
+      "aliases": [
+        "Samaniego",
+        "Samaniego",
+        "Samaniego",
+        "Samaniego"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.569853,
+      "lon": -2.680179,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01052"
+    },
+    {
+      "id": "town-01-057",
+      "name": "Villabuena de Álava / Eskuernaga",
+      "aliases": [
+        "Villabuena de Álava / Eskuernaga",
+        "Villabuena de Álava / Eskuernaga",
+        "Villabuena de Álava / Eskuernaga",
+        "Villabuena de Álava / Eskuernaga"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.546724,
+      "lon": -2.664435,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01057"
+    },
+    {
+      "id": "town-01-060",
+      "name": "Yécora / Iekora",
+      "aliases": [
+        "Yécora / Iekora",
+        "Yécora / Iekora",
+        "Yécora / Iekora",
+        "Yécora / Iekora"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.569303,
+      "lon": -2.470064,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01060"
+    },
+    {
+      "id": "town-01-049",
+      "name": "Añana",
+      "aliases": [
+        "Añana",
+        "Añana",
+        "Añana",
+        "Añana"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.81366,
+      "lon": -2.991673,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01049"
+    },
+    {
+      "id": "town-01-006",
+      "name": "Armiñón",
+      "aliases": [
+        "Armiñón",
+        "Armiñón",
+        "Armiñón",
+        "Armiñón"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.720022,
+      "lon": -2.868718,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01006"
+    },
+    {
+      "id": "town-01-014",
+      "name": "Berantevilla",
+      "aliases": [
+        "Berantevilla",
+        "Berantevilla",
+        "Berantevilla",
+        "Berantevilla"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.689835,
+      "lon": -2.831316,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01014"
+    },
+    {
+      "id": "town-01-046",
+      "name": "Erriberagoitia / Ribera Alta",
+      "aliases": [
+        "Erriberagoitia / Ribera Alta",
+        "Erriberagoitia / Ribera Alta",
+        "Erriberagoitia / Ribera Alta",
+        "Erriberagoitia / Ribera Alta"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.803297,
+      "lon": -2.922288,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01046"
+    },
+    {
+      "id": "town-01-020",
+      "name": "Kuartango",
+      "aliases": [
+        "Kuartango",
+        "Kuartango",
+        "Kuartango",
+        "Kuartango"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.895638,
+      "lon": -2.93531,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01020"
+    },
+    {
+      "id": "town-01-902",
+      "name": "Lantarón",
+      "aliases": [
+        "Lantarón",
+        "Lantarón",
+        "Lantarón",
+        "Lantarón"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.751938,
+      "lon": -2.994036,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01902"
+    },
+    {
+      "id": "town-01-047",
+      "name": "Ribera Baja / Erribera Beitia",
+      "aliases": [
+        "Ribera Baja / Erribera Beitia",
+        "Ribera Baja / Erribera Beitia",
+        "Ribera Baja / Erribera Beitia",
+        "Ribera Baja / Erribera Beitia"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.724747,
+      "lon": -2.902531,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01047"
+    },
+    {
+      "id": "town-01-055",
+      "name": "Valdegovía / Gaubea",
+      "aliases": [
+        "Valdegovía / Gaubea",
+        "Valdegovía / Gaubea",
+        "Valdegovía / Gaubea",
+        "Valdegovía / Gaubea"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.874101,
+      "lon": -3.272308,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01055"
+    },
+    {
+      "id": "town-01-062",
+      "name": "Zambrana",
+      "aliases": [
+        "Zambrana",
+        "Zambrana",
+        "Zambrana",
+        "Zambrana"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.657088,
+      "lon": -2.824096,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01062"
+    },
+    {
+      "id": "town-48-088",
+      "name": "Ubide",
+      "aliases": [
+        "Ubide",
+        "Ubide",
+        "Ubide",
+        "Ubide"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.03023,
+      "lon": -2.690883,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48088"
+    },
+    {
+      "id": "town-48-009",
+      "name": "Arrankudiaga-Zollo",
+      "aliases": [
+        "Arrankudiaga-Zollo",
+        "Arrankudiaga-Zollo",
+        "Arrankudiaga-Zollo",
+        "Arrankudiaga-Zollo"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.178709,
+      "lon": -2.939496,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48009"
+    },
+    {
+      "id": "town-48-065",
+      "name": "Ugao-Miraballes",
+      "aliases": [
+        "Ugao-Miraballes",
+        "Ugao-Miraballes",
+        "Ugao-Miraballes",
+        "Ugao-Miraballes"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.182523,
+      "lon": -2.904125,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48065"
+    },
+    {
+      "id": "town-48-025",
+      "name": "Zeberio",
+      "aliases": [
+        "Zeberio",
+        "Zeberio",
+        "Zeberio",
+        "Zeberio"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.151055,
+      "lon": -2.855183,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48025"
+    },
+    {
+      "id": "town-48-021",
+      "name": "Busturia",
+      "aliases": [
+        "Busturia",
+        "Busturia",
+        "Busturia",
+        "Busturia"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.371797,
+      "lon": -2.718351,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48021"
+    },
+    {
+      "id": "town-48-028",
+      "name": "Ea",
+      "aliases": [
+        "Ea",
+        "Ea",
+        "Ea",
+        "Ea"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.377686,
+      "lon": -2.589957,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48028"
+    },
+    {
+      "id": "town-48-031",
+      "name": "Elantxobe",
+      "aliases": [
+        "Elantxobe",
+        "Elantxobe",
+        "Elantxobe",
+        "Elantxobe"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.403422,
+      "lon": -2.6398,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48031"
+    },
+    {
+      "id": "town-48-033",
+      "name": "Ereño",
+      "aliases": [
+        "Ereño",
+        "Ereño",
+        "Ereño",
+        "Ereño"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.351088,
+      "lon": -2.610864,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48033"
+    },
+    {
+      "id": "town-48-076",
+      "name": "Sukarrieta",
+      "aliases": [
+        "Sukarrieta",
+        "Sukarrieta",
+        "Sukarrieta",
+        "Sukarrieta"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.393297,
+      "lon": -2.705688,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48076"
+    },
+    {
+      "id": "town-48-002",
+      "name": "Abanto y Ciérvana-Abanto Zierbena",
+      "aliases": [
+        "Abanto y Ciérvana-Abanto Zierbena",
+        "Abanto y Ciérvana-Abanto Zierbena",
+        "Abanto y Ciérvana-Abanto Zierbena",
+        "Abanto y Ciérvana-Abanto Zierbena"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.308662,
+      "lon": -3.088907,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48002"
+    },
+    {
+      "id": "town-48-912",
+      "name": "Alonsotegi",
+      "aliases": [
+        "Alonsotegi",
+        "Alonsotegi",
+        "Alonsotegi",
+        "Alonsotegi"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.228021,
+      "lon": -2.986833,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48912"
+    },
+    {
+      "id": "town-48-011",
+      "name": "Arrigorriaga",
+      "aliases": [
+        "Arrigorriaga",
+        "Arrigorriaga",
+        "Arrigorriaga",
+        "Arrigorriaga"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.208545,
+      "lon": -2.912888,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48011"
+    },
+    {
+      "id": "town-48-013",
+      "name": "Barakaldo",
+      "aliases": [
+        "Barakaldo",
+        "Barakaldo",
+        "Barakaldo",
+        "Barakaldo"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.272745,
+      "lon": -3.003365,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48013"
+    },
+    {
+      "id": "town-48-015",
+      "name": "Basauri",
+      "aliases": [
+        "Basauri",
+        "Basauri",
+        "Basauri",
+        "Basauri"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.231271,
+      "lon": -2.887959,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48015"
+    },
+    {
+      "id": "town-01-901",
+      "name": "Iruña Oka / Iruña de Oca",
+      "aliases": [
+        "Iruña Oka / Iruña de Oca",
+        "Iruña Oka / Iruña de Oca",
+        "Iruña Oka / Iruña de Oca",
+        "Iruña Oka / Iruña de Oca"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.826452,
+      "lon": -2.819424,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01901"
+    },
+    {
+      "id": "town-01-027",
+      "name": "Iruraiz-Gauna",
+      "aliases": [
+        "Iruraiz-Gauna",
+        "Iruraiz-Gauna",
+        "Iruraiz-Gauna",
+        "Iruraiz-Gauna"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.858441,
+      "lon": -2.489229,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01027"
+    },
+    {
+      "id": "town-01-053",
+      "name": "San Millán / Donemiliaga",
+      "aliases": [
+        "San Millán / Donemiliaga",
+        "San Millán / Donemiliaga",
+        "San Millán / Donemiliaga",
+        "San Millán / Donemiliaga"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.867024,
+      "lon": -2.35134,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01053"
+    },
+    {
+      "id": "vitoria",
+      "name": "Vitoria-Gasteiz",
+      "aliases": [
+        "Vitoria-Gasteiz",
+        "Vitoria-Gasteiz",
+        "Vitoria-Gasteiz",
+        "Vitoria-Gasteiz"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.85,
+      "lon": -2.672,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01059"
+    },
+    {
+      "id": "town-01-061",
+      "name": "Zalduondo",
+      "aliases": [
+        "Zalduondo",
+        "Zalduondo",
+        "Zalduondo",
+        "Zalduondo"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.885626,
+      "lon": -2.347254,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01061"
+    },
+    {
+      "id": "town-01-037",
+      "name": "Arraia-Maeztu",
+      "aliases": [
+        "Arraia-Maeztu",
+        "Arraia-Maeztu",
+        "Arraia-Maeztu",
+        "Arraia-Maeztu"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.749061,
+      "lon": -2.44516,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01037"
+    },
+    {
+      "id": "town-01-016",
+      "name": "Bernedo",
+      "aliases": [
+        "Bernedo",
+        "Bernedo",
+        "Bernedo",
+        "Bernedo"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.693761,
+      "lon": -2.523529,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01016"
+    },
+    {
+      "id": "town-01-017",
+      "name": "Campezo / Kanpezu",
+      "aliases": [
+        "Campezo / Kanpezu",
+        "Campezo / Kanpezu",
+        "Campezo / Kanpezu",
+        "Campezo / Kanpezu"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.686693,
+      "lon": -2.36082,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01017"
+    },
+    {
+      "id": "town-01-503",
+      "name": "Entzia-Iturrieta",
+      "aliases": [
+        "Entzia-Iturrieta",
+        "Entzia-Iturrieta",
+        "Entzia-Iturrieta",
+        "Entzia-Iturrieta"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.809944,
+      "lon": -2.304534,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01503"
+    },
+    {
+      "id": "town-01-056",
+      "name": "Harana / Valle de Arana",
+      "aliases": [
+        "Harana / Valle de Arana",
+        "Harana / Valle de Arana",
+        "Harana / Valle de Arana",
+        "Harana / Valle de Arana"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.75727,
+      "lon": -2.318347,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01056"
+    },
+    {
+      "id": "town-01-030",
+      "name": "Lagrán",
+      "aliases": [
+        "Lagrán",
+        "Lagrán",
+        "Lagrán",
+        "Lagrán"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.62134,
+      "lon": -2.608234,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01030"
+    },
+    {
+      "id": "town-01-044",
+      "name": "Peñacerrada-Urizaharra",
+      "aliases": [
+        "Peñacerrada-Urizaharra",
+        "Peñacerrada-Urizaharra",
+        "Peñacerrada-Urizaharra",
+        "Peñacerrada-Urizaharra"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.638208,
+      "lon": -2.700289,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01044"
+    },
+    {
+      "id": "town-01-011",
+      "name": "Baños de Ebro / Mañueta",
+      "aliases": [
+        "Baños de Ebro / Mañueta",
+        "Baños de Ebro / Mañueta",
+        "Baños de Ebro / Mañueta",
+        "Baños de Ebro / Mañueta"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.53029,
+      "lon": -2.679144,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01011"
+    },
+    {
+      "id": "town-01-022",
+      "name": "Elciego",
+      "aliases": [
+        "Elciego",
+        "Elciego",
+        "Elciego",
+        "Elciego"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.515072,
+      "lon": -2.618277,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01022"
+    },
+    {
+      "id": "town-01-023",
+      "name": "Elvillar / Bilar",
+      "aliases": [
+        "Elvillar / Bilar",
+        "Elvillar / Bilar",
+        "Elvillar / Bilar",
+        "Elvillar / Bilar"
+      ],
+      "province": "Araba/Álava",
+      "lat": 42.570497,
+      "lon": -2.544915,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "01023"
+    },
+    {
+      "id": "town-48-080",
+      "name": "Valle de Trápaga-Trapagaran",
+      "aliases": [
+        "Valle de Trápaga-Trapagaran",
+        "Valle de Trápaga-Trapagaran",
+        "Valle de Trápaga-Trapagaran",
+        "Valle de Trápaga-Trapagaran"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.289581,
+      "lon": -3.037014,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48080"
+    },
+    {
+      "id": "town-48-905",
+      "name": "Zamudio",
+      "aliases": [
+        "Zamudio",
+        "Zamudio",
+        "Zamudio",
+        "Zamudio"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.287748,
+      "lon": -2.866674,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48905"
+    },
+    {
+      "id": "town-20-060",
+      "name": "Orexa",
+      "aliases": [
+        "Orexa",
+        "Orexa",
+        "Orexa",
+        "Orexa"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.093881,
+      "lon": -2.011392,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20060"
+    },
+    {
+      "id": "town-20-071",
+      "name": "Tolosa",
+      "aliases": [
+        "Tolosa",
+        "Tolosa",
+        "Tolosa",
+        "Tolosa"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.128176,
+      "lon": -2.099544,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20071"
+    },
+    {
+      "id": "town-20-075",
+      "name": "Villabona",
+      "aliases": [
+        "Villabona",
+        "Villabona",
+        "Villabona",
+        "Villabona"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.180191,
+      "lon": -2.030663,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20075"
+    },
+    {
+      "id": "town-20-028",
+      "name": "Zizurkil",
+      "aliases": [
+        "Zizurkil",
+        "Zizurkil",
+        "Zizurkil",
+        "Zizurkil"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.226341,
+      "lon": -2.106043,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20028"
+    },
+    {
+      "id": "town-20-016",
+      "name": "Aia",
+      "aliases": [
+        "Aia",
+        "Aia",
+        "Aia",
+        "Aia"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.24332,
+      "lon": -2.149921,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20016"
+    },
+    {
+      "id": "town-20-003",
+      "name": "Aizarnazabal",
+      "aliases": [
+        "Aizarnazabal",
+        "Aizarnazabal",
+        "Aizarnazabal",
+        "Aizarnazabal"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.264122,
+      "lon": -2.23289,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20003"
+    },
+    {
+      "id": "town-20-017",
+      "name": "Azkoitia",
+      "aliases": [
+        "Azkoitia",
+        "Azkoitia",
+        "Azkoitia",
+        "Azkoitia"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.17448,
+      "lon": -2.329109,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20017"
+    },
+    {
+      "id": "town-20-018",
+      "name": "Azpeitia",
+      "aliases": [
+        "Azpeitia",
+        "Azpeitia",
+        "Azpeitia",
+        "Azpeitia"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.162621,
+      "lon": -2.259645,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20018"
+    },
+    {
+      "id": "town-20-020",
+      "name": "Beizama",
+      "aliases": [
+        "Beizama",
+        "Beizama",
+        "Beizama",
+        "Beizama"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.134191,
+      "lon": -2.200113,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20020"
+    },
+    {
+      "id": "town-20-066",
+      "name": "Errezil",
+      "aliases": [
+        "Errezil",
+        "Errezil",
+        "Errezil",
+        "Errezil"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.176695,
+      "lon": -2.185338,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20066"
+    },
+    {
+      "id": "town-20-039",
+      "name": "Getaria",
+      "aliases": [
+        "Getaria",
+        "Getaria",
+        "Getaria",
+        "Getaria"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.294022,
+      "lon": -2.214136,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20039"
+    },
+    {
+      "id": "town-20-007",
+      "name": "Altzo",
+      "aliases": [
+        "Altzo",
+        "Altzo",
+        "Altzo",
+        "Altzo"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.100072,
+      "lon": -2.083905,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20007"
+    },
+    {
+      "id": "town-20-008",
+      "name": "Amezketa",
+      "aliases": [
+        "Amezketa",
+        "Amezketa",
+        "Amezketa",
+        "Amezketa"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.048521,
+      "lon": -2.071631,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20008"
+    },
+    {
+      "id": "town-20-010",
+      "name": "Anoeta",
+      "aliases": [
+        "Anoeta",
+        "Anoeta",
+        "Anoeta",
+        "Anoeta"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.161467,
+      "lon": -2.070695,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20010"
+    },
+    {
+      "id": "town-20-014",
+      "name": "Asteasu",
+      "aliases": [
+        "Asteasu",
+        "Asteasu",
+        "Asteasu",
+        "Asteasu"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.203913,
+      "lon": -2.115311,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20014"
+    },
+    {
+      "id": "town-20-904",
+      "name": "Baliarrain",
+      "aliases": [
+        "Baliarrain",
+        "Baliarrain",
+        "Baliarrain",
+        "Baliarrain"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.069306,
+      "lon": -2.129235,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20904"
+    },
+    {
+      "id": "town-20-021",
+      "name": "Belauntza",
+      "aliases": [
+        "Belauntza",
+        "Belauntza",
+        "Belauntza",
+        "Belauntza"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.135283,
+      "lon": -2.050705,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20021"
+    },
+    {
+      "id": "town-20-022",
+      "name": "Berastegi",
+      "aliases": [
+        "Berastegi",
+        "Berastegi",
+        "Berastegi",
+        "Berastegi"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.128413,
+      "lon": -1.95618,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20022"
+    },
+    {
+      "id": "town-20-023",
+      "name": "Berrobi",
+      "aliases": [
+        "Berrobi",
+        "Berrobi",
+        "Berrobi",
+        "Berrobi"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.145479,
+      "lon": -2.026374,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20023"
+    },
+    {
+      "id": "town-20-057",
+      "name": "Mutiloa",
+      "aliases": [
+        "Mutiloa",
+        "Mutiloa",
+        "Mutiloa",
+        "Mutiloa"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.02238,
+      "lon": -2.272826,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20057"
+    },
+    {
+      "id": "town-20-058",
+      "name": "Olaberria",
+      "aliases": [
+        "Olaberria",
+        "Olaberria",
+        "Olaberria",
+        "Olaberria"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.024143,
+      "lon": -2.206685,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20058"
+    },
+    {
+      "id": "town-20-076",
+      "name": "Ordizia",
+      "aliases": [
+        "Ordizia",
+        "Ordizia",
+        "Ordizia",
+        "Ordizia"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.054198,
+      "lon": -2.178116,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20076"
+    },
+    {
+      "id": "town-20-062",
+      "name": "Ormaiztegi",
+      "aliases": [
+        "Ormaiztegi",
+        "Ormaiztegi",
+        "Ormaiztegi",
+        "Ormaiztegi"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.042735,
+      "lon": -2.255848,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20062"
+    },
+    {
+      "id": "town-20-070",
+      "name": "Segura",
+      "aliases": [
+        "Segura",
+        "Segura",
+        "Segura",
+        "Segura"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.009216,
+      "lon": -2.252519,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20070"
+    },
+    {
+      "id": "town-20-061",
+      "name": "Orio",
+      "aliases": [
+        "Orio",
+        "Orio",
+        "Orio",
+        "Orio"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.278322,
+      "lon": -2.126597,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20061"
+    },
+    {
+      "id": "town-20-079",
+      "name": "Zarautz",
+      "aliases": [
+        "Zarautz",
+        "Zarautz",
+        "Zarautz",
+        "Zarautz"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.274129,
+      "lon": -2.16782,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20079"
+    },
+    {
+      "id": "town-20-027",
+      "name": "Zestoa",
+      "aliases": [
+        "Zestoa",
+        "Zestoa",
+        "Zestoa",
+        "Zestoa"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.236427,
+      "lon": -2.242318,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20027"
+    },
+    {
+      "id": "town-20-081",
+      "name": "Zumaia",
+      "aliases": [
+        "Zumaia",
+        "Zumaia",
+        "Zumaia",
+        "Zumaia"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.285441,
+      "lon": -2.244587,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20081"
+    },
+    {
+      "id": "town-20-045",
+      "name": "Irun",
+      "aliases": [
+        "Irun",
+        "Irun",
+        "Irun",
+        "Irun"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.318707,
+      "lon": -1.784459,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20045"
+    },
+    {
+      "id": "town-20-029",
+      "name": "Deba",
+      "aliases": [
+        "Deba",
+        "Deba",
+        "Deba",
+        "Deba"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.26343,
+      "lon": -2.320144,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20029"
+    },
+    {
+      "id": "town-20-030",
+      "name": "Eibar",
+      "aliases": [
+        "Eibar",
+        "Eibar",
+        "Eibar",
+        "Eibar"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.196515,
+      "lon": -2.46615,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20030"
+    },
+    {
+      "id": "town-20-032",
+      "name": "Elgoibar",
+      "aliases": [
+        "Elgoibar",
+        "Elgoibar",
+        "Elgoibar",
+        "Elgoibar"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.214566,
+      "lon": -2.4037,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20032"
+    },
+    {
+      "id": "town-20-901",
+      "name": "Mendaro",
+      "aliases": [
+        "Mendaro",
+        "Mendaro",
+        "Mendaro",
+        "Mendaro"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.246583,
+      "lon": -2.381668,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20901"
+    },
+    {
+      "id": "town-20-056",
+      "name": "Mutriku",
+      "aliases": [
+        "Mutriku",
+        "Mutriku",
+        "Mutriku",
+        "Mutriku"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.293391,
+      "lon": -2.399283,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20056"
+    },
+    {
+      "id": "town-20-065",
+      "name": "Soraluze-Placencia de las Armas",
+      "aliases": [
+        "Soraluze-Placencia de las Armas",
+        "Soraluze-Placencia de las Armas",
+        "Soraluze-Placencia de las Armas",
+        "Soraluze-Placencia de las Armas"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.17543,
+      "lon": -2.412494,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20065"
+    },
+    {
+      "id": "town-20-009",
+      "name": "Andoain",
+      "aliases": [
+        "Andoain",
+        "Andoain",
+        "Andoain",
+        "Andoain"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.215997,
+      "lon": -2.013311,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20009"
+    },
+    {
+      "id": "town-20-903",
+      "name": "Astigarraga",
+      "aliases": [
+        "Astigarraga",
+        "Astigarraga",
+        "Astigarraga",
+        "Astigarraga"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.280668,
+      "lon": -1.947646,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20903"
+    },
+    {
+      "id": "donostia",
+      "name": "Donostia / San Sebastián",
+      "aliases": [
+        "Donostia / San Sebastián",
+        "Donostia / San Sebastián",
+        "Donostia / San Sebastián",
+        "Donostia / San Sebastián"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.318,
+      "lon": -1.982,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20069"
+    },
+    {
+      "id": "town-20-067",
+      "name": "Errenteria",
+      "aliases": [
+        "Errenteria",
+        "Errenteria",
+        "Errenteria",
+        "Errenteria"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.312752,
+      "lon": -1.899633,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20067"
+    },
+    {
+      "id": "town-20-040",
+      "name": "Hernani",
+      "aliases": [
+        "Hernani",
+        "Hernani",
+        "Hernani",
+        "Hernani"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.236034,
+      "lon": -1.943349,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20040"
+    },
+    {
+      "id": "town-20-902",
+      "name": "Lasarte-Oria",
+      "aliases": [
+        "Lasarte-Oria",
+        "Lasarte-Oria",
+        "Lasarte-Oria",
+        "Lasarte-Oria"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.26026,
+      "lon": -2.012682,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20902"
+    },
+    {
+      "id": "town-20-053",
+      "name": "Lezo",
+      "aliases": [
+        "Lezo",
+        "Lezo",
+        "Lezo",
+        "Lezo"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.321127,
+      "lon": -1.898775,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20053"
+    },
+    {
+      "id": "town-20-063",
+      "name": "Oiartzun",
+      "aliases": [
+        "Oiartzun",
+        "Oiartzun",
+        "Oiartzun",
+        "Oiartzun"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.276472,
+      "lon": -1.839162,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20063"
+    },
+    {
+      "id": "town-20-064",
+      "name": "Pasaia",
+      "aliases": [
+        "Pasaia",
+        "Pasaia",
+        "Pasaia",
+        "Pasaia"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.341798,
+      "lon": -1.888395,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20064"
+    },
+    {
+      "id": "town-20-072",
+      "name": "Urnieta",
+      "aliases": [
+        "Urnieta",
+        "Urnieta",
+        "Urnieta",
+        "Urnieta"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.2482,
+      "lon": -1.990517,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20072"
+    },
+    {
+      "id": "town-20-073",
+      "name": "Usurbil",
+      "aliases": [
+        "Usurbil",
+        "Usurbil",
+        "Usurbil",
+        "Usurbil"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.273171,
+      "lon": -2.062691,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20073"
+    },
+    {
+      "id": "town-20-906",
+      "name": "Altzaga",
+      "aliases": [
+        "Altzaga",
+        "Altzaga",
+        "Altzaga",
+        "Altzaga"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.06449,
+      "lon": -2.153833,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20906"
+    },
+    {
+      "id": "town-20-012",
+      "name": "Arama",
+      "aliases": [
+        "Arama",
+        "Arama",
+        "Arama",
+        "Arama"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.063637,
+      "lon": -2.165558,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20012"
+    },
+    {
+      "id": "town-20-015",
+      "name": "Ataun",
+      "aliases": [
+        "Ataun",
+        "Ataun",
+        "Ataun",
+        "Ataun"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 42.973103,
+      "lon": -2.162739,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20015"
+    },
+    {
+      "id": "town-20-019",
+      "name": "Beasain",
+      "aliases": [
+        "Beasain",
+        "Beasain",
+        "Beasain",
+        "Beasain"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.072433,
+      "lon": -2.219348,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20019"
+    },
+    {
+      "id": "town-20-506",
+      "name": "Enirio-Aralar",
+      "aliases": [
+        "Enirio-Aralar",
+        "Enirio-Aralar",
+        "Enirio-Aralar",
+        "Enirio-Aralar"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 42.99796,
+      "lon": -2.074192,
+      "type": "territorial-entity",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20506"
+    },
+    {
+      "id": "town-20-035",
+      "name": "Ezkio-Itsaso",
+      "aliases": [
+        "Ezkio-Itsaso",
+        "Ezkio-Itsaso",
+        "Ezkio-Itsaso",
+        "Ezkio-Itsaso"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.072461,
+      "lon": -2.258025,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20035"
+    },
+    {
+      "id": "town-20-038",
+      "name": "Gabiria",
+      "aliases": [
+        "Gabiria",
+        "Gabiria",
+        "Gabiria",
+        "Gabiria"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.052004,
+      "lon": -2.296192,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20038"
+    },
+    {
+      "id": "town-20-037",
+      "name": "Gaintza",
+      "aliases": [
+        "Gaintza",
+        "Gaintza",
+        "Gaintza",
+        "Gaintza"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.052629,
+      "lon": -2.13237,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20037"
+    },
+    {
+      "id": "town-48-007",
+      "name": "Munitibar-Arbatzegi Gerrikaitz",
+      "aliases": [
+        "Munitibar-Arbatzegi Gerrikaitz",
+        "Munitibar-Arbatzegi Gerrikaitz",
+        "Munitibar-Arbatzegi Gerrikaitz",
+        "Munitibar-Arbatzegi Gerrikaitz"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.25877,
+      "lon": -2.597848,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48007"
+    },
+    {
+      "id": "town-48-073",
+      "name": "Ondarroa",
+      "aliases": [
+        "Ondarroa",
+        "Ondarroa",
+        "Ondarroa",
+        "Ondarroa"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.320698,
+      "lon": -2.420475,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48073"
+    },
+    {
+      "id": "town-48-915",
+      "name": "Ziortza-Bolibar",
+      "aliases": [
+        "Ziortza-Bolibar",
+        "Ziortza-Bolibar",
+        "Ziortza-Bolibar",
+        "Ziortza-Bolibar"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.245471,
+      "lon": -2.554452,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48915"
+    },
+    {
+      "id": "town-48-014",
+      "name": "Barrika",
+      "aliases": [
+        "Barrika",
+        "Barrika",
+        "Barrika",
+        "Barrika"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.397734,
+      "lon": -2.961958,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48014"
+    },
+    {
+      "id": "town-48-043",
+      "name": "Gorliz",
+      "aliases": [
+        "Gorliz",
+        "Gorliz",
+        "Gorliz",
+        "Gorliz"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.417529,
+      "lon": -2.932567,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48043"
+    },
+    {
+      "id": "town-48-056",
+      "name": "Lemoiz",
+      "aliases": [
+        "Lemoiz",
+        "Lemoiz",
+        "Lemoiz",
+        "Lemoiz"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.417075,
+      "lon": -2.8903,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48056"
+    },
+    {
+      "id": "town-48-006",
+      "name": "Arantzazu",
+      "aliases": [
+        "Arantzazu",
+        "Arantzazu",
+        "Arantzazu",
+        "Arantzazu"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.15146,
+      "lon": -2.792626,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48006"
+    },
+    {
+      "id": "town-48-093",
+      "name": "Areatza",
+      "aliases": [
+        "Areatza",
+        "Areatza",
+        "Areatza",
+        "Areatza"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.102227,
+      "lon": -2.790365,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48093"
+    },
+    {
+      "id": "town-48-023",
+      "name": "Artea",
+      "aliases": [
+        "Artea",
+        "Artea",
+        "Artea",
+        "Artea"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.125903,
+      "lon": -2.800571,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48023"
+    },
+    {
+      "id": "town-48-026",
+      "name": "Dima",
+      "aliases": [
+        "Dima",
+        "Dima",
+        "Dima",
+        "Dima"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.120941,
+      "lon": -2.715986,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48026"
+    },
+    {
+      "id": "town-48-094",
+      "name": "Igorre",
+      "aliases": [
+        "Igorre",
+        "Igorre",
+        "Igorre",
+        "Igorre"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.173621,
+      "lon": -2.779305,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48094"
+    },
+    {
+      "id": "town-48-024",
+      "name": "Zeanuri",
+      "aliases": [
+        "Zeanuri",
+        "Zeanuri",
+        "Zeanuri",
+        "Zeanuri"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.067746,
+      "lon": -2.747068,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48024"
+    },
+    {
+      "id": "town-48-005",
+      "name": "Arakaldo",
+      "aliases": [
+        "Arakaldo",
+        "Arakaldo",
+        "Arakaldo",
+        "Arakaldo"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.152904,
+      "lon": -2.940295,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48005"
+    },
+    {
+      "id": "town-48-075",
+      "name": "Orozko",
+      "aliases": [
+        "Orozko",
+        "Orozko",
+        "Orozko",
+        "Orozko"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.088121,
+      "lon": -2.878137,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48075"
+    },
+    {
+      "id": "town-48-074",
+      "name": "Urduña / Orduña",
+      "aliases": [
+        "Urduña / Orduña",
+        "Urduña / Orduña",
+        "Urduña / Orduña",
+        "Urduña / Orduña"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.009293,
+      "lon": -3.031433,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48074"
+    },
+    {
+      "id": "town-48-001",
+      "name": "Abadiño",
+      "aliases": [
+        "Abadiño",
+        "Abadiño",
+        "Abadiño",
+        "Abadiño"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.125783,
+      "lon": -2.622354,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48001"
+    },
+    {
+      "id": "town-48-003",
+      "name": "Amorebieta-Etxano",
+      "aliases": [
+        "Amorebieta-Etxano",
+        "Amorebieta-Etxano",
+        "Amorebieta-Etxano",
+        "Amorebieta-Etxano"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.21545,
+      "lon": -2.720191,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48003"
+    },
+    {
+      "id": "town-20-036",
+      "name": "Hondarribia",
+      "aliases": [
+        "Hondarribia",
+        "Hondarribia",
+        "Hondarribia",
+        "Hondarribia"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.361594,
+      "lon": -1.82561,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20036"
+    },
+    {
+      "id": "town-48-091",
+      "name": "Atxondo",
+      "aliases": [
+        "Atxondo",
+        "Atxondo",
+        "Atxondo",
+        "Atxondo"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.105318,
+      "lon": -2.586839,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48091"
+    },
+    {
+      "id": "town-48-019",
+      "name": "Berriz",
+      "aliases": [
+        "Berriz",
+        "Berriz",
+        "Berriz",
+        "Berriz"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.192744,
+      "lon": -2.587042,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48019"
+    },
+    {
+      "id": "town-48-032",
+      "name": "Elorrio",
+      "aliases": [
+        "Elorrio",
+        "Elorrio",
+        "Elorrio",
+        "Elorrio"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.125433,
+      "lon": -2.535333,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48032"
+    },
+    {
+      "id": "town-48-039",
+      "name": "Garai",
+      "aliases": [
+        "Garai",
+        "Garai",
+        "Garai",
+        "Garai"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.196531,
+      "lon": -2.621025,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48039"
+    },
+    {
+      "id": "town-48-910",
+      "name": "Iurreta",
+      "aliases": [
+        "Iurreta",
+        "Iurreta",
+        "Iurreta",
+        "Iurreta"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.189989,
+      "lon": -2.651732,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48910"
+    },
+    {
+      "id": "town-20-034",
+      "name": "Eskoriatza",
+      "aliases": [
+        "Eskoriatza",
+        "Eskoriatza",
+        "Eskoriatza",
+        "Eskoriatza"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 42.999556,
+      "lon": -2.533268,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20034"
+    },
+    {
+      "id": "town-20-068",
+      "name": "Leintz-Gatzaga",
+      "aliases": [
+        "Leintz-Gatzaga",
+        "Leintz-Gatzaga",
+        "Leintz-Gatzaga",
+        "Leintz-Gatzaga"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 42.987112,
+      "lon": -2.568626,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20068"
+    },
+    {
+      "id": "town-20-059",
+      "name": "Oñati",
+      "aliases": [
+        "Oñati",
+        "Oñati",
+        "Oñati",
+        "Oñati"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.01114,
+      "lon": -2.413724,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20059"
+    },
+    {
+      "id": "town-20-004",
+      "name": "Albiztur",
+      "aliases": [
+        "Albiztur",
+        "Albiztur",
+        "Albiztur",
+        "Albiztur"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.129723,
+      "lon": -2.13718,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20004"
+    },
+    {
+      "id": "town-20-005",
+      "name": "Alegia",
+      "aliases": [
+        "Alegia",
+        "Alegia",
+        "Alegia",
+        "Alegia"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.099402,
+      "lon": -2.099573,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20005"
+    },
+    {
+      "id": "town-20-006",
+      "name": "Alkiza",
+      "aliases": [
+        "Alkiza",
+        "Alkiza",
+        "Alkiza",
+        "Alkiza"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.172434,
+      "lon": -2.109436,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20006"
+    },
+    {
+      "id": "town-20-042",
+      "name": "Ibarra",
+      "aliases": [
+        "Ibarra",
+        "Ibarra",
+        "Ibarra",
+        "Ibarra"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.132345,
+      "lon": -2.065462,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20042"
+    },
+    {
+      "id": "town-20-044",
+      "name": "Ikaztegieta",
+      "aliases": [
+        "Ikaztegieta",
+        "Ikaztegieta",
+        "Ikaztegieta",
+        "Ikaztegieta"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.09496,
+      "lon": -2.1239,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20044"
+    },
+    {
+      "id": "town-20-046",
+      "name": "Irura",
+      "aliases": [
+        "Irura",
+        "Irura",
+        "Irura",
+        "Irura"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.165123,
+      "lon": -2.06543,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20046"
+    },
+    {
+      "id": "town-20-048",
+      "name": "Larraul",
+      "aliases": [
+        "Larraul",
+        "Larraul",
+        "Larraul",
+        "Larraul"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.187739,
+      "lon": -2.102534,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20048"
+    },
+    {
+      "id": "town-20-050",
+      "name": "Leaburu",
+      "aliases": [
+        "Leaburu",
+        "Leaburu",
+        "Leaburu",
+        "Leaburu"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.12109,
+      "lon": -2.054342,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20050"
+    },
+    {
+      "id": "town-20-054",
+      "name": "Lizartza",
+      "aliases": [
+        "Lizartza",
+        "Lizartza",
+        "Lizartza",
+        "Lizartza"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.10372,
+      "lon": -2.034254,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20054"
+    },
+    {
+      "id": "town-20-905",
+      "name": "Orendain",
+      "aliases": [
+        "Orendain",
+        "Orendain",
+        "Orendain",
+        "Orendain"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.079721,
+      "lon": -2.11429,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20905"
+    },
+    {
+      "id": "town-48-004",
+      "name": "Amoroto",
+      "aliases": [
+        "Amoroto",
+        "Amoroto",
+        "Amoroto",
+        "Amoroto"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.321785,
+      "lon": -2.510997,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48004"
+    },
+    {
+      "id": "town-48-070",
+      "name": "Aulesti",
+      "aliases": [
+        "Aulesti",
+        "Aulesti",
+        "Aulesti",
+        "Aulesti"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.294647,
+      "lon": -2.556616,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48070"
+    },
+    {
+      "id": "town-48-018",
+      "name": "Berriatua",
+      "aliases": [
+        "Berriatua",
+        "Berriatua",
+        "Berriatua",
+        "Berriatua"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.315121,
+      "lon": -2.461963,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48018"
+    },
+    {
+      "id": "town-48-030",
+      "name": "Etxebarria",
+      "aliases": [
+        "Etxebarria",
+        "Etxebarria",
+        "Etxebarria",
+        "Etxebarria"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.249942,
+      "lon": -2.470021,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48030"
+    },
+    {
+      "id": "town-48-047",
+      "name": "Gizaburuaga",
+      "aliases": [
+        "Gizaburuaga",
+        "Gizaburuaga",
+        "Gizaburuaga",
+        "Gizaburuaga"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.330425,
+      "lon": -2.540641,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48047"
+    },
+    {
+      "id": "town-48-049",
+      "name": "Ispaster",
+      "aliases": [
+        "Ispaster",
+        "Ispaster",
+        "Ispaster",
+        "Ispaster"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.356127,
+      "lon": -2.548671,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48049"
+    },
+    {
+      "id": "town-48-057",
+      "name": "Lekeitio",
+      "aliases": [
+        "Lekeitio",
+        "Lekeitio",
+        "Lekeitio",
+        "Lekeitio"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.362054,
+      "lon": -2.49594,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48057"
+    },
+    {
+      "id": "town-48-060",
+      "name": "Markina-Xemein",
+      "aliases": [
+        "Markina-Xemein",
+        "Markina-Xemein",
+        "Markina-Xemein",
+        "Markina-Xemein"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.26505,
+      "lon": -2.487658,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48060"
+    },
+    {
+      "id": "town-48-063",
+      "name": "Mendexa",
+      "aliases": [
+        "Mendexa",
+        "Mendexa",
+        "Mendexa",
+        "Mendexa"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.34708,
+      "lon": -2.487123,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48063"
+    },
+    {
+      "id": "town-48-077",
+      "name": "Plentzia",
+      "aliases": [
+        "Plentzia",
+        "Plentzia",
+        "Plentzia",
+        "Plentzia"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.399884,
+      "lon": -2.950238,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48077"
+    },
+    {
+      "id": "town-48-085",
+      "name": "Sopela",
+      "aliases": [
+        "Sopela",
+        "Sopela",
+        "Sopela",
+        "Sopela"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.377543,
+      "lon": -2.978812,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48085"
+    },
+    {
+      "id": "town-48-089",
+      "name": "Urduliz",
+      "aliases": [
+        "Urduliz",
+        "Urduliz",
+        "Urduliz",
+        "Urduliz"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.36672,
+      "lon": -2.944822,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48089"
+    },
+    {
+      "id": "town-48-010",
+      "name": "Arrieta",
+      "aliases": [
+        "Arrieta",
+        "Arrieta",
+        "Arrieta",
+        "Arrieta"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.346468,
+      "lon": -2.763604,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48010"
+    },
+    {
+      "id": "town-48-012",
+      "name": "Bakio",
+      "aliases": [
+        "Bakio",
+        "Bakio",
+        "Bakio",
+        "Bakio"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.420024,
+      "lon": -2.813041,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48012"
+    },
+    {
+      "id": "town-48-035",
+      "name": "Fruiz",
+      "aliases": [
+        "Fruiz",
+        "Fruiz",
+        "Fruiz",
+        "Fruiz"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.326078,
+      "lon": -2.791631,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48035"
+    },
+    {
+      "id": "town-48-038",
+      "name": "Gamiz-Fika",
+      "aliases": [
+        "Gamiz-Fika",
+        "Gamiz-Fika",
+        "Gamiz-Fika",
+        "Gamiz-Fika"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.313262,
+      "lon": -2.81218,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48038"
+    },
+    {
+      "id": "town-48-040",
+      "name": "Gatika",
+      "aliases": [
+        "Gatika",
+        "Gatika",
+        "Gatika",
+        "Gatika"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.365091,
+      "lon": -2.893638,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48040"
+    },
+    {
+      "id": "town-48-053",
+      "name": "Laukiz",
+      "aliases": [
+        "Laukiz",
+        "Laukiz",
+        "Laukiz",
+        "Laukiz"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.348872,
+      "lon": -2.915938,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48053"
+    },
+    {
+      "id": "town-48-061",
+      "name": "Maruri-Jatabe",
+      "aliases": [
+        "Maruri-Jatabe",
+        "Maruri-Jatabe",
+        "Maruri-Jatabe",
+        "Maruri-Jatabe"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.395552,
+      "lon": -2.868264,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48061"
+    },
+    {
+      "id": "town-48-064",
+      "name": "Meñaka",
+      "aliases": [
+        "Meñaka",
+        "Meñaka",
+        "Meñaka",
+        "Meñaka"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.367124,
+      "lon": -2.789528,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48064"
+    },
+    {
+      "id": "town-48-069",
+      "name": "Mungia",
+      "aliases": [
+        "Mungia",
+        "Mungia",
+        "Mungia",
+        "Mungia"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.36097,
+      "lon": -2.835717,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48069"
+    },
+    {
+      "id": "town-20-011",
+      "name": "Antzuola",
+      "aliases": [
+        "Antzuola",
+        "Antzuola",
+        "Antzuola",
+        "Antzuola"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.099441,
+      "lon": -2.381747,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20011"
+    },
+    {
+      "id": "town-20-013",
+      "name": "Aretxabaleta",
+      "aliases": [
+        "Aretxabaleta",
+        "Aretxabaleta",
+        "Aretxabaleta",
+        "Aretxabaleta"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.018985,
+      "lon": -2.485566,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20013"
+    },
+    {
+      "id": "town-20-055",
+      "name": "Arrasate / Mondragón",
+      "aliases": [
+        "Arrasate / Mondragón",
+        "Arrasate / Mondragón",
+        "Arrasate / Mondragón",
+        "Arrasate / Mondragón"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.070138,
+      "lon": -2.499516,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20055"
+    },
+    {
+      "id": "town-20-074",
+      "name": "Bergara",
+      "aliases": [
+        "Bergara",
+        "Bergara",
+        "Bergara",
+        "Bergara"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.124684,
+      "lon": -2.428804,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20074"
+    },
+    {
+      "id": "town-20-033",
+      "name": "Elgeta",
+      "aliases": [
+        "Elgeta",
+        "Elgeta",
+        "Elgeta",
+        "Elgeta"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.136572,
+      "lon": -2.487392,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20033"
+    },
+    {
+      "id": "town-20-505",
+      "name": "Gipuzkoako Partzuergo Txikia / Parzonería Menor de Gipuzkoa",
+      "aliases": [
+        "Gipuzkoako Partzuergo Txikia / Parzonería Menor de Gipuzkoa",
+        "Gipuzkoako Partzuergo Txikia / Parzonería Menor de Gipuzkoa",
+        "Gipuzkoako Partzuergo Txikia / Parzonería Menor de Gipuzkoa",
+        "Gipuzkoako Partzuergo Txikia / Parzonería Menor de Gipuzkoa"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 42.941927,
+      "lon": -2.232745,
+      "type": "territorial-entity",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20505"
+    },
+    {
+      "id": "town-20-043",
+      "name": "Idiazabal",
+      "aliases": [
+        "Idiazabal",
+        "Idiazabal",
+        "Idiazabal",
+        "Idiazabal"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 42.987388,
+      "lon": -2.23279,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20043"
+    },
+    {
+      "id": "town-20-047",
+      "name": "Itsasondo",
+      "aliases": [
+        "Itsasondo",
+        "Itsasondo",
+        "Itsasondo",
+        "Itsasondo"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.066932,
+      "lon": -2.167394,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20047"
+    },
+    {
+      "id": "town-20-049",
+      "name": "Lazkao",
+      "aliases": [
+        "Lazkao",
+        "Lazkao",
+        "Lazkao",
+        "Lazkao"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.026547,
+      "lon": -2.180834,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20049"
+    },
+    {
+      "id": "town-20-051",
+      "name": "Legazpi",
+      "aliases": [
+        "Legazpi",
+        "Legazpi",
+        "Legazpi",
+        "Legazpi"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.028728,
+      "lon": -2.341938,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20051"
+    },
+    {
+      "id": "town-48-036",
+      "name": "Galdakao",
+      "aliases": [
+        "Galdakao",
+        "Galdakao",
+        "Galdakao",
+        "Galdakao"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.238185,
+      "lon": -2.834236,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48036"
+    },
+    {
+      "id": "town-48-916",
+      "name": "Usansolo",
+      "aliases": [
+        "Usansolo",
+        "Usansolo",
+        "Usansolo",
+        "Usansolo"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.205574,
+      "lon": -2.835691,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48916"
+    },
+    {
+      "id": "town-20-077",
+      "name": "Urretxu",
+      "aliases": [
+        "Urretxu",
+        "Urretxu",
+        "Urretxu",
+        "Urretxu"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.092282,
+      "lon": -2.314383,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20077"
+    },
+    {
+      "id": "town-20-078",
+      "name": "Zaldibia",
+      "aliases": [
+        "Zaldibia",
+        "Zaldibia",
+        "Zaldibia",
+        "Zaldibia"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.037964,
+      "lon": -2.150894,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20078"
+    },
+    {
+      "id": "town-20-025",
+      "name": "Zegama",
+      "aliases": [
+        "Zegama",
+        "Zegama",
+        "Zegama",
+        "Zegama"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 42.964794,
+      "lon": -2.29571,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20025"
+    },
+    {
+      "id": "town-20-026",
+      "name": "Zerain",
+      "aliases": [
+        "Zerain",
+        "Zerain",
+        "Zerain",
+        "Zerain"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.012119,
+      "lon": -2.274118,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20026"
+    },
+    {
+      "id": "town-20-080",
+      "name": "Zumarraga",
+      "aliases": [
+        "Zumarraga",
+        "Zumarraga",
+        "Zumarraga",
+        "Zumarraga"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.102225,
+      "lon": -2.309874,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20080"
+    },
+    {
+      "id": "town-20-052",
+      "name": "Legorreta",
+      "aliases": [
+        "Legorreta",
+        "Legorreta",
+        "Legorreta",
+        "Legorreta"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.085794,
+      "lon": -2.150909,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20052"
+    },
+    {
+      "id": "town-20-001",
+      "name": "Abaltzisketa",
+      "aliases": [
+        "Abaltzisketa",
+        "Abaltzisketa",
+        "Abaltzisketa",
+        "Abaltzisketa"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.047582,
+      "lon": -2.105388,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20001"
+    },
+    {
+      "id": "town-20-002",
+      "name": "Aduna",
+      "aliases": [
+        "Aduna",
+        "Aduna",
+        "Aduna",
+        "Aduna"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 43.203792,
+      "lon": -2.050079,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20002"
+    },
+    {
+      "id": "town-48-097",
+      "name": "Zaratamo",
+      "aliases": [
+        "Zaratamo",
+        "Zaratamo",
+        "Zaratamo",
+        "Zaratamo"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.207225,
+      "lon": -2.867545,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48097"
+    },
+    {
+      "id": "town-48-913",
+      "name": "Zierbena",
+      "aliases": [
+        "Zierbena",
+        "Zierbena",
+        "Zierbena",
+        "Zierbena"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.34725,
+      "lon": -3.087655,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48913"
+    },
+    {
+      "id": "town-48-027",
+      "name": "Durango",
+      "aliases": [
+        "Durango",
+        "Durango",
+        "Durango",
+        "Durango"
+      ],
+      "province": "Bizkaia",
+      "lat": 43.169068,
+      "lon": -2.632655,
+      "type": "municipality",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "48027"
+    },
+    {
+      "id": "town-20-504",
+      "name": "Gipuzkoako eta Arabako Partzuergo Nagusia / Parzonería General de Gipuzkoa y Álava",
+      "aliases": [
+        "Gipuzkoako eta Arabako Partzuergo Nagusia / Parzonería General de Gipuzkoa y Álava",
+        "Gipuzkoako eta Arabako Partzuergo Nagusia / Parzonería General de Gipuzkoa y Álava",
+        "Gipuzkoako eta Arabako Partzuergo Nagusia / Parzonería General de Gipuzkoa y Álava",
+        "Gipuzkoako eta Arabako Partzuergo Nagusia / Parzonería General de Gipuzkoa y Álava"
+      ],
+      "province": "Gipuzkoa",
+      "lat": 42.930468,
+      "lon": -2.292675,
+      "type": "territorial-entity",
+      "coordinateType": "punto publicado previamente",
+      "source": "Eusko Jaurlaritza / Gobierno Vasco · geoEuskadi",
+      "municipalityCode": "20504"
+    }
+  ],
+  "source": "Eusko Jaurlaritza / Gobierno Vasco · Municipios_Generalizado",
+  "url": "https://www.geo.euskadi.eus/geoeuskadi/rest/services/DGSGIS/WFS_DGSGIS/MapServer/2",
+  "checkedAt": "2026-12-27T13:49:57.616Z",
+  "scope": "Catálogo completo publicado de municipios y entidades territoriales. Para puntos no publicados se calcula una referencia interior del polígono; no representa una estación ni una dirección postal."
+}

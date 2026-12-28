@@ -1,0 +1,17 @@
+.ica-very-good{--quality-bg:#5cbd8d;--quality-fg:#0b3423;--quality-border:#358960}
+.ica-good{--quality-bg:#c7e5a5;--quality-fg:#233d19;--quality-border:#81a65f}
+.ica-fair{--quality-bg:#f4d66e;--quality-fg:#4a3704;--quality-border:#bd9c33}
+.ica-poor{--quality-bg:#eea17a;--quality-fg:#4c1f0a;--quality-border:#c27753}
+.ica-very-poor{--quality-bg:#b83b54;--quality-fg:#fff;--quality-border:#8e263c}
+.air-contaminants>.pollutant-metric{min-height:108px;gap:4px;background:var(--quality-bg,var(--soft));color:var(--quality-fg,var(--ink));border-color:var(--quality-border,var(--line))}
+.pollutant-metric>small{color:inherit}
+.pollutant-metric.ica-unknown>small{color:var(--muted)}
+.pollutant-help-button{align-self:flex-start;display:inline-flex;align-items:center;gap:4px;border:0;border-bottom:1px dotted currentColor;border-radius:0;padding:0 0 2px;background:transparent;color:inherit;font:inherit;font-size:11px;font-weight:650;line-height:1.4;text-align:left;cursor:help}
+.pollutant-help-button>span{font-size:10px;color:inherit;opacity:.75}
+.pollutant-help-button:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.pollutant-metric .pollutant-quality{font-size:9px;min-height:24px;margin-top:auto;line-height:1.4}
+.pollutant-help-popover{position:fixed;z-index:5000;width:min(290px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;box-sizing:border-box;padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);box-shadow:0 6px 22px #0004;font-size:12px;line-height:1.6;pointer-events:auto}
+.pollutant-help-popover>strong{display:block;font-size:13px;margin:0 0 6px}
+.pollutant-help-popover p{margin:0 0 7px}
+.pollutant-help-popover small{display:block;color:var(--muted);font-size:10px}
+@media(max-width:760px){.air-contaminants>.pollutant-metric{padding:8px;min-height:108px}.pollutant-help-button{font-size:10px;gap:3px}}

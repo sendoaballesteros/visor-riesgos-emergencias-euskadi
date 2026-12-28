@@ -1,0 +1,9 @@
+(function(root,factory){if(typeof module==='object'&&module.exports)module.exports=factory();else root.LocationData=factory();})(typeof window!=='undefined'?window:globalThis,function(){
+'use strict';
+const normal=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+function distance(a,b){if(![a?.lat,a?.lon,b?.lat,b?.lon].every(Number.isFinite))return null;const r=Math.PI/180,p=(b.lat-a.lat)*r,q=(b.lon-a.lon)*r,h=Math.sin(p/2)**2+Math.cos(a.lat*r)*Math.cos(b.lat*r)*Math.sin(q/2)**2;return 6371*2*Math.atan2(Math.sqrt(h),Math.sqrt(Math.max(0,1-h)));}
+function choose(preferred,candidates){if(!candidates.length)return {place:null,fallback:false,distanceKm:null};const exact=candidates.find(p=>p.id===preferred?.id||[p.name,...(p.aliases||[])].some(n=>[preferred?.name,...(preferred?.aliases||[])].some(v=>v&&normal(v)===normal(n))));if(exact)return {place:exact,fallback:false,distanceKm:distance(preferred,exact)};const ranked=candidates.map(place=>({place,distanceKm:distance(preferred,place)})).filter(p=>p.distanceKm!=null).sort((a,b)=>a.distanceKm-b.distanceKm||a.place.name.localeCompare(b.place.name,'es'));return ranked.length?{...ranked[0],fallback:true}:{place:candidates[0],fallback:true,distanceKm:null};}
+function sort(items,point,getPoint=i=>i){return items.map((item,index)=>({item,index,distanceKm:distance(point,getPoint(item))})).sort((a,b)=>(a.distanceKm??Infinity)-(b.distanceKm??Infinity)||a.index-b.index).map(p=>p.item);}
+function reference(name,catalog){const text=' '+normal(name)+' ',matches=[];for(const p of catalog){const aliases=[p.name,...(p.aliases||[])].filter(Boolean).map(normal).filter(n=>n.length>=3);for(const alias of new Set(aliases)){const at=text.indexOf(' '+alias+' ');if(at>=0)matches.push({place:p,at,length:alias.length});}}matches.sort((a,b)=>a.at-b.at||b.length-a.length);return matches[0]?.place||null;}
+return {normal,distance,choose,sort,reference};
+});

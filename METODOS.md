@@ -1,0 +1,80 @@
+Métodos del prototipo 0.3.0, 26/12/2026. El inventario activo y las retiradas se describen en FUENTES.md y FUENTES_RETIRADAS.md.
+
+**Fechas y actualización.** La interfaz utiliza `Europe/Madrid` para el reloj local y sus cambios estacionales; UTC se muestra aparte. El reloj avanza cada segundo. La consulta del conjunto se programa cada 300.000 ms, independientemente del botón manual. Cada adaptador conserva su intervalo mínimo. HamQSL se consulta como máximo una vez por hora con caché persistente; los catálogos se reutilizan 24 horas. El navegador puede aplazar temporizadores en segundo plano. Al volver a una pestaña se comprueba la necesidad de renovar. Una página cerrada no monitoriza.
+
+`fetchedAt` es la recepción de una consulta válida. `attemptedAt` identifica el intento más reciente. Ninguna de las dos reemplaza la fecha de medida o de emisión del proveedor. Un fallo conserva la copia anterior con estado de antigüedad/error. En estático, un archivo que supera el mayor de dos intervalos o diez minutos se marca antiguo. Los catálogos conservan su propio intervalo. La hora original de ciertos ficheros de Euskalmet no incluye zona explícita; no se convierte en una hora UTC supuesta.
+
+**Mediciones.** Se conservan ceros y se descartan nulos, valores no numéricos y centinelas inferiores o iguales a −999. El oleaje, sus periodos, viento y precipitación no admiten valores negativos. La humedad se limita a 0–100 % y la temperatura marina a −3…50 °C como control de coherencia, no umbral de riesgo. El viento de los ficheros de Euskalmet se convierte de m/s a km/h multiplicando por 3,6. La calidad del aire mantiene unidades e ICA de la fuente; las filas futuras no se presentan como observadas.
+
+**Ámbito.** La CAV usa el polígono oficial de geoEuskadi, incluidos los huecos; Treviño no se convierte en territorio vasco. Para sismos, V16, calor, radiación y Meshtastic se calcula una distancia aproximada al límite mediante segmentos en una proyección local equirectangular. Permite filtros de 0, 50, 150 y 300 km; no es una delimitación administrativa ni un cálculo geodésico de precisión. Los inventarios de Euskadi conservan su cobertura aunque se amplíe el entorno.
+
+**Tráfico.** Solo se dibuja un corte cuando el texto lo expresa. Las incidencias no implican congestión continua. El adaptador opcional requiere GeoJSON LineString/MultiLineString con `speed`, `freeFlowSpeed` en km/h y `observedAt` ISO con zona. Relación actual/libre: ≥0,80 fluido; ≥0,60 moderadamente lento; ≥0,35 congestión; ≥0,15 congestión intensa; <0,15 prácticamente detenido. Es una clasificación propia. Si faltan velocidades o referencia, son inválidas, la fecha es futura o supera diez minutos, el tramo queda gris. `closed: true` indica un corte explícito del proveedor. No hay un proveedor configurado por defecto. Las velocidades de Bilbao no se han convertido en semáforo sin una referencia validada.
+
+**Mareas.** REDMAR Bilbao se lee del servicio público THREDDS/DAP: días desde 01/01/1950 UTC, SLEV en metros y QC 1/2. Se rechazan rellenos. Pasaia usa la serie pública EUSKOOS `a_sT_15`, milímetros convertidos a metros. La tendencia necesita dos mediciones válidas separadas al menos veinte minutos y una última medida de menos de 45 minutos. Una copia antigua se presenta sin estado actual. No se predicen extremos de una serie observada antigua.
+
+El modelo marino muestra `sea_level_height_msl`, con mareas y otros procesos, en celdas aproximadas de 8 km y referencia MSL. Se dibujan puntos horarios reales del modelo; el indicador actual interpola linealmente dos valores separados como máximo dos horas y avanza con el reloj. Los extremos se detectan por cambios de pendiente en esa serie; su hora tiene resolución de una hora. No se añade una sinusoide. No se calcula residuo frente a los mareógrafos sin un cero común ni se inventa un coeficiente 20–120. Estos modelos tienen limitaciones en costa y **no sirven para navegación**. [Definición oficial del proveedor](https://open-meteo.com/en/docs/marine-weather-api).
+
+La mini curva superior de Bilbao usa el mareógrafo si su lectura es válida y tiene menos de 45 minutos; en caso contrario puede mostrar el modelo MSL reciente, etiquetado como previsión. No convierte una medida antigua en nivel actual. Abre el panel detallado al pulsarla.
+
+**Gráficos.** Ejes con unidades y hora local. El cursor, toque o deslizador consulta el punto de la serie más próximo. Los huecos y las separaciones superiores a dos horas interrumpen la curva. La línea de ahora y el punto interpolado se renuevan cada segundo cuando el gráfico está visible. Un gráfico modelado mantiene su etiqueta de predicción.
+
+**UVI.** Índice sin unidades: bajo <3; moderado 3–<6; alto 6–<8; muy alto 8–<11; extremo ≥11. No es radiación ionizante. El máximo diario de Open-Meteo pertenece al día UTC solicitado; el máximo horario del día local se calcula aparte. Los mensajes preventivos desde UVI 3 se distinguen de los avisos oficiales de emergencia. [OMS](https://www.who.int/news-room/questions-and-answers/item/radiation-the-ultraviolet-(uv)-index).
+
+**Espacio y auroras.** Kp es planetario y corresponde a intervalos de tres horas. La equivalencia orientativa G utiliza los límites Kp 4,67/5,67/6,67/7,67/9 para G1…G5. El panel distingue esa estimación de las escalas G/S/R publicadas por NOAA. Las alertas propias G requieren datos recientes y G≥2; R/S requieren escala oficial ≥2 y emisión de menos de dos horas. No se infiere afectación concreta a Euskadi ni riesgo directo para la población. La ventana OVATION 42,5…43,8 N y −3,6…−1,6 E usa el máximo publicado, como puntuación del modelo. Umbral informativo 10; observación de menos de 90 minutos y previsión que no haya expirado hace más de treinta. No es una probabilidad calibrada de ver auroras. Se requieren oscuridad y condiciones locales favorables.
+
+**Alertas.** Identificadores estables, deduplicación, primera detección, lectura y caducidad; hasta 200 entradas locales durante siete días. Un fallo de fuente marca la alerta pendiente de renovación en lugar de resolverla. Los sismos se informan durante 24 horas; no se convierten en emergencias por un umbral de magnitud propio. El boletín de Euskalmet puede contener avisos futuros: se exige comprobar fecha, franja y zona en su texto. No se han validado polígonos ni un flujo nacional oficial de ES-Alert. El archivo Enerona es secundario y puede tener retrasos; no recibir registros no confirma ausencia de alertas.
+
+**DEA.** El registro facilita instalaciones, horarios e indicaciones de acceso. Solo se interpreta automáticamente un horario inequívoco de 24 horas/24×7. El resto queda pendiente de interpretación, incluidos festivos y cierres. La existencia, el acceso y el funcionamiento son estados distintos. La geolocalización se solicita con un botón, se utiliza en memoria para ordenar distancias y no se conserva. Las distancias son en línea recta; «Cómo llegar» abre un proveedor externo con el destino, sin una ruta peatonal propia ni un tiempo estimado inventado.
+
+**Astronomía.** SunCalc 1.9.0 y Astronomy Engine 2.1.19 calculan geometría para la capital elegida. No se corrige el horizonte por relieve, obstáculos o contaminación lumínica. La edad lunar mostrada usa fase×29,53059 días y se etiqueta aproximada. Los eclipses indican altitud del Sol en el máximo calculado; no garantizan visibilidad. CNEOS publica fechas TDB que no se convierten a UTC. Aproximación no implica impacto. ISS se ofrece mediante acceso externo; no se confunden TLE con pasos ópticamente visibles.
+
+La puntuación de observación del cielo es propia, sin validación astronómica: `max(0,100 − 0,65×nubosidad − max(0,10000−visibilidad_m)/200 − max(0,humedad−80) − min(50,25×precipitación_mm) − 0,5×max(0,racha_kmh−35) − 10×fracción_lunar − penalización_crepúsculo)`. Penalización de 15 si el Sol está entre −18° y −6°; puntuación 0 si supera −6°. Si falta una variable necesaria se informa de datos insuficientes. Categorías: excelente ≥85, buena ≥70, moderada ≥50, mala ≥25, muy mala <25. No mide seeing, transparencia astronómica ni brillo real del cielo.
+
+El panel de radar se puede arrastrar por toda la ventana mediante «Mover», desplazar con las flechas del teclado o acoplar a la barra lateral. «Recolocar» devuelve una posición visible. La posición se limita a la ventana para conservar el acceso a sus controles.
+
+**Ampliación de series y avisos.** La historia Kp contiene solo valores reales 0–9 de las últimas 24 horas, sin fechas futuras ni duplicadas. El intervalo permitido entre muestras es de tres horas para esta serie; un hueco mayor interrumpe el trazo. Transporte conserva las fechas de publicación y no las convierte automáticamente en vigencia. Se reconocen intervalos con año explícito y algunos eventos de día único; el resto se marca como finalización no indicada. La tarjeta Euskalmet solo confirma ausencia de avisos cuando el boletín reconocido lo declara; una consulta de más de diez minutos queda pendiente de renovación.
+
+Radiación, selección de localidades, aforos y filas horarias sin confirmación: métodos ampliados en [AMPLIACION_DATOS.md](AMPLIACION_DATOS.md). Las fechas radiológicas son de calendario, sin hora inventada. Aire comparte parser servidor/estático: descarta horas futuras y no confirma filas enteras de ceros sin ICA; conserva ceros individuales y la fecha real de la última lectura contrastable.
+
+Las comparaciones de medias diarias de radiación, fechas sin hora, validación de productos costeros, brújulas de procedencia y colores de comunicaciones se detallan en [FUNCIONES_RECIENTES.md](FUNCIONES_RECIENTES.md). La paleta de G/S/R distingue niveles publicados, no un riesgo propio del visor.
+
+Actualización del 27/12/2026: polen, punto de rocío, fuerza/dirección del viento y efemérides separadas de Sol y Luna se describen en [POLEN_METEO_ASTRO.md](POLEN_METEO_ASTRO.md). 74 pruebas aprobadas.
+
+
+**Astronomía por fecha, presión y nuevas fuentes.** Fecha local validada entre 1900 y 2100; noche astronómica y partición según presencia lunar; carta cenital con catálogo estelar identificado; Sentry ordenado por probabilidad publicada; tendencia de presión a tres horas y acumulados completos; puntos de montaña con altitud solicitada. Bandas orientativas de polen y limitaciones de cámaras: [ASTRONOMIA_MONTANA_CAMARAS.md](ASTRONOMIA_MONTANA_CAMARAS.md).
+
+
+Revisión del 27/12/2026: Sismología con registros miniSEED reales, helicorder y comparación; última pestaña Mi cuadro de mando con 104 indicadores, 21 escenarios, hasta veinte tarjetas y dos webcams, perfiles locales y exportación JSON. RAR se incorpora al mapa radiológico conservando la fecha original y sin asignar una agregación no publicada. Hidrología permite cuatro selectores y curvas de caudal. Las ayudas de observación y mareas, tamaños de gráficos y disposición de tarjetas se han revisado. Véase [AMPLIACION_SISMICA_CUADRO.md](AMPLIACION_SISMICA_CUADRO.md) para fuentes, arquitectura, verificaciones y límites. Suite actual: 122 pruebas aprobadas.
+
+
+Revisión posterior del 27/12/2026: flechas en el menú, favoritos y filtro del cuadro de mando, RESET selectivo con favoritos predeterminados, ocho cámaras y eventos sísmicos debajo de los registros. Se añade Tormentas con imágenes oficiales de Euskalmet, actividad eléctrica EUMETSAT LI y radar de precipitación separado. Catálogo: 105 indicadores. Suite: 141 pruebas aprobadas. Fuentes, comprobaciones y límites en [TORMENTAS_Y_AJUSTES.md](TORMENTAS_Y_AJUSTES.md).
+
+SITUACIÓN incorpora la capa seleccionable «Rayos y tormentas»: superposición LI de satélite, consulta separada del mapa oficial LINET, fechas y leyenda diferenciadas. Meteorología incluye explicación de UVI con ayuda al pasar el cursor, pulsar o usar el teclado. Detalles y límites en [TORMENTAS_Y_AJUSTES.md](TORMENTAS_Y_AJUSTES.md).
+
+El mapa principal incluye reproducción y selección horaria de la última hora del satélite en «Rayos y tormentas». Meteorología presenta tarjetas independientes de Temperatura, Precipitación, Visibilidad y Nubosidad. Verificación: 138 pruebas aprobadas y revisión en navegador a tamaño normal y 390 px. Detalles en [TORMENTAS_Y_AJUSTES.md](TORMENTAS_Y_AJUSTES.md).
+
+Mi cuadro de mando incluye «Solo favoritos» para filtrar las tarjetas sin eliminarlas. Sismología incorpora nombres oficiales de localidades o emplazamientos FDSN junto a los códigos y separa Estación principal y Comparar con en dos filas. Suite de esta revisión: 141 pruebas aprobadas. Fuentes, límites y comprobaciones en [TORMENTAS_Y_AJUSTES.md](TORMENTAS_Y_AJUSTES.md).
+
+
+Revisión del 28/12/2026: localidad preferida compartida por cabecera, cuadro de mando, Meteorología, Ambiente y Astronomía; proximidad en cámaras y tráfico; Dirección en DEA; alertas leídas atenuadas e iconos; Bizkaibus y Cercanías de Bilbao y Donostia integrados; próximos perigeo y apogeo. Fichas, métodos y límites en [PREFERENCIAS_PROXIMIDAD_MOVILIDAD.md](PREFERENCIAS_PROXIMIDAD_MOVILIDAD.md).
+
+
+Revisión posterior del 28/12/2026: vuelos de Bilbao/Loiu integrados con el módulo gratuito de Flightera y fecha de actualización del panel diferenciada de la consulta; línea Ahora en el gráfico del día civil; cabecera Reducir/Ampliar; X para quitar cámaras previsualizadas. Fuentes, condiciones y comprobaciones en [VUELOS_CABECERA_CAMARAS.md](VUELOS_CABECERA_CAMARAS.md).
+
+
+Revisión del 28/12/2026: filtro de vuelos Todos / Solo retrasados o cancelados; preferencias con borrador y botón Actualizar; localidad de referencia y puerto cercano; situación meteorológica y UVI compacto con colores; reloj amarillo sin recuadro y segundos menores; ubicación opcional bajo el reloj con formatos de coordenadas; hasta doce cámaras. Adaptación estática bajo ruta de repositorio comprobada. Detalles y límites en [PREFERENCIAS_CABECERA_METEO.md](PREFERENCIAS_CABECERA_METEO.md) y [VUELOS_CABECERA_CAMARAS.md](VUELOS_CABECERA_CAMARAS.md). Suite actual: 174 pruebas aprobadas.
+
+
+La ventana de localización permite centrar el mapa y mostrar la posición del navegador con su precisión. Los marcadores se retiran al olvidar la ubicación y no se guardan. Comprobado en local y modo estático; suite actual: 180 pruebas aprobadas. Detalles en [PREFERENCIAS_CABECERA_METEO.md](PREFERENCIAS_CABECERA_METEO.md).
+
+
+La ficha Mi ubicación incorpora Actualizar y renovación automática cada cinco minutos mientras esté activada y la página permanezca abierta. Tema y territorio permite proponer la localidad del catálogo más cercana a la ubicación del navegador y guardarla con Actualizar. Se conservan las fechas y se identifican fallos y permisos denegados. Suite actual: 191 pruebas aprobadas. Detalles en [PREFERENCIAS_CABECERA_METEO.md](PREFERENCIAS_CABECERA_METEO.md).
+
+
+La opción de localidad más cercana se guarda como modo automático y actualiza la referencia con cada posición válida de la renovación de cinco minutos. Elegir un municipio concreto guarda el modo fijo. El modo automático persiste al reabrir y requiere permiso de ubicación; los fallos conservan la última referencia. Suite actual: 198 pruebas aprobadas. Detalles en [PREFERENCIAS_CABECERA_METEO.md](PREFERENCIAS_CABECERA_METEO.md).
+
+
+Revisión: Mi cuadro de mando con cinco escenarios, sin etiquetas de recomendado y tarjetas de 122 px de alto con detalles al pasar el cursor o pulsar ⓘ. Mi ubicación incorpora Seguir mi posición y Olvidar ubicación; Dejar de seguir en la barra del mapa detiene el centrado sin detener la renovación del marcador. Detalles, conservación de perfiles y comprobaciones en [CUADRO_COMPACTO.md](CUADRO_COMPACTO.md). Suite actual: 203 pruebas aprobadas.
+
+
+Mi cuadro de mando carga automáticamente los indicadores al cambiar de escenario; Configuración libre conserva la selección. Se retira Incendios del selector y quedan cuatro opciones. Webcams de proximidad permite cuatro cámaras manuales, sin sugerencias. Se elimina Otras localidades y ubicación actual. Los perfiles y favoritos se conservan. Suite actual: 205 pruebas aprobadas. Detalles en [CUADRO_COMPACTO.md](CUADRO_COMPACTO.md).

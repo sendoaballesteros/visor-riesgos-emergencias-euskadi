@@ -1,0 +1,20 @@
+Publicación en GitHub y Zenodo · versión 1.0.0.
+
+DOI del proyecto: [10.5281/zenodo.25657971](https://doi.org/10.5281/zenodo.25657971).
+
+CITATION.cff, Acerca de y .zenodo.json incluyen la versión, autoría y DOI del proyecto.
+
+Antes de una publicación externa:
+
+1. Revisar la distribución y los derechos de cada fuente, especialmente imágenes, MeshMap y productos sin licencia específica contrastada. Los JSON son una copia temporal de consulta; no un archivo autorizado de redistribución ilimitada.
+2. Elegir expresamente la licencia del código original. `.zenodo.json` omite el campo `license` para no aplicar CC BY 4.0 a todo el paquete de software por defecto. Es un borrador de metadatos que requiere completar este punto en el depósito.
+3. Utilizar el DOI del proyecto y completar los metadatos y archivos de citación al publicar el depósito.
+4. Crear el repositorio autorizado, añadir el contenido de esta carpeta como raíz y revisar el workflow preparado. No subir cachés privadas, `.env`, claves ni registros.
+5. Ejecutar las pruebas y generar los archivos estáticos. Crear una release con código, documentación, licencias y notas de limitaciones. El ZIP de entrega permite revisar ese contenido previamente.
+
+Para GitHub Pages, seleccionar **GitHub Actions** como origen en Settings → Pages y ejecutar el workflow desde la rama principal. GitHub puede exigir habilitar Actions o aceptar permisos del entorno de despliegue. Estos pasos se harán solo con autorización del titular. No se han contratado servicios.
+
+El workflow recoge datos y publica un artefacto estático, sin hacer commits de cada consulta. Su cron está preparado en los minutos 2, 7, 12… 57 de cada hora UTC. GitHub documenta posibles retrasos y descartes de ejecuciones, y desactiva programaciones de repositorios públicos tras 60 días sin actividad. No es una infraestructura de alertas garantizada. [Documentación de GitHub](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule).
+
+
+Repositorio de esta distribución: [https://github.com/sendoaballesteros/visor-riesgos-emergencias-euskadi](https://github.com/sendoaballesteros/visor-riesgos-emergencias-euskadi). Visor: [https://sendoaballesteros.github.io/visor-riesgos-emergencias-euskadi/](https://sendoaballesteros.github.io/visor-riesgos-emergencias-euskadi/). La copia pública fechada de public/data/live/ se incluye en el repositorio para que la primera carga y las pruebas funcionen sin una recogida previa. Actions renueva los archivos en su espacio de trabajo y publica el artefacto de Pages; no añade un commit por cada consulta. Las cachés de ejecución siguen excluidas.

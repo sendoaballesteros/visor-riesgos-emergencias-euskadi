@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Referencia del proyecto. Consulte Acerca de y PUBLICACION.md."
+type: software
+title: "Visor Interactivo de Riesgos y Emergencias de Euskadi"
+version: "1.0.0"
+repository-code: "https://github.com/sendoaballesteros/visor-riesgos-emergencias-euskadi"
+url: "https://sendoaballesteros.github.io/visor-riesgos-emergencias-euskadi/"
+abstract: "Visor informativo, académico y divulgativo de riesgos, emergencias y comunicaciones para Euskadi y su entorno. No es un sistema oficial ni un recurso operativo certificado."
+authors:
+  - family-names: "Ballesteros Peña"
+    given-names: "Sendoa"
+    affiliation: "Euskal Herriko Unibertsitatea / Universidad del País Vasco (EHU)"
+    email: "sendoa.ballesteros@ehu.eus"
+doi: "10.5281/zenodo.25657971"
+keywords:
+  - "Euskadi"
+  - "conocimiento situacional"
+  - "datos públicos"
+  - "meteorología"
+  - "emergencias"

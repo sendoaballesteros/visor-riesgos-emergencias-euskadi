@@ -1,0 +1,708 @@
+{
+  "checkedAt": "2026-12-28T07:38:19.8769742Z",
+  "source": "Renfe Data · GTFS Cercanías",
+  "url": "https://data.renfe.com/dataset/horarios-cercanias",
+  "download": "https://ssl.renfe.com/ftransit/Fichero_CER_FOMENTO/fomento_transit.zip",
+  "license": "CC BY 4.0 · Renfe",
+  "scope": "Rutas de los núcleos 60 (Bilbao) y 61 (Donostia); estaciones con coordenadas dentro de Euskadi. Catálogo de referencia verificado, no estado en directo.",
+  "routes": [
+    {
+      "id": "60T0001C1",
+      "line": "C1",
+      "name": "Abando -Santurtzi",
+      "network": "Bilbao"
+    },
+    {
+      "id": "60T0002C1",
+      "line": "C1",
+      "name": "Santurtzi -Abando",
+      "network": "Bilbao"
+    },
+    {
+      "id": "60T0003C2",
+      "line": "C2",
+      "name": "Abando -Muskiz",
+      "network": "Bilbao"
+    },
+    {
+      "id": "60T0004C2",
+      "line": "C2",
+      "name": "Muskiz -Abando",
+      "network": "Bilbao"
+    },
+    {
+      "id": "60T0005C3",
+      "line": "C3",
+      "name": "Abando -Orduña",
+      "network": "Bilbao"
+    },
+    {
+      "id": "60T0006C3",
+      "line": "C3",
+      "name": "Orduña -Abando",
+      "network": "Bilbao"
+    },
+    {
+      "id": "60T0007C4",
+      "line": "C4",
+      "name": "Bilbao La Concordia -La Calzada",
+      "network": "Bilbao"
+    },
+    {
+      "id": "60T0008C4",
+      "line": "C4",
+      "name": "La Calzada -Bilbao La Concordia",
+      "network": "Bilbao"
+    },
+    {
+      "id": "60T0017C5",
+      "line": "C5",
+      "name": "Aranguren -Karranza",
+      "network": "Bilbao"
+    },
+    {
+      "id": "60T0018C5",
+      "line": "C5",
+      "name": "Karranza -Aranguren",
+      "network": "Bilbao"
+    },
+    {
+      "id": "60T0019C5",
+      "line": "C5",
+      "name": "-Bilbao La Concordia",
+      "network": "Bilbao"
+    },
+    {
+      "id": "60T0020C5",
+      "line": "C5",
+      "name": "Bilbao La Concordia -",
+      "network": "Bilbao"
+    },
+    {
+      "id": "60T0025C5",
+      "line": "C5",
+      "name": "-",
+      "network": "Bilbao"
+    },
+    {
+      "id": "61T0001C1",
+      "line": "C1",
+      "name": "Irun -Brincola",
+      "network": "Donostia / San Sebastián"
+    },
+    {
+      "id": "61T0002C1",
+      "line": "C1",
+      "name": "Brincola -Irun",
+      "network": "Donostia / San Sebastián"
+    },
+    {
+      "id": "61T0005C1",
+      "line": "C1",
+      "name": "-Donostia-San Sebastian",
+      "network": "Donostia / San Sebastián"
+    },
+    {
+      "id": "61T0006C1",
+      "line": "C1",
+      "name": "Donostia-San Sebastian -",
+      "network": "Donostia / San Sebastián"
+    }
+  ],
+  "stops": [
+    {
+      "id": "05451",
+      "name": "Bilbao la Concordia",
+      "lat": 43.2601901,
+      "lon": -2.9263839
+    },
+    {
+      "id": "05455",
+      "name": "Basurto Hospital",
+      "lat": 43.2597699,
+      "lon": -2.9538267
+    },
+    {
+      "id": "05457",
+      "name": "Zorrotza Zorrozgoiti",
+      "lat": 43.2740398,
+      "lon": -2.9740116
+    },
+    {
+      "id": "05459",
+      "name": "Santa Águeda",
+      "lat": 43.261857,
+      "lon": -2.9730218
+    },
+    {
+      "id": "05460",
+      "name": "Kastrexana",
+      "lat": 43.2554758,
+      "lon": -2.9721445
+    },
+    {
+      "id": "05461",
+      "name": "Irauregui",
+      "lat": 43.248418,
+      "lon": -2.9900734
+    },
+    {
+      "id": "05463",
+      "name": "Zaramillo",
+      "lat": 43.2332894,
+      "lon": -3.015904
+    },
+    {
+      "id": "05465",
+      "name": "La Quadra",
+      "lat": 43.222723,
+      "lon": -3.0249848
+    },
+    {
+      "id": "05467",
+      "name": "Sodupe",
+      "lat": 43.2020301,
+      "lon": -3.050517
+    },
+    {
+      "id": "05469",
+      "name": "Artxube",
+      "lat": 43.200993,
+      "lon": -3.0715031
+    },
+    {
+      "id": "05470",
+      "name": "Lambarri",
+      "lat": 43.2060733,
+      "lon": -3.0825107
+    },
+    {
+      "id": "05471",
+      "name": "Güeñes",
+      "lat": 43.2090276,
+      "lon": -3.0952113
+    },
+    {
+      "id": "05473",
+      "name": "Aranguren",
+      "lat": 43.2104561,
+      "lon": -3.108399
+    },
+    {
+      "id": "05474",
+      "name": "Aranguren-Apeadero",
+      "lat": 43.2103517,
+      "lon": -3.1140505
+    },
+    {
+      "id": "05475",
+      "name": "Zalla",
+      "lat": 43.2129096,
+      "lon": -3.1333368
+    },
+    {
+      "id": "05477",
+      "name": "Colegio",
+      "lat": 43.2112674,
+      "lon": -3.1381409
+    },
+    {
+      "id": "05479",
+      "name": "Ibarra",
+      "lat": 43.203959,
+      "lon": -3.1448388
+    },
+    {
+      "id": "05481",
+      "name": "La Herrera",
+      "lat": 43.2034521,
+      "lon": -3.1705687
+    },
+    {
+      "id": "05483",
+      "name": "Balmaseda",
+      "lat": 43.1963551,
+      "lon": -3.1899562
+    },
+    {
+      "id": "05484",
+      "name": "Mimetiz",
+      "lat": 43.2158138,
+      "lon": -3.1312555
+    },
+    {
+      "id": "05485",
+      "name": "La Calzada",
+      "lat": 43.1901154,
+      "lon": -3.1974062
+    },
+    {
+      "id": "05487",
+      "name": "Traslaviña",
+      "lat": 43.23329,
+      "lon": -3.198304
+    },
+    {
+      "id": "05489",
+      "name": "Artzentales",
+      "lat": 43.2355083,
+      "lon": -3.2133583
+    },
+    {
+      "id": "05493",
+      "name": "Villaverde de Trucios",
+      "lat": 43.24128,
+      "lon": -3.25054
+    },
+    {
+      "id": "05497",
+      "name": "Karrantza",
+      "lat": 43.238854,
+      "lon": -3.357827
+    },
+    {
+      "id": "11305",
+      "name": "Brinkola",
+      "lat": 43.0189865,
+      "lon": -2.3346811
+    },
+    {
+      "id": "11306",
+      "name": "Legazpi",
+      "lat": 43.0510385,
+      "lon": -2.3306103
+    },
+    {
+      "id": "11400",
+      "name": "Zumarraga",
+      "lat": 43.0870824,
+      "lon": -2.3202298
+    },
+    {
+      "id": "11402",
+      "name": "Ormáiztegui",
+      "lat": 43.0402752,
+      "lon": -2.256462
+    },
+    {
+      "id": "11404",
+      "name": "Beasain",
+      "lat": 43.0462687,
+      "lon": -2.2022994
+    },
+    {
+      "id": "11405",
+      "name": "Ordizia",
+      "lat": 43.0527547,
+      "lon": -2.1791923
+    },
+    {
+      "id": "11406",
+      "name": "Itsasondo",
+      "lat": 43.0683298,
+      "lon": -2.162485
+    },
+    {
+      "id": "11407",
+      "name": "Legorreta",
+      "lat": 43.0856948,
+      "lon": -2.1408977
+    },
+    {
+      "id": "11408",
+      "name": "Ikaztegieta",
+      "lat": 43.0940398,
+      "lon": -2.1255773
+    },
+    {
+      "id": "11409",
+      "name": "Alegia",
+      "lat": 43.1017599,
+      "lon": -2.09714
+    },
+    {
+      "id": "11500",
+      "name": "Tolosa",
+      "lat": 43.1354472,
+      "lon": -2.0790886
+    },
+    {
+      "id": "11501",
+      "name": "Tolosa-Centro",
+      "lat": 43.1393963,
+      "lon": -2.0741122
+    },
+    {
+      "id": "11502",
+      "name": "Anoeta",
+      "lat": 43.1626064,
+      "lon": -2.0703897
+    },
+    {
+      "id": "11503",
+      "name": "Billabona-Zizurkil",
+      "lat": 43.1891906,
+      "lon": -2.0553722
+    },
+    {
+      "id": "11504",
+      "name": "Andoain-Centro",
+      "lat": 43.2155738,
+      "lon": -2.0204595
+    },
+    {
+      "id": "11505",
+      "name": "Andoain",
+      "lat": 43.2220458,
+      "lon": -2.0156757
+    },
+    {
+      "id": "11506",
+      "name": "Urnieta",
+      "lat": 43.2474669,
+      "lon": -1.9884271
+    },
+    {
+      "id": "11507",
+      "name": "Hernani-Erdia",
+      "lat": 43.2664779,
+      "lon": -1.9726232
+    },
+    {
+      "id": "11508",
+      "name": "Hernani",
+      "lat": 43.2725113,
+      "lon": -1.9637735
+    },
+    {
+      "id": "11509",
+      "name": "Martutene",
+      "lat": 43.2991128,
+      "lon": -1.9561747
+    },
+    {
+      "id": "11510",
+      "name": "Loiola",
+      "lat": 43.3046746,
+      "lon": -1.9636294
+    },
+    {
+      "id": "11511",
+      "name": "San Sebastián-Donostia",
+      "lat": 43.3176961,
+      "lon": -1.9767172
+    },
+    {
+      "id": "11512",
+      "name": "Gros",
+      "lat": 43.3218457,
+      "lon": -1.9738835
+    },
+    {
+      "id": "11513",
+      "name": "Ategorrieta",
+      "lat": 43.3203225,
+      "lon": -1.9598127
+    },
+    {
+      "id": "11514",
+      "name": "Herrera",
+      "lat": 43.3193537,
+      "lon": -1.9370173
+    },
+    {
+      "id": "11515",
+      "name": "Pasaia",
+      "lat": 43.3189428,
+      "lon": -1.9171727
+    },
+    {
+      "id": "11516",
+      "name": "Lezo-Rentería",
+      "lat": 43.3159364,
+      "lon": -1.8994386
+    },
+    {
+      "id": "11518",
+      "name": "Ventas de Irún",
+      "lat": 43.3304116,
+      "lon": -1.8167813
+    },
+    {
+      "id": "11522",
+      "name": "Intxaurrondo",
+      "lat": 43.3200487,
+      "lon": -1.9517673
+    },
+    {
+      "id": "11600",
+      "name": "Irun",
+      "lat": 43.3395365,
+      "lon": -1.8012519
+    },
+    {
+      "id": "13100",
+      "name": "Orduña",
+      "lat": 42.9946191,
+      "lon": -3.0158139
+    },
+    {
+      "id": "13101",
+      "name": "Amurrio",
+      "lat": 43.049051,
+      "lon": -3.0020176
+    },
+    {
+      "id": "13102",
+      "name": "Salbio",
+      "lat": 43.074172,
+      "lon": -2.9993953
+    },
+    {
+      "id": "13103",
+      "name": "Luiaondo",
+      "lat": 43.0935926,
+      "lon": -2.9996644
+    },
+    {
+      "id": "13104",
+      "name": "Santa Cruz de Llodio",
+      "lat": 43.132863,
+      "lon": -2.9698375
+    },
+    {
+      "id": "13106",
+      "name": "Llodio",
+      "lat": 43.1423514,
+      "lon": -2.9606511
+    },
+    {
+      "id": "13107",
+      "name": "Areta",
+      "lat": 43.1451273,
+      "lon": -2.9433913
+    },
+    {
+      "id": "13108",
+      "name": "Arbide",
+      "lat": 43.1632587,
+      "lon": -2.9278362
+    },
+    {
+      "id": "13109",
+      "name": "Arrankudiaga",
+      "lat": 43.1694994,
+      "lon": -2.9184485
+    },
+    {
+      "id": "13110",
+      "name": "Ugao-Miraballes",
+      "lat": 43.1790833,
+      "lon": -2.902696
+    },
+    {
+      "id": "13111",
+      "name": "Arrigorriaga",
+      "lat": 43.2100868,
+      "lon": -2.8885723
+    },
+    {
+      "id": "13112",
+      "name": "Basauri",
+      "lat": 43.2235298,
+      "lon": -2.8823858
+    },
+    {
+      "id": "13113",
+      "name": "Bidebieta-Basauri",
+      "lat": 43.237057,
+      "lon": -2.8894856
+    },
+    {
+      "id": "13114",
+      "name": "Ollargan",
+      "lat": 43.2424974,
+      "lon": -2.9164564
+    },
+    {
+      "id": "13115",
+      "name": "Bakiola",
+      "lat": 43.1769858,
+      "lon": -2.90907
+    },
+    {
+      "id": "13116",
+      "name": "Iñarratxu",
+      "lat": 43.0358243,
+      "lon": -3.0038794
+    },
+    {
+      "id": "13117",
+      "name": "Arakaldo",
+      "lat": 43.1535592,
+      "lon": -2.9382027
+    },
+    {
+      "id": "13118",
+      "name": "Abaroa-San Miguel",
+      "lat": 43.225648,
+      "lon": -2.8871139
+    },
+    {
+      "id": "13119",
+      "name": "La Peña de Bilbao",
+      "lat": 43.2401669,
+      "lon": -2.9240429
+    },
+    {
+      "id": "13120",
+      "name": "Miribilla",
+      "lat": 43.250429,
+      "lon": -2.9305155
+    },
+    {
+      "id": "13121",
+      "name": "Amurrio Iparralde",
+      "lat": 43.0578453,
+      "lon": -2.9960659
+    },
+    {
+      "id": "13200",
+      "name": "Bilbao-Intermod. Abando Indalecio Prieto",
+      "lat": 43.2601304,
+      "lon": -2.9285592
+    },
+    {
+      "id": "13205",
+      "name": "Zabalburu",
+      "lat": 43.2567911,
+      "lon": -2.9322841
+    },
+    {
+      "id": "13206",
+      "name": "Ametzola",
+      "lat": 43.2547065,
+      "lon": -2.9436598
+    },
+    {
+      "id": "13207",
+      "name": "Autonomía",
+      "lat": 43.2581339,
+      "lon": -2.9460321
+    },
+    {
+      "id": "13208",
+      "name": "San Mamés",
+      "lat": 43.2615306,
+      "lon": -2.9488341
+    },
+    {
+      "id": "13303",
+      "name": "Olabeaga",
+      "lat": 43.2643804,
+      "lon": -2.9553272
+    },
+    {
+      "id": "13304",
+      "name": "Zorrotza",
+      "lat": 43.2778039,
+      "lon": -2.9721188
+    },
+    {
+      "id": "13305",
+      "name": "Lutxana-Barakaldo",
+      "lat": 43.2878137,
+      "lon": -2.9754132
+    },
+    {
+      "id": "13400",
+      "name": "Desertu-Barakaldo",
+      "lat": 43.3000264,
+      "lon": -2.984409
+    },
+    {
+      "id": "13401",
+      "name": "Sestao",
+      "lat": 43.3085201,
+      "lon": -2.9940107
+    },
+    {
+      "id": "13402",
+      "name": "La Iberia",
+      "lat": 43.3127031,
+      "lon": -3.0044959
+    },
+    {
+      "id": "13403",
+      "name": "Portugalete",
+      "lat": 43.318676,
+      "lon": -3.0152296
+    },
+    {
+      "id": "13404",
+      "name": "Peñota",
+      "lat": 43.3263563,
+      "lon": -3.0234574
+    },
+    {
+      "id": "13405",
+      "name": "Santurtzi",
+      "lat": 43.3286605,
+      "lon": -3.0295685
+    },
+    {
+      "id": "13501",
+      "name": "Galindo",
+      "lat": 43.3041349,
+      "lon": -3.0101966
+    },
+    {
+      "id": "13502",
+      "name": "Trápaga",
+      "lat": 43.3030265,
+      "lon": -3.0169907
+    },
+    {
+      "id": "13503",
+      "name": "Valle de Trápaga/Trapagaran",
+      "lat": 43.3014842,
+      "lon": -3.0287951
+    },
+    {
+      "id": "13504",
+      "name": "Ortuella",
+      "lat": 43.3115122,
+      "lon": -3.0603549
+    },
+    {
+      "id": "13505",
+      "name": "Putxeta",
+      "lat": 43.3156801,
+      "lon": -3.0911356
+    },
+    {
+      "id": "13506",
+      "name": "Muskiz",
+      "lat": 43.3215111,
+      "lon": -3.1123207
+    },
+    {
+      "id": "13507",
+      "name": "Urioste",
+      "lat": 43.3075315,
+      "lon": -3.041072
+    },
+    {
+      "id": "13508",
+      "name": "Gallarta",
+      "lat": 43.3193319,
+      "lon": -3.0674521
+    },
+    {
+      "id": "13509",
+      "name": "Sagrada Familia",
+      "lat": 43.3082365,
+      "lon": -3.0528979
+    }
+  ]
+}

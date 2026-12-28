@@ -1,0 +1,21 @@
+{
+  "title": "Visor Interactivo de Riesgos y Emergencias de Euskadi",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "doi": "10.5281/zenodo.25657971",
+  "description": "Visor informativo, académico y divulgativo de riesgos, emergencias y comunicaciones para Euskadi y su entorno. Autor: Sendoa Ballesteros Peña. La afiliación Euskal Herriko Unibertsitatea / Universidad del País Vasco (EHU) no implica respaldo institucional. Los contenidos originales del autor están bajo CC BY 4.0; la licencia del código original requiere una decisión expresa del autor. Los materiales y datos de terceros conservan sus condiciones.",
+  "creators": [
+    {
+      "name": "Ballesteros Peña, Sendoa",
+      "affiliation": "Euskal Herriko Unibertsitatea / Universidad del País Vasco (EHU)"
+    }
+  ],
+  "keywords": [
+    "Euskadi",
+    "datos públicos",
+    "conocimiento situacional",
+    "emergencias",
+    "meteorología"
+  ],
+  "language": "spa"
+}

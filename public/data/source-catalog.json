@@ -1,0 +1,374 @@
+{
+  "updatedAt": "2026-12-27T19:23:44.467Z",
+  "sources": {
+    "traffic": {
+      "ttl": 60000,
+      "name": "Tráfico · Gobierno Vasco",
+      "url": "https://apps.trafikoa.euskadi.eus/servicios/IncidenciasTDT/IncidenciasTrafikoTDTGeo",
+      "nature": "incidencias viarias publicadas",
+      "official": true,
+      "coverage": "Carreteras incluidas en Trafikoa; cobertura no exhaustiva",
+      "license": "Gobierno Vasco · condiciones de reutilización y atribución de Open Data Euskadi",
+      "units": "Ubicación, carretera, estado y fechas originales"
+    },
+    "stations": {
+      "ttl": 86400000,
+      "name": "Estaciones · Euskalmet",
+      "url": "https://www.euskalmet.euskadi.eus/vamet/stations/stationList/webmet00-stationList.json",
+      "nature": "inventario de estaciones meteorológicas y aforos",
+      "official": true,
+      "coverage": "Euskadi, recorte por el límite oficial con sus huecos",
+      "license": "Euskalmet / Gobierno Vasco · datos provisionales; consultar ficha y aviso legal",
+      "units": "Lecturas al abrir: °C, %, km/h, mm, m, m³/s según sensor"
+    },
+    "gateways": {
+      "ttl": 600000,
+      "name": "Pasarelas · Packet Broker / TTN",
+      "url": "https://mapper.packetbroker.net/api/v2/gateways?distanceWithin%5Blatitude%5D=42.95&distanceWithin%5Blongitude%5D=-2.55&distanceWithin%5Bdistance%5D=100000&limit=1000&offset=0",
+      "nature": "ubicaciones y estado declarados por pasarelas TTN",
+      "official": false,
+      "coverage": "Consulta regional Packet Broker y filtro CAV; no mapa de cobertura radioeléctrica",
+      "license": "The Things Network / Packet Broker · atribución; revisar condiciones para redistribución",
+      "units": "Estado publicado y fecha del registro; no última recepción"
+    },
+    "cameras": {
+      "ttl": 86400000,
+      "name": "Cámaras · fuentes públicas",
+      "url": "https://opendata.euskadi.eus/catalogo/-/camaras-de-trafico-de-las-administraciones-publicas-de-euskadi/",
+      "nature": "inventario; imágenes públicas bajo demanda",
+      "official": true,
+      "coverage": "Trafikoa, Bizkaia y Vitoria; no todas las administraciones",
+      "license": "Cada administración conserva los derechos y condiciones de sus imágenes; no se archivan",
+      "units": "Hora de consulta; captura no confirmada si no la publica la fuente"
+    },
+    "radio": {
+      "ttl": 3600000,
+      "minAttempt": 3600000,
+      "name": "Radio · HamQSL / N0NBH",
+      "url": "https://www.hamqsl.com/solarxml.php",
+      "nature": "indicadores solares y orientación HF general",
+      "official": false,
+      "coverage": "Planetario; sin predicción de un enlace concreto",
+      "license": "HamQSL / N0NBH · crédito obligatorio; máximo una consulta compartida por hora",
+      "units": "SFI, K original, km/s y demás índices publicados"
+    },
+    "radar": {
+      "ttl": 300000,
+      "name": "Radar · RainViewer",
+      "url": "https://api.rainviewer.com/public/weather-maps.json",
+      "nature": "mosaicos de radar pasados",
+      "official": false,
+      "coverage": "Disponibilidad del mosaico RainViewer; no cobertura uniforme garantizada",
+      "license": "RainViewer · atribución y condiciones de su API gratuita; sin SLA",
+      "units": "Ecos de radar; hora de generación del mosaico, no lluvia acumulada"
+    },
+    "sea": {
+      "ttl": 300000,
+      "name": "Estado de la mar · Euskalmet",
+      "url": "https://www.euskalmet.euskadi.eus/la-mar/informacion-oceano-meteorologica/",
+      "nature": "lecturas de plataformas oceano-meteorológicas",
+      "official": true,
+      "coverage": "Plataformas de Bilbao y Pasaia con ficheros de lecturas utilizables; disponibilidad por parámetro",
+      "license": "Euskalmet / Gobierno Vasco · observaciones provisionales",
+      "units": "Oleaje en m; periodos en s; agua en °C; viento en km/h"
+    },
+    "tides": {
+      "ttl": 300000,
+      "name": "Mareas · Puertos del Estado / EUSKOOS",
+      "url": "https://portus.puertos.es/",
+      "nature": "niveles observados por mareógrafos",
+      "official": true,
+      "coverage": "Bilbao REDMAR 3114 y Pasaia DAEM–AZTI, referencia próxima a Donostia",
+      "license": "Puertos del Estado y DAEM–AZTI / EUSKOOS; respetar referencias y atribuciones",
+      "units": "Metros sobre el cero de cada instrumento; no comparables entre estaciones"
+    },
+    "sdr": {
+      "ttl": 1800000,
+      "name": "Receptores SDR · Radio Club Foronda",
+      "url": "https://www.ea2rcf.org/RXonline/receptores.html",
+      "nature": "directorio de receptores y comprobación de acceso web",
+      "official": false,
+      "coverage": "Receptor KiwiSDR de Radio Club Foronda que respondió en la validación",
+      "license": "Cada receptor y operador aplica sus condiciones; audio en su propia web",
+      "units": "Disponibilidad web; no certifica plazas ni funcionamiento del audio"
+    },
+    "alerts": {
+      "ttl": 300000,
+      "name": "Avisos meteorológicos · Euskalmet",
+      "url": "https://www.euskalmet.euskadi.eus/vamet/meteoadversa/es/webmet00-latest.html",
+      "nature": "boletín meteorológico oficial",
+      "official": true,
+      "coverage": "Euskadi, hoy y dos días siguientes según el boletín; comprobar zonas y franjas",
+      "license": "Euskalmet / Gobierno Vasco; preservar texto, fechas y niveles oficiales",
+      "units": "Niveles oficiales; no polígonos ES-Alert ni detección por umbral propio"
+    },
+    "flood": {
+      "ttl": 86400000,
+      "name": "Zonas inundables · URA / geoEuskadi",
+      "url": "https://www.geo.euskadi.eus/geoeuskadi/rest/services/V06GIS/URA_CAS_EUS/MapServer/190?f=pjson",
+      "nature": "cartografía de peligrosidad potencial",
+      "official": true,
+      "coverage": "Zonas estudiadas por URA; no todas las posibles inundaciones",
+      "license": "URA / geoEuskadi · consultar ficha de cartografía de inundabilidad y atribuir",
+      "units": "Periodos T10, T100, T500; no estado de inundación actual"
+    },
+    "air": {
+      "ttl": 86400000,
+      "name": "Calidad del aire · Gobierno Vasco",
+      "url": "https://api.euskadi.eus/air-quality/stations",
+      "nature": "red oficial de calidad del aire",
+      "official": true,
+      "coverage": "62 ubicaciones en Euskadi en la consulta de validación",
+      "license": "Gobierno Vasco · API Open Data; mediciones horarias provisionales",
+      "units": "Unidad original por contaminante; ICA solo si el proveedor lo facilita"
+    },
+    "quakes": {
+      "ttl": 300000,
+      "name": "Sismos · SismoLive / IGN",
+      "url": "https://sismolive-api.saulcastillo.es/api/areas",
+      "nature": "catálogo sísmico IGN distribuido por SismoLive",
+      "official": false,
+      "coverage": "Euskadi y hasta 300 km; filtro elegido en la interfaz; últimas 24 h",
+      "license": "IGN como origen, SismoLive como distribuidor; datos sujetos a revisión",
+      "units": "Magnitud y tipo, profundidad km, origen UTC"
+    },
+    "space": {
+      "ttl": 300000,
+      "name": "Actividad geomagnética y auroras · NOAA SWPC",
+      "url": "https://www.swpc.noaa.gov/products/aurora-30-minute-forecast",
+      "nature": "índice Kp planetario y predicción auroral OVATION",
+      "official": true,
+      "coverage": "Planetario; muestreo de OVATION en una ventana alrededor de Euskadi",
+      "license": "NOAA SWPC; atribución y ausencia de respaldo institucional",
+      "units": "Kp de tres horas; puntuación del modelo auroral, no probabilidad local calibrada"
+    },
+    "forecast": {
+      "name": "Predicción meteorológica · Open-Meteo",
+      "url": "https://open-meteo.com/en/docs",
+      "ttl": 900000,
+      "nature": "predicción por modelos; no observación de estación",
+      "official": false,
+      "coverage": "Tres ubicaciones de capitales; predicción horaria de siete días",
+      "schemaVersion": 3,
+      "license": "Datos CC BY 4.0; API gratuita para uso no comercial",
+      "units": "°C, %, km/h, mm, m de visibilidad, hPa e índice UV; día agregado UTC"
+    },
+    "marine": {
+      "name": "Predicción de nivel y oleaje · Open-Meteo / Copernicus",
+      "url": "https://open-meteo.com/en/docs/marine-weather-api",
+      "ttl": 3600000,
+      "nature": "predicción numérica costera; cero MSL",
+      "official": false,
+      "coverage": "Dos celdas frente a Bilbao y Pasaia, aproximadamente 8 km; siete días",
+      "license": "CC BY 4.0; precisión limitada junto a la costa",
+      "units": "Nivel en m MSL con mareas y otros procesos, oleaje m; no almanaque náutico"
+    },
+    "mesh": {
+      "name": "Meshtastic · MeshMap",
+      "url": "https://meshmap.net/nodes.json",
+      "ttl": 600000,
+      "nature": "ubicaciones públicas declaradas por nodos MQTT",
+      "official": false,
+      "coverage": "Nodos publicados en MQTT de MeshMap hasta 300 km del límite; filtro elegido",
+      "license": "Servicio público; condiciones de redistribución a confirmar antes de una publicación amplia",
+      "units": "Ubicación y precisión declaradas; última publicación conocida"
+    },
+    "heat": {
+      "name": "Focos térmicos · NASA FIRMS MODIS",
+      "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/modis-c6.1/csv/MODIS_C6_1_Europe_24h.csv",
+      "ttl": 900000,
+      "nature": "detección satelital; no incendio confirmado",
+      "official": true,
+      "coverage": "MODIS Europa 24 h, recortado a Euskadi y entorno hasta 300 km",
+      "license": "NASA FIRMS; atribución NASA LANCE / FIRMS, MODIS",
+      "units": "Detección UTC, potencia radiativa FRP en MW cuando exista; no incendio confirmado"
+    },
+    "v16": {
+      "name": "V16 · DGT NAP DATEX II 3.7",
+      "url": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "ttl": 300000,
+      "nature": "avisos viarios publicados con referencia explícita V16",
+      "official": true,
+      "coverage": "Solo referencias V16 activas del NAP DGT, hasta 300 km; cobertura CAV incompleta",
+      "license": "DGT NAP · consulta pública validada; revisar condiciones de reutilización antes de difusión amplia",
+      "units": "Ubicación y tiempos DATEX con zona explícita; descarta fechas futuras"
+    },
+    "dea": {
+      "name": "Registro de DEA · Gobierno Vasco / geoEuskadi",
+      "url": "https://www.geo.euskadi.eus/geoeuskadi/rest/services/U11/SALUD_CAS/MapServer/122",
+      "ttl": 86400000,
+      "nature": "registro de instalaciones; disponibilidad técnica no verificada",
+      "official": true,
+      "coverage": "Registro de DEA de Euskadi; no certifica mantenimiento ni acceso en tiempo real",
+      "license": "Gobierno Vasco / geoEuskadi · registro público; se omiten números de serie",
+      "units": "Horario textual, ubicación e instalación; distancia en línea recta si se solicita"
+    },
+    "spaceScales": {
+      "name": "Escalas y avisos · NOAA SWPC",
+      "url": "https://services.swpc.noaa.gov/products/noaa-scales.json",
+      "ttl": 300000,
+      "nature": "indicadores globales y avisos oficiales",
+      "official": true,
+      "coverage": "Escalas planetarias NOAA G/S/R y previsión publicada; sin incidencia local inferida",
+      "license": "NOAA SWPC · datos oficiales, atribución sin aval institucional",
+      "units": "Escalas 0–5, probabilidades publicadas %, fecha UTC de cada producto"
+    },
+    "approaches": {
+      "name": "Asteroides próximos · NASA JPL CNEOS",
+      "url": "https://ssd-api.jpl.nasa.gov/cad.api",
+      "ttl": 86400000,
+      "nature": "predicción orbital científica; no alerta automática de impacto",
+      "official": true,
+      "coverage": "Aproximaciones NASA JPL en siete días y distancia menor de 0,05 UA",
+      "schemaVersion": 2,
+      "license": "NASA JPL CNEOS · atribución; consultar condiciones y precisión científica",
+      "units": "Distancia UA convertida a km, velocidad km/s, fecha publicada TDB; sin probabilidad de impacto"
+    },
+    "capitalObservations": {
+      "name": "Observaciones de las capitales · Euskalmet",
+      "url": "https://www.euskalmet.euskadi.eus/observacion/datos-de-estaciones/",
+      "ttl": 300000,
+      "nature": "medición de estaciones de referencia",
+      "official": true,
+      "coverage": "Zorrotza, Santa Clara y Gasteiz; referencias puntuales próximas a las capitales",
+      "license": "Euskalmet / Gobierno Vasco · lecturas públicas provisionales",
+      "units": "°C, %, km/h, mm según sensor; hora original sin zona explícita"
+    },
+    "mobility": {
+      "name": "Avisos de transporte · Metro Bilbao, Dbus y Alavabus",
+      "url": "https://www.metrobilbao.eus/es/open-data/dataset/api-guide",
+      "ttl": 300000,
+      "official": true,
+      "nature": "avisos publicados por tres operadores; sin estimación de espera ni puntualidad",
+      "coverage": "Metro Bilbao; autobuses Dbus de Donostia y Alavabus de Álava",
+      "license": "Condiciones de cada operador indicadas en la ficha",
+      "units": "Publicación original; las fechas Metro carecen de zona explícita"
+    },
+    "radiation": {
+      "name": "Radiación ambiental diaria · Gobierno Vasco",
+      "url": "https://www.euskadi.eus/web01-a2indust/es/ad31aVigilanciaWar?locale=es",
+      "ttl": 3600000,
+      "official": true,
+      "nature": "media diaria de tasa de dosis equivalente ambiental H*(10)",
+      "coverage": "Red radiológica del Gobierno Vasco, estaciones en Euskadi y Cerroja en su entorno",
+      "license": "Gobierno Vasco · cifras de consulta pública con atribución; sin licencia específica declarada en la aplicación",
+      "units": "nSv/h de tasa de dosis equivalente ambiental H*(10), media diaria; fechas de medición y modificación sin hora"
+    },
+    "radiationHistory": {
+      "name": "Histórico radiológico diario · Gobierno Vasco",
+      "url": "https://www.euskadi.eus/ad31aVigilanciaWar/evolucion",
+      "ttl": 3600000,
+      "official": true,
+      "nature": "serie de medias diarias de tasa de dosis H*(10)",
+      "coverage": "Histórico publicado de las ocho estaciones, aproximadamente un mes",
+      "license": "Gobierno Vasco · datos numéricos de consulta pública y atribución; sin licencia específica declarada en la aplicación",
+      "units": "nSv/h; una media por fecha de calendario, sin hora de medida"
+    },
+    "rar": {
+      "name": "Red de Alerta a la Radiactividad · Protección Civil",
+      "url": "https://www.proteccioncivil.es/coordinacion/redes/rar",
+      "ttl": 3600000,
+      "schemaVersion": 2,
+      "official": true,
+      "nature": "valor gamma publicado; agregación no especificada",
+      "units": "µSv/h originales; equivalencia nSv/h, fecha original",
+      "coverage": "Euskadi y entorno de hasta 300 km, recortable en la interfaz",
+      "license": "Origen: Dirección General de Protección Civil y Emergencias. Atribución y conservación de fechas conforme a su aviso legal; sin aval institucional"
+    },
+    "storms": {
+      "name": "Tormentas y actividad eléctrica · Euskalmet / EUMETSAT",
+      "url": "https://www.euskalmet.euskadi.eus/vamet/radar_ray/es/webmet00-latest.html",
+      "ttl": 300000,
+      "schemaVersion": 1,
+      "official": true,
+      "nature": "imágenes de observación LINET y actividad óptica de destellos por satélite",
+      "units": "Productos gráficos; no se calculan recuentos locales",
+      "coverage": "Euskadi y entorno. Coberturas de LINET y del instrumento LI diferentes.",
+      "license": "Atribución Euskalmet / Gobierno Vasco y EUMETSAT. WMS público sin restricciones de acceso declaradas. No se redistribuyen series de impactos ni se generan alarmas propias."
+    },
+    "seismicStations": {
+      "name": "Estaciones y acceso a registros sísmicos · IGN / EPOS-France",
+      "url": "https://www.fdsn.org/",
+      "ttl": 300000,
+      "schemaVersion": 3,
+      "nature": "inventario y comprobación de registros públicos; sin detección propia de terremotos",
+      "units": "Señal original en cuentas digitales; fechas UTC",
+      "coverage": "Euskadi y entorno hasta 300 km; ámbito inicial 150 km",
+      "license": "Atribución IGN, redes FDSN y EPOS-France/RESIF. Se conserva el acceso de cada canal; no se consultan canales autenticados."
+    },
+    "coastal": {
+      "name": "Costa por zonas · Open-Meteo",
+      "url": "https://open-meteo.com/en/docs/marine-weather-api",
+      "ttl": 3600000,
+      "nature": "predicción horaria de modelos marinos y atmosféricos; no medición",
+      "official": false,
+      "coverage": "Once sectores de la costa de Bizkaia y Gipuzkoa; celda del modelo indicada por variable",
+      "units": "Olas en m; periodos en s; temperatura en °C; viento en km/h; direcciones de procedencia en grados",
+      "license": "Datos CC BY 4.0, atribución Open-Meteo y proveedores; API gratuita de uso no comercial"
+    },
+    "hydrology": {
+      "name": "Lecturas de aforos · Euskalmet",
+      "url": "https://www.euskalmet.euskadi.eus/observacion/datos-de-estaciones/",
+      "ttl": 300000,
+      "official": true,
+      "nature": "medición puntual de nivel y caudal por estación",
+      "coverage": "Aforos publicados de Euskadi, con respuesta individual",
+      "license": "Euskalmet / Gobierno Vasco · datos provisionales; atribución",
+      "units": "Nivel en m, caudal en m³/s; fecha y hora originales sin zona explícita"
+    },
+    "airSummary": {
+      "name": "Calidad del aire por municipio · Gobierno Vasco",
+      "url": "https://www.euskadi.eus/informacion-sobre-la-calidad-del-aire/web01-a2ingair/es/",
+      "ttl": 300000,
+      "schemaVersion": 1,
+      "official": true,
+      "nature": "mediciones horarias provisionales e ICA publicado por estación",
+      "coverage": "Estaciones de la red de Euskadi, agrupadas por municipio",
+      "license": "Gobierno Vasco / Open Data Euskadi · atribución; datos provisionales",
+      "units": "Unidades originales por contaminante; fecha de observación ISO con zona explícita"
+    },
+    "pollen": {
+      "name": "Polen previsto · CAMS / Open-Meteo",
+      "url": "https://open-meteo.com/en/docs/air-quality-api",
+      "ttl": 3600000,
+      "schemaVersion": 2,
+      "nature": "predicción horaria de modelo europeo; no recuento medido",
+      "official": false,
+      "coverage": "Municipios de Euskadi del catálogo ambiental; celda CAMS europea de unos 11 km",
+      "license": "Datos CC BY 4.0; atribución CAMS/Copernicus y Open-Meteo; servicio gratuito de uso no comercial",
+      "units": "Granos de polen por m³, por tipo"
+    },
+    "sentry": {
+      "name": "Riesgos de impacto · NASA CNEOS / Sentry",
+      "url": "https://cneos.jpl.nasa.gov/sentry/",
+      "ttl": 21600000,
+      "minAttempt": 1800000,
+      "nature": "estimaciones orbitales de probabilidad acumulada; sujetas a revisión",
+      "official": true,
+      "coverage": "Global; 87 objetos con mayor probabilidad publicada y sus periodos de evaluación",
+      "license": "Datos NASA/JPL; atribución CNEOS/Sentry y política de uso del servicio SSD",
+      "units": "Diámetro estimado m; probabilidad 0–1; Palermo sin unidades; periodo en años"
+    },
+    "mountainWeather": {
+      "name": "Montaña · predicción Open-Meteo",
+      "url": "https://open-meteo.com/en/docs",
+      "ttl": 900000,
+      "nature": "predicción de modelos con altitud solicitada; no estación de cumbre",
+      "official": false,
+      "units": "°C, km/h, mm, cm de nevada, m de espesor y cota 0 °C",
+      "coverage": "Quince puntos del norte peninsular: Euskadi, Cordillera Cantábrica, Picos de Europa, Sistema Ibérico y Pirineos",
+      "license": "Predicción CC BY 4.0 · Open-Meteo y proveedores; API gratuita no comercial. Coordenadas © OpenStreetMap contributors · ODbL 1.0"
+    },
+    "landscapeCameras": {
+      "name": "Webcams de montaña · proveedores originales",
+      "url": "https://gorbeiakoaterpea.eus/es/aterpea/webcam/",
+      "ttl": 300000,
+      "schemaVersion": 2,
+      "nature": "catálogo de imágenes públicas, comprobadas bajo demanda",
+      "official": false,
+      "coverage": "Gorbea, Valdezcaray, Alto Campoo y ocho refugios pirenaicos",
+      "units": "Imagen y fecha del archivo cuando se publica",
+      "license": "Derechos de cada proveedor. Sin licencia abierta de redistribución acreditada; acceso al original y consulta bajo demanda, sin archivo histórico de imágenes."
+    }
+  }
+}
