@@ -27,7 +27,7 @@ Se conserva la base utilizable del prototipo anterior, inventariado en [INVENTAR
 | Alertas | Centro transversal, deduplicación, historial local, lectura/caducidad, categorías/umbral, sonido optativo y notificaciones con permiso | Sin push o garantía con web cerrada. Cortes y anomalías térmicas se clasifican como información |
 | Actualización | Ciclo cinco minutos, botón independiente, caché y estados de antigüedad/error | No es una suscripción instantánea a bases de datos; datos nuevos aparecen en la consulta posterior |
 | GitHub Pages | Rutas relativas, JSON, recolector Node y workflow; prueba con prefijo de repositorio | Preparado/probado localmente; sin repositorio remoto o despliegue ejecutado |
-| Autoría/DOI/legal | Autor, afiliación sin aval, correo, CC BY de contenidos, privacidad/terceros, citación y DOI del proyecto | DOI 10.5281/zenodo.25657970. Código sin licencia adicional autorizada |
+| Autoría/DOI/legal | Autor, afiliación sin aval, correo, CC BY de contenidos, privacidad/terceros, citación y DOI del proyecto | DOI 10.5281/zenodo.25657970. Código original bajo [MIT](LICENSE) |
 
 Las consultas reales y sus estados HTTP se conservan en el CSV de ampliación. El inventario distingue mediciones, registros, modelos, avisos y simples referencias externas. Un HTTP 200 no demuestra actualidad, ausencia de incidencias o permiso de redistribución.
 

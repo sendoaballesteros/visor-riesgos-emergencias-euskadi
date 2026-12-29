@@ -7,7 +7,7 @@ CITATION.cff y Acerca de usan el DOI general de todas las versiones. .zenodo.jso
 Antes de una publicación externa:
 
 1. Revisar la distribución y los derechos de cada fuente, especialmente imágenes, MeshMap y productos sin licencia específica contrastada. Los JSON son una copia temporal de consulta; no un archivo autorizado de redistribución ilimitada.
-2. Elegir expresamente la licencia del código original. `.zenodo.json` omite el campo `license` para no aplicar CC BY 4.0 a todo el paquete de software por defecto. Es un borrador de metadatos que requiere completar este punto en el depósito.
+2. El código original de Euskadi Observa se distribuye bajo la [licencia MIT](LICENSE). La documentación y los contenidos divulgativos originales se distribuyen bajo CC BY 4.0. Al preparar cada depósito, conservar los avisos de terceros y comprobar que la licencia del software figure como MIT.
 3. Utilizar el DOI del proyecto y completar los metadatos y archivos de citación al publicar el depósito.
 4. Crear el repositorio autorizado, añadir el contenido de esta carpeta como raíz y revisar el workflow preparado. No subir cachés privadas, `.env`, claves ni registros.
 5. Ejecutar las pruebas y generar los archivos estáticos. Crear una release con código, documentación, licencias y notas de limitaciones. El ZIP de entrega permite revisar ese contenido previamente.

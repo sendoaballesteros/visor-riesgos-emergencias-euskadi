@@ -2,7 +2,7 @@ Los contenidos originales de documentación y divulgación cuyos derechos corres
 
 La reutilización de esos contenidos requiere reconocer la autoría, enlazar la licencia e indicar los cambios. La afiliación Euskal Herriko Unibertsitatea / Universidad del País Vasco (EHU) no implica aval institucional ni autoriza a utilizar sus logotipos.
 
-No se ha añadido una licencia MIT, Apache u otra licencia al código original. Esa decisión queda pendiente de autorización expresa del titular. CC BY 4.0 no se extiende por este aviso a las bibliotecas, los datos, las imágenes o la cartografía de terceros.
+El código original de Sendoa Ballesteros Peña se distribuye bajo la [licencia MIT](LICENSE). Las bibliotecas, los datos, las imágenes y la cartografía de terceros conservan sus propias condiciones. Ni MIT ni CC BY 4.0 se aplican a esos materiales por este aviso.
 
 Bibliotecas incluidas:
 

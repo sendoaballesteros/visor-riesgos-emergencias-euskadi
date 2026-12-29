@@ -2,7 +2,7 @@
 
 [Acceder al visor](https://sendoaballesteros.github.io/visor-riesgos-emergencias-euskadi/) · [Repositorio](https://github.com/sendoaballesteros/visor-riesgos-emergencias-euskadi).
 
-**Cita del proyecto** — Ballesteros-Peña, S. (2026). *Euskadi Observa: Visor interactivo de riesgos y emergencias de Euskadi* (versión 1.1.0) [Software]. Zenodo. [10.5281/zenodo.25657970](https://doi.org/10.5281/zenodo.25657970). Este DOI representa todas las versiones. La primera entrega conserva su DOI específico [10.5281/zenodo.25657971](https://doi.org/10.5281/zenodo.25657971).
+**Cita del proyecto** — Ballesteros Peña, S. (2026). *Euskadi Observa: Visor interactivo de riesgos y emergencias de Euskadi* (versión 1.1.0) [Software]. Zenodo. [10.5281/zenodo.25657970](https://doi.org/10.5281/zenodo.25657970). Este DOI representa todas las versiones. La primera entrega conserva su DOI específico [10.5281/zenodo.25657971](https://doi.org/10.5281/zenodo.25657971).
 
 Cambios de esta entrega: [VERSION_1.1.0.md](VERSION_1.1.0.md). Revisión de tráfico, actualización y recuperación ante fallos. El historial de la primera entrega se conserva en [VERSION_1.0.0.md](VERSION_1.0.0.md).
 
@@ -50,7 +50,7 @@ Pruebas:
 node --test *.test.cjs
 ```
 
-No se han contratado servicios ni incorporado analítica. Los materiales de terceros conservan sus licencias. CC BY 4.0 se aplica a los contenidos originales del autor; la licencia del código original requiere autorización expresa del titular.
+No se han contratado servicios ni incorporado analítica. Los materiales de terceros conservan sus licencias. El código original de Euskadi Observa se distribuye bajo la [licencia MIT](LICENSE). La documentación y los contenidos divulgativos originales se distribuyen bajo CC BY 4.0.
 
 Revisión del 26/12/2026: avisos Euskalmet en la cabecera; datos de Metro Bilbao, Dbus y Alavabus dentro del panel; actividad geomagnética y auroras con indicadores y evolución Kp. Se retiran los fondos que devolvían errores o exigían clave. Véase [INTEGRACIONES_NUEVAS.md](INTEGRACIONES_NUEVAS.md) para fuentes, límites y viabilidad de farmacias y radiación.
 
