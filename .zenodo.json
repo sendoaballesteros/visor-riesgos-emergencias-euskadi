@@ -1,5 +1,5 @@
 {
-  "title": "Visor Interactivo de Riesgos y Emergencias de Euskadi",
+  "title": "Euskadi Observa: Visor interactivo de riesgos y emergencias de Euskadi",
   "upload_type": "software",
   "version": "1.0.0",
   "doi": "10.5281/zenodo.25657971",
@@ -7,7 +7,8 @@
   "creators": [
     {
       "name": "Ballesteros Peña, Sendoa",
-      "affiliation": "Euskal Herriko Unibertsitatea / Universidad del País Vasco (EHU)"
+      "affiliation": "Euskal Herriko Unibertsitatea / Universidad del País Vasco (EHU)",
+      "orcid": "0000-0001-5344-6880"
     }
   ],
   "keywords": [
