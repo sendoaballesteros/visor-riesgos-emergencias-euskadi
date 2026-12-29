@@ -1,8 +1,8 @@
-Publicación en GitHub y Zenodo · versión 1.0.0.
+Publicación en GitHub y Zenodo · versión 1.1.0.
 
-DOI del proyecto: [10.5281/zenodo.25657971](https://doi.org/10.5281/zenodo.25657971).
+DOI del proyecto: [10.5281/zenodo.25657970](https://doi.org/10.5281/zenodo.25657970).
 
-CITATION.cff, Acerca de y .zenodo.json incluyen la versión, autoría y DOI del proyecto.
+CITATION.cff y Acerca de usan el DOI general de todas las versiones. .zenodo.json incluye ese DOI como relación isVersionOf, sin asignarlo como DOI de un depósito nuevo. Para conservar esta familia de versiones, crear la nueva versión desde el registro existente de Zenodo, no un depósito independiente. La integración automática GitHub–Zenodo no se activa sobre otro registro sin comprobar que conserva esta familia.
 
 Antes de una publicación externa:
 

@@ -1,8 +1,8 @@
 cff-version: 1.2.0
-message: "Para citar la versión 1 de Euskadi Observa, utilice el DOI del depósito en Zenodo."
+message: "Para citar Euskadi Observa, utilice el DOI general de todas las versiones. Consulte PUBLICACION.md."
 type: software
 title: "Euskadi Observa: Visor interactivo de riesgos y emergencias de Euskadi"
-version: "1.0.0"
+version: "1.1.0"
 repository-code: "https://github.com/sendoaballesteros/visor-riesgos-emergencias-euskadi"
 url: "https://sendoaballesteros.github.io/visor-riesgos-emergencias-euskadi/"
 abstract: "Visor informativo, académico y divulgativo de riesgos, emergencias y comunicaciones para Euskadi y su entorno. No es un sistema oficial ni un recurso operativo certificado."
@@ -12,7 +12,7 @@ authors:
     orcid: "https://orcid.org/0000-0001-5344-6880"
     affiliation: "Euskal Herriko Unibertsitatea / Universidad del País Vasco (EHU)"
     email: "sendoa.ballesteros@ehu.eus"
-doi: "10.5281/zenodo.25657971"
+doi: "10.5281/zenodo.25657970"
 keywords:
   - "Euskadi"
   - "conocimiento situacional"

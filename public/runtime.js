@@ -2,12 +2,18 @@
 // The same interface works with the local backend and with JSON hosted by Pages.
 window.AppRuntime=(()=>{
  const root=new URL('./',location.href),url=p=>new URL(String(p).replace(/^\//,''),root).href;
- let mode='static',catalog=null;
+ let mode='static',catalog=null,publication=null;const memory=new Map();
+ async function remoteJSON(target){const r=await fetch(target,{cache:'no-store',signal:AbortSignal.timeout(15000)});if(!r.ok)throw Error('HTTP '+r.status);return r.json();}
+ async function publishedSource(key,target){let snapshot;try{snapshot=DataFreshness.assess(await remoteJSON(target));const previous=memory.get(key);if(previous?.data&&Date.parse(previous.fetchedAt)>Date.parse(snapshot?.fetchedAt||0))snapshot=DataFreshness.assess(previous);}catch(e){snapshot=DataFreshness.fallback(memory.get(key),e);}
+  if(LiveData.supports(key)&&(key==='radar'||!snapshot?.data||DataFreshness.expired(snapshot)||snapshot.error)){try{snapshot=await LiveData.direct(key,remoteJSON,snapshot);}catch(e){snapshot=DataFreshness.fallback(snapshot,e);}}
+  if(snapshot?.data)memory.set(key,snapshot);return snapshot;
+ }
+ async function publicationStatus(){await ready;if(mode!=='static')return null;try{publication=await remoteJSON(url('data/live/manifest.json'));}catch{publication={...publication,error:true};}return publication;}
  const ready=(async()=>{if(!/\.github\.io$/.test(location.hostname)&&location.protocol!=='file:'){try{const r=await fetch(url('api/health'),{signal:AbortSignal.timeout(1500)});const d=r.ok?await r.json():null;if(d?.app==='euskadi-observa')mode='local';}catch{}}document.documentElement.dataset.runtime=mode;return mode;})();
  async function json(request){
   await ready;let route=String(request),target;
   if(mode==='local')target=url(route);
-  else if(route.startsWith('/api/data?')){const key=new URL(route,root).searchParams.get('source');if(!/^[a-zA-Z0-9_-]+$/.test(key||''))throw new Error('Fuente no válida');target=url('data/live/'+key+'.json');}
+  else if(route.startsWith('/api/data?')){const key=new URL(route,root).searchParams.get('source');if(!/^[a-zA-Z0-9_-]+$/.test(key||''))throw new Error('Fuente no válida');const data=await publishedSource(key,url('data/live/'+key+'.json'));if(key==='cameras')catalog=data.data?.items||[];return data;}
   else if(/^\/api\/(station|air)\/[A-Za-z0-9_-]+$/.test(route)){
    const p=route.split('/'),id=p[3],parts=Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Madrid',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()).filter(p=>p.type!=='literal').map(p=>[p.type,p.value])),date=`${parts.year}-${parts.month}-${parts.day}`;
    const endpoint=p[2]==='station'?`https://www.euskalmet.euskadi.eus/vamet/stations/readings/${id}/${parts.year}/${parts.month}/${parts.day}/webmet00-readingsData.json`:`https://api.euskadi.eus/air-quality/measurements/hourly/stations/${id}/from/${new Date(Date.now()-86400000).toISOString().slice(0,10)}T00:00/to/${date}T23:59`;
@@ -22,8 +28,7 @@ window.AppRuntime=(()=>{
    return camera?.imageUrl?{state:'unverified',imageUrl:camera.imageUrl,message:'Imagen pública; se comprueba al cargarla.'}:{state:'unavailable',message:'La fuente no publica una dirección de imagen.'};
   }else throw new Error('Consulta no disponible en la distribución estática');
   const response=await fetch(target,{cache:'no-store',signal:AbortSignal.timeout(45000)});if(!response.ok)throw new Error('HTTP '+response.status);const data=await response.json();
-  if(mode==='static'&&data?.data&&data.fetchedAt){const age=Date.now()-Date.parse(data.fetchedAt),ttl=data.expectedIntervalMs||300000;if(age>Math.max(ttl*2,600000)){data.state='stale';data.label='Archivo desactualizado';}}
-  if(data.key==='cameras')catalog=data.data?.items||[];return data;
+  if(data.key==='cameras')catalog=data.data?.items||[];return mode==='static'?DataFreshness.assess(data):data;
  }
- return {ready,json,url,get mode(){return mode;}};
+ return {ready,json,url,publicationStatus,get publication(){return publication;},get mode(){return mode;}};
 })();

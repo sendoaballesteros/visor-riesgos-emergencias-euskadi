@@ -1,8 +1,7 @@
 {
   "title": "Euskadi Observa: Visor interactivo de riesgos y emergencias de Euskadi",
   "upload_type": "software",
-  "version": "1.0.0",
-  "doi": "10.5281/zenodo.25657971",
+  "version": "1.1.0",
   "description": "Visor informativo, académico y divulgativo de riesgos, emergencias y comunicaciones para Euskadi y su entorno. Autor: Sendoa Ballesteros Peña. La afiliación Euskal Herriko Unibertsitatea / Universidad del País Vasco (EHU) no implica respaldo institucional. Los contenidos originales del autor están bajo CC BY 4.0; la licencia del código original requiere una decisión expresa del autor. Los materiales y datos de terceros conservan sus condiciones.",
   "creators": [
     {
@@ -18,5 +17,17 @@
     "emergencias",
     "meteorología"
   ],
-  "language": "spa"
+  "language": "spa",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25657970",
+      "relation": "isVersionOf",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/sendoaballesteros/visor-riesgos-emergencias-euskadi",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
 }

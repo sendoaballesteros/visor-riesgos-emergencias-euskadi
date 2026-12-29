@@ -27,7 +27,7 @@ function entities(text) {
 function tag(xml,name) { return entities(xml.match(new RegExp('<'+name+'(?:\\s[^>]*)?>([\\s\\S]*?)</'+name+'>','i'))?.[1]??''); }
 const idHash = value => crypto.createHash('sha256').update(value).digest('hex').slice(0,20);
 function parseTraffic(xml,boundary) {
-  if(!/<raiz[>\s]/.test(xml)) throw new Error('Formato de tráfico no reconocido');
+  if(!/<raiz(?:\s[^>]*)?>[\s\S]*<\/raiz>\s*$/.test(xml)&&!/<raiz\s*\/\s*>\s*$/.test(xml)) throw new Error('Formato de tráfico no reconocido o incompleto');
   const items=[];
   for(const match of xml.matchAll(/<incidenciaGeolocalizada>([\s\S]*?)<\/incidenciaGeolocalizada>/g)) {
     const x=match[1],type=tag(x,'tipo'),lat=number(tag(x,'latitud')),lon=number(tag(x,'longitud'));
@@ -38,6 +38,7 @@ function parseTraffic(xml,boundary) {
     item.locationReason=!validPoint(lat,lon)?'Sin coordenadas válidas':!item.mapped?'Fuera del ámbito cartográfico':null;
     items.push(item);
   }
+  if((xml.match(/<incidenciaGeolocalizada\b/g)||[]).length!==items.length||items.some(i=>!i.type))throw new Error('Listado de tráfico incompleto o no reconocido');
   return {items,total:items.length,unlocated:items.filter(i=>!i.mapped).length};
 }
 function parseSolar(xml) {
@@ -78,7 +79,8 @@ function validMeasurement(key,value){
 }
 function resourceState(entry,ttl,now=Date.now()) {
   if(!entry?.data)return {state:entry?.refreshing?'loading':'unavailable',label:entry?.refreshing?'Consultando':'Sin datos'};
-  const age=Math.max(0,now-Date.parse(entry.fetchedAt));
+  const at=Date.parse(entry.fetchedAt),age=Math.max(0,now-at);
+  if(!Number.isFinite(at)||at>now+120000)return {state:'stale',label:'Fecha de consulta no válida'};
   if(entry.error)return {state:'stale',label:'Copia guardada · fallo de consulta'};
   if(age>ttl*2)return {state:'stale',label:'Consulta desactualizada'};
   return {state:'available',label:'Fuente consultada'};

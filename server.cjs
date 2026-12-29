@@ -29,7 +29,7 @@ async function save(key,e){await fsp.writeFile(path.join(CACHE,key+'.json'),JSON
 const jplQueue=require('./jpl-queue.cjs').createQueue();
 async function getRemote(url,options={}){return new URL(url).hostname==='ssd-api.jpl.nasa.gov'?jplQueue(()=>fetchRemote(url,options)):fetchRemote(url,options);}
 async function fetchRemote(url,{binary=false,timeout=16000,maxBytes=6000000,accept,userAgent}={}) {
- const response=await fetch(url,{headers:{'User-Agent':userAgent|| (new URL(url).hostname==='ssd-api.jpl.nasa.gov'?'Euskadi-Observa/1.0.0 (mailto:sendoa.ballesteros@ehu.eus)':'Euskadi-Observa-Prototype/0.1 (+local citizen map)'),'Accept':accept||(binary?'image/*':'*/*')},signal:AbortSignal.timeout(timeout)});
+ const response=await fetch(url,{headers:{'User-Agent':userAgent|| (new URL(url).hostname==='ssd-api.jpl.nasa.gov'?'Euskadi-Observa/'+require('./public/release.js').version+' (mailto:sendoa.ballesteros@ehu.eus)':'Euskadi-Observa/'+require('./public/release.js').version),'Accept':accept||(binary?'image/*':'*/*')},signal:AbortSignal.timeout(timeout)});
  if(!response.ok){const e=new Error('El proveedor devolvió HTTP '+response.status);e.code=response.status;throw e;}
  if(Number(response.headers.get('content-length'))>maxBytes)throw new Error('Respuesta demasiado grande');
  const chunks=[];let size=0;for await(const chunk of response.body){size+=chunk.length;if(size>maxBytes){await response.body.cancel().catch(()=>{});throw new Error('Respuesta demasiado grande');}chunks.push(chunk);}
@@ -54,7 +54,7 @@ async function fetchCameras(){
  return {items:valid,total:valid.length,withImage:valid.filter(c=>c.imageUrl).length,warnings,coverageNote:'Trafikoa, Bizkaia y Vitoria. Bilbao y el inventario municipal de Donostia pendientes de resolver.'};
 }
 const loaders={
- traffic:async()=>core.parseTraffic((await getRemote(sources.traffic.url)).text,boundary),
+ traffic:async()=>require('./traffic-live.cjs').load(getRemote,boundary),
  stations:async()=>normalizeStations(JSON.parse((await getRemote(sources.stations.url)).text)),
  gateways:async()=>{let raw=[];for(let offset=0;offset<5000;offset+=1000){const page=JSON.parse((await getRemote(sources.gateways.url.replace('offset=0','offset='+offset))).text);if(!Array.isArray(page))throw new Error('Pasarelas no reconocidas');raw.push(...page);if(page.length<1000)break;if(offset===4000)throw new Error('Inventario de pasarelas incompleto');}return core.normalizeGateways(raw,boundary);},
  cameras:fetchCameras,
@@ -108,7 +108,7 @@ async function resource(key,options={}){
  const job=(async()=>{
    e.attemptedAt=new Date().toISOString();e.refreshing=true;await save(key,{...e,refreshing:false});
    try{e.data=await(options.loader||loaders[key])();e.fetchedAt=new Date().toISOString();e.error=null;}
-   catch(error){e.error={message:error.message,code:error.code||null,at:new Date().toISOString()};}
+   catch(error){e.error={message:error.message,code:error.cause?.code||error.code||null,attempts:error.attempts||null,at:new Date().toISOString()};}
    finally{e.refreshing=false;await save(key,e);}
  })();pending.set(key,job);try{await job;}finally{pending.delete(key);}return envelope(key,spec,e);
 }

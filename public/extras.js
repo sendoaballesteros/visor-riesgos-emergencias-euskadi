@@ -47,7 +47,7 @@ function renderRadar(){
  radarIndex=wasLatest?d.frames.length-1:Math.max(0,d.frames.findIndex(f=>f.time>=previousTime));range.max=String(d.frames.length-1);
  $('#radar-start').textContent=localTime(d.frames[0].time*1000);$('#radar-end').textContent=localTime(d.frames.at(-1).time*1000);
  $('#radar-updated').textContent=`Catálogo: ${dateTime(d.generatedAt)} · consulta: ${localTime(src.fetchedAt)}`;
- const old=Date.now()-Date.parse(d.latestAt)>1800000;$('#radar-message').textContent=src.state==='stale'?'Copia guardada: ha fallado la renovación del catálogo.':old?'El último mosaico tiene más de 30 minutos. No representa la lluvia actual.':'Evolución observada · pasos de 10 min. Áreas sin cobertura sombreadas.';
+ const age=Math.max(0,Math.floor((Date.now()-Date.parse(d.latestAt))/60000)),old=age>30;$('#radar-message').textContent=(old?'Imagen antigua · no representa la lluvia actual. ':src.state==='stale'?'Copia guardada · no se ha podido renovar. ':'Evolución observada · ')+(Number.isFinite(age)?'Última imagen hace '+age+' min. ':'Hora de imagen no confirmada. ')+(src.delivery==='direct'?'Consulta directa al proveedor. ':'Copia publicada. ');
  if(radarOn)radarFrame(radarIndex);
 }
 $('#radar-toggle').addEventListener('change',e=>radarToggle(e.target.checked));$('#radar-close').addEventListener('click',()=>radarToggle(false));

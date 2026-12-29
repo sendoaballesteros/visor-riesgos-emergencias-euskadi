@@ -1,0 +1,1 @@
+(function(root,factory){if(typeof module==='object'&&module.exports)module.exports=factory();else root.AppRelease=factory();})(typeof window!=='undefined'?window:globalThis,()=>Object.freeze({version:'1.1.0',date:'2026-12-29',doi:'10.5281/zenodo.25657970'}));

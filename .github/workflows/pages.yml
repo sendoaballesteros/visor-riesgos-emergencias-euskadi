@@ -14,7 +14,9 @@ concurrency:
   cancel-in-progress: false
 jobs:
   build:
-    runs-on: ubuntu-latest
+    # This source is reachable from Windows; validate the scheduled collection
+    # in the same environment instead of relying on the failing Linux route.
+    runs-on: windows-latest
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
@@ -32,6 +34,8 @@ jobs:
         run: node --use-system-ca scripts/collect.cjs
         env:
           TRAFFIC_SEGMENTS_URL: ${{ secrets.TRAFFIC_SEGMENTS_URL }}
+      - name: Comprobar tráfico y publicar resumen de actualización
+        run: node scripts/check-collection.cjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

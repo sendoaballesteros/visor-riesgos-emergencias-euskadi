@@ -1,10 +1,10 @@
-**Visor Interactivo de Riesgos y Emergencias de Euskadi · versión 1.0.0**
+**Visor Interactivo de Riesgos y Emergencias de Euskadi · versión 1.1.0**
 
 [Acceder al visor](https://sendoaballesteros.github.io/visor-riesgos-emergencias-euskadi/) · [Repositorio](https://github.com/sendoaballesteros/visor-riesgos-emergencias-euskadi).
 
-**Cita del depósito** — Ballesteros-Peña, S. (2026). *Euskadi Observa: Visor interactivo de riesgos y emergencias de Euskadi* (versión 1) [Software]. Zenodo. [10.5281/zenodo.25657971](https://doi.org/10.5281/zenodo.25657971). [Todas las versiones](https://doi.org/10.5281/zenodo.25657970).
+**Cita del proyecto** — Ballesteros-Peña, S. (2026). *Euskadi Observa: Visor interactivo de riesgos y emergencias de Euskadi* (versión 1.1.0) [Software]. Zenodo. [10.5281/zenodo.25657970](https://doi.org/10.5281/zenodo.25657970). Este DOI representa todas las versiones. La primera entrega conserva su DOI específico [10.5281/zenodo.25657971](https://doi.org/10.5281/zenodo.25657971).
 
-Notas de esta entrega y comprobaciones finales: [VERSION_1.0.0.md](VERSION_1.0.0.md). Incluye Temperatura con máxima y mínima, el indicador combinado del cuadro de mando y la flecha de procedencia del viento. Catálogo: 106 indicadores. Verificación: 209 pruebas aprobadas. Las revisiones posteriores de este documento conservan el historial de desarrollo.
+Cambios de esta entrega: [VERSION_1.1.0.md](VERSION_1.1.0.md). Revisión de tráfico, actualización y recuperación ante fallos. El historial de la primera entrega se conserva en [VERSION_1.0.0.md](VERSION_1.0.0.md).
 
 Visor público informativo, académico y divulgativo de Euskadi y su entorno. Autor: Sendoa Ballesteros Peña, Euskal Herriko Unibertsitatea / Universidad del País Vasco (EHU). Contacto: sendoa.ballesteros@ehu.eus. La afiliación no supone respaldo institucional. No sustituye a ES-Alert, SOS Deiak, Protección Civil ni al 112.
 
@@ -42,7 +42,7 @@ Las integraciones no utilizables se han retirado de la interfaz y del recolector
 - [COMPROBACIONES.md](COMPROBACIONES.md): pruebas y límites de la verificación.
 - [LICENSE.md](LICENSE.md), [CITATION.cff](CITATION.cff), [.zenodo.json](.zenodo.json) y [PUBLICACION.md](PUBLICACION.md): autoría y citación.
 
-DOI del proyecto: [10.5281/zenodo.25657971](https://doi.org/10.5281/zenodo.25657971).
+DOI del proyecto: [10.5281/zenodo.25657970](https://doi.org/10.5281/zenodo.25657970).
 
 Pruebas:
 

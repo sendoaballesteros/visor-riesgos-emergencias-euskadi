@@ -1,0 +1,7 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),dir=path.join(__dirname,'../public/data/live');
+const manifest=JSON.parse(fs.readFileSync(path.join(dir,'manifest.json'))),traffic=JSON.parse(fs.readFileSync(path.join(dir,'traffic.json')));
+const lines=['## Estado de las fuentes','',`Publicación: ${manifest.generatedAt}`,'','| Fuente | Estado | Consulta válida |','| --- | --- | --- |',...manifest.sources.map(s=>`| ${s.key} | ${s.state} | ${s.fetchedAt||'Sin dato'} |`)];
+if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,lines.join('\n')+'\n');
+console.log('Tráfico',traffic.state,traffic.fetchedAt,traffic.data?.origin?.method,traffic.error||'');
+if(!traffic.data||!['available','partial'].includes(traffic.state)){console.error('::warning::Tráfico no se ha renovado. Se conserva la última copia y su fecha; revisar el proveedor.');}

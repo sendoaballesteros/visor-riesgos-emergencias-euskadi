@@ -1,258 +1,258 @@
 {
-  "version": "1.0.0",
-  "generatedAt": "2026-12-28T15:01:15.690Z",
+  "version": "1.1.0",
+  "generatedAt": "2026-12-29T15:39:44.593Z",
   "scheduled": true,
   "sources": [
+    {
+      "key": "traffic",
+      "state": "available",
+      "source": "Tráfico · Gobierno Vasco",
+      "fetchedAt": "2026-12-29T15:39:14.641Z",
+      "error": null
+    },
     {
       "key": "stations",
       "state": "available",
       "source": "Estaciones · Euskalmet",
-      "fetchedAt": "2026-12-28T08:54:17.088Z",
-      "error": null
-    },
-    {
-      "key": "cameras",
-      "state": "available",
-      "source": "Cámaras · fuentes públicas",
-      "fetchedAt": "2026-12-28T09:24:17.471Z",
+      "fetchedAt": "2026-12-29T15:39:36.410Z",
       "error": null
     },
     {
       "key": "gateways",
       "state": "available",
       "source": "Pasarelas · Packet Broker / TTN",
-      "fetchedAt": "2026-12-28T15:00:09.062Z",
-      "error": null
-    },
-    {
-      "key": "radio",
-      "state": "available",
-      "source": "Radio · HamQSL / N0NBH",
-      "fetchedAt": "2026-12-28T14:40:03.149Z",
+      "fetchedAt": "2026-12-29T15:39:36.508Z",
       "error": null
     },
     {
       "key": "radar",
       "state": "available",
       "source": "Radar · RainViewer",
-      "fetchedAt": "2026-12-28T14:56:20.985Z",
+      "fetchedAt": "2026-12-29T15:39:36.632Z",
+      "error": null
+    },
+    {
+      "key": "cameras",
+      "state": "available",
+      "source": "Cámaras · fuentes públicas",
+      "fetchedAt": "2026-12-29T15:39:36.693Z",
       "error": null
     },
     {
       "key": "sea",
       "state": "available",
       "source": "Estado de la mar · Euskalmet",
-      "fetchedAt": "2026-12-28T14:56:21.062Z",
+      "fetchedAt": "2026-12-29T15:39:36.714Z",
       "error": null
     },
     {
       "key": "alerts",
       "state": "available",
       "source": "Avisos meteorológicos · Euskalmet",
-      "fetchedAt": "2026-12-28T14:56:20.891Z",
-      "error": null
-    },
-    {
-      "key": "tides",
-      "state": "partial",
-      "source": "Mareas · Puertos del Estado / EUSKOOS",
-      "fetchedAt": "2026-12-28T14:56:21.100Z",
-      "error": null
-    },
-    {
-      "key": "sdr",
-      "state": "available",
-      "source": "Receptores SDR · Radio Club Foronda",
-      "fetchedAt": "2026-12-28T14:45:03.364Z",
+      "fetchedAt": "2026-12-29T15:39:36.754Z",
       "error": null
     },
     {
       "key": "flood",
       "state": "available",
       "source": "Zonas inundables · URA / geoEuskadi",
-      "fetchedAt": "2026-12-28T12:36:18.638Z",
+      "fetchedAt": "2026-12-29T15:39:36.906Z",
       "error": null
     },
     {
-      "key": "quakes",
+      "key": "sdr",
       "state": "available",
-      "source": "Sismos · SismoLive / IGN",
-      "fetchedAt": "2026-12-28T14:56:21.568Z",
+      "source": "Receptores SDR · Radio Club Foronda",
+      "fetchedAt": "2026-12-29T15:39:36.947Z",
       "error": null
     },
     {
       "key": "air",
       "state": "available",
       "source": "Calidad del aire · Gobierno Vasco",
-      "fetchedAt": "2026-12-28T12:36:18.759Z",
+      "fetchedAt": "2026-12-29T15:39:36.989Z",
+      "error": null
+    },
+    {
+      "key": "radio",
+      "state": "available",
+      "source": "Radio · HamQSL / N0NBH",
+      "fetchedAt": "2026-12-29T15:39:37.022Z",
+      "error": null
+    },
+    {
+      "key": "tides",
+      "state": "partial",
+      "source": "Mareas · Puertos del Estado / EUSKOOS",
+      "fetchedAt": "2026-12-29T15:39:37.045Z",
       "error": null
     },
     {
       "key": "space",
       "state": "available",
       "source": "Actividad geomagnética y auroras · NOAA SWPC",
-      "fetchedAt": "2026-12-28T14:56:21.857Z",
+      "fetchedAt": "2026-12-29T15:39:37.159Z",
+      "error": null
+    },
+    {
+      "key": "quakes",
+      "state": "available",
+      "source": "Sismos · SismoLive / IGN",
+      "fetchedAt": "2026-12-29T15:39:37.197Z",
       "error": null
     },
     {
       "key": "marine",
       "state": "available",
       "source": "Predicción de nivel y oleaje · Open-Meteo / Copernicus",
-      "fetchedAt": "2026-12-28T14:40:03.179Z",
-      "error": null
-    },
-    {
-      "key": "heat",
-      "state": "available",
-      "source": "Focos térmicos · NASA FIRMS MODIS",
-      "fetchedAt": "2026-12-28T14:50:03.976Z",
+      "fetchedAt": "2026-12-29T15:39:37.268Z",
       "error": null
     },
     {
       "key": "forecast",
       "state": "available",
       "source": "Predicción meteorológica · Open-Meteo",
-      "fetchedAt": "2026-12-28T14:50:03.513Z",
-      "error": null
-    },
-    {
-      "key": "mesh",
-      "state": "available",
-      "source": "Meshtastic · MeshMap",
-      "fetchedAt": "2026-12-28T15:00:09.342Z",
+      "fetchedAt": "2026-12-29T15:39:37.320Z",
       "error": null
     },
     {
       "key": "v16",
       "state": "available",
       "source": "V16 · DGT NAP DATEX II 3.7",
-      "fetchedAt": "2026-12-28T14:56:21.085Z",
-      "error": null
-    },
-    {
-      "key": "approaches",
-      "state": "available",
-      "source": "Asteroides próximos · NASA JPL CNEOS",
-      "fetchedAt": "2026-12-28T08:44:05.352Z",
+      "fetchedAt": "2026-12-29T15:39:37.403Z",
       "error": null
     },
     {
       "key": "spaceScales",
       "state": "available",
       "source": "Escalas y avisos · NOAA SWPC",
-      "fetchedAt": "2026-12-28T14:56:21.711Z",
+      "fetchedAt": "2026-12-29T15:39:37.496Z",
+      "error": null
+    },
+    {
+      "key": "mesh",
+      "state": "available",
+      "source": "Meshtastic · MeshMap",
+      "fetchedAt": "2026-12-29T15:39:37.752Z",
       "error": null
     },
     {
       "key": "capitalObservations",
       "state": "available",
       "source": "Observaciones de las capitales · Euskalmet",
-      "fetchedAt": "2026-12-28T14:56:21.213Z",
+      "fetchedAt": "2026-12-29T15:39:37.830Z",
+      "error": null
+    },
+    {
+      "key": "heat",
+      "state": "available",
+      "source": "Focos térmicos · NASA FIRMS MODIS",
+      "fetchedAt": "2026-12-29T15:39:37.865Z",
       "error": null
     },
     {
       "key": "radiation",
       "state": "available",
       "source": "Radiación ambiental diaria · Gobierno Vasco",
-      "fetchedAt": "2026-12-28T14:40:04.580Z",
+      "fetchedAt": "2026-12-29T15:39:38.178Z",
+      "error": null
+    },
+    {
+      "key": "approaches",
+      "state": "available",
+      "source": "Asteroides próximos · NASA JPL CNEOS",
+      "fetchedAt": "2026-12-29T15:39:38.256Z",
       "error": null
     },
     {
       "key": "radiationHistory",
       "state": "available",
       "source": "Histórico radiológico diario · Gobierno Vasco",
-      "fetchedAt": "2026-12-28T14:40:04.773Z",
-      "error": null
-    },
-    {
-      "key": "mobility",
-      "state": "partial",
-      "source": "Avisos de transporte · cinco operadores",
-      "fetchedAt": "2026-12-28T14:56:22.019Z",
-      "error": null
-    },
-    {
-      "key": "rar",
-      "state": "available",
-      "source": "Red de Alerta a la Radiactividad · Protección Civil",
-      "fetchedAt": "2026-12-28T14:40:04.768Z",
-      "error": null
-    },
-    {
-      "key": "dea",
-      "state": "available",
-      "source": "Registro de DEA · Gobierno Vasco / geoEuskadi",
-      "fetchedAt": "2026-12-28T14:10:05.138Z",
-      "error": null
-    },
-    {
-      "key": "seismicStations",
-      "state": "available",
-      "source": "Estaciones y acceso a registros sísmicos · IGN / EPOS-France",
-      "fetchedAt": "2026-12-28T14:56:22.117Z",
-      "error": null
-    },
-    {
-      "key": "hydrology",
-      "state": "partial",
-      "source": "Lecturas de aforos · Euskalmet",
-      "fetchedAt": "2026-12-28T14:56:22.048Z",
-      "error": null
-    },
-    {
-      "key": "coastal",
-      "state": "available",
-      "source": "Costa por zonas · Open-Meteo",
-      "fetchedAt": "2026-12-28T14:40:03.235Z",
-      "error": null
-    },
-    {
-      "key": "airSummary",
-      "state": "partial",
-      "source": "Calidad del aire por municipio · Gobierno Vasco",
-      "fetchedAt": "2026-12-28T14:56:22.784Z",
-      "error": null
-    },
-    {
-      "key": "sentry",
-      "state": "available",
-      "source": "Riesgos de impacto · NASA CNEOS / Sentry",
-      "fetchedAt": "2026-12-28T13:42:22.202Z",
-      "error": null
-    },
-    {
-      "key": "pollen",
-      "state": "available",
-      "source": "Polen previsto · CAMS / Open-Meteo",
-      "fetchedAt": "2026-12-28T14:40:03.468Z",
-      "error": null
-    },
-    {
-      "key": "landscapeCameras",
-      "state": "available",
-      "source": "Webcams de montaña · proveedores originales",
-      "fetchedAt": "2026-12-28T14:56:21.790Z",
-      "error": null
-    },
-    {
-      "key": "mountainWeather",
-      "state": "available",
-      "source": "Montaña · predicción Open-Meteo",
-      "fetchedAt": "2026-12-28T14:50:03.815Z",
-      "error": null
-    },
-    {
-      "key": "traffic",
-      "state": "available",
-      "source": "Tráfico · Gobierno Vasco",
-      "fetchedAt": "2026-12-28T15:01:14.641Z",
+      "fetchedAt": "2026-12-29T15:39:38.416Z",
       "error": null
     },
     {
       "key": "storms",
       "state": "available",
       "source": "Tormentas y actividad eléctrica · Euskalmet / EUMETSAT",
-      "fetchedAt": "2026-12-28T15:01:14.739Z",
+      "fetchedAt": "2026-12-29T15:39:38.764Z",
+      "error": null
+    },
+    {
+      "key": "mobility",
+      "state": "partial",
+      "source": "Avisos de transporte · cinco operadores",
+      "fetchedAt": "2026-12-29T15:39:39.034Z",
+      "error": null
+    },
+    {
+      "key": "coastal",
+      "state": "available",
+      "source": "Costa por zonas · Open-Meteo",
+      "fetchedAt": "2026-12-29T15:39:39.132Z",
+      "error": null
+    },
+    {
+      "key": "dea",
+      "state": "available",
+      "source": "Registro de DEA · Gobierno Vasco / geoEuskadi",
+      "fetchedAt": "2026-12-29T15:39:39.433Z",
+      "error": null
+    },
+    {
+      "key": "seismicStations",
+      "state": "available",
+      "source": "Estaciones y acceso a registros sísmicos · IGN / EPOS-France",
+      "fetchedAt": "2026-12-29T15:39:39.783Z",
+      "error": null
+    },
+    {
+      "key": "rar",
+      "state": "available",
+      "source": "Red de Alerta a la Radiactividad · Protección Civil",
+      "fetchedAt": "2026-12-29T15:39:40.107Z",
+      "error": null
+    },
+    {
+      "key": "hydrology",
+      "state": "partial",
+      "source": "Lecturas de aforos · Euskalmet",
+      "fetchedAt": "2026-12-29T15:39:40.244Z",
+      "error": null
+    },
+    {
+      "key": "mountainWeather",
+      "state": "available",
+      "source": "Montaña · predicción Open-Meteo",
+      "fetchedAt": "2026-12-29T15:39:40.535Z",
+      "error": null
+    },
+    {
+      "key": "airSummary",
+      "state": "partial",
+      "source": "Calidad del aire por municipio · Gobierno Vasco",
+      "fetchedAt": "2026-12-29T15:39:40.968Z",
+      "error": null
+    },
+    {
+      "key": "pollen",
+      "state": "available",
+      "source": "Polen previsto · CAMS / Open-Meteo",
+      "fetchedAt": "2026-12-29T15:39:41.206Z",
+      "error": null
+    },
+    {
+      "key": "sentry",
+      "state": "available",
+      "source": "Riesgos de impacto · NASA CNEOS / Sentry",
+      "fetchedAt": "2026-12-29T15:39:41.564Z",
+      "error": null
+    },
+    {
+      "key": "landscapeCameras",
+      "state": "available",
+      "source": "Webcams de montaña · proveedores originales",
+      "fetchedAt": "2026-12-29T15:39:43.934Z",
       "error": null
     }
   ],
