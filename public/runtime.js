@@ -2,10 +2,11 @@
 // The same interface works with the local backend and with JSON hosted by Pages.
 window.AppRuntime=(()=>{
  const root=new URL('./',location.href),url=p=>new URL(String(p).replace(/^\//,''),root).href;
- let mode='static',catalog=null,publication=null;const memory=new Map();
+ let mode='static',catalog=null,publication=null,boundary=null;const memory=new Map();
  async function remoteJSON(target){const r=await fetch(target,{cache:'no-store',signal:AbortSignal.timeout(15000)});if(!r.ok)throw Error('HTTP '+r.status);return r.json();}
  async function publishedSource(key,target){let snapshot;try{snapshot=DataFreshness.assess(await remoteJSON(target));const previous=memory.get(key);if(previous?.data&&Date.parse(previous.fetchedAt)>Date.parse(snapshot?.fetchedAt||0))snapshot=DataFreshness.assess(previous);}catch(e){snapshot=DataFreshness.fallback(memory.get(key),e);}
   if(LiveData.supports(key)&&(key==='radar'||!snapshot?.data||DataFreshness.expired(snapshot)||snapshot.error)){try{snapshot=await LiveData.direct(key,remoteJSON,snapshot);}catch(e){snapshot=DataFreshness.fallback(snapshot,e);}}
+  if(key==='traffic'&&(!snapshot?.data||DataFreshness.expired(snapshot)||snapshot.error||snapshot.data?.mode==='recent-reports'&&Date.now()-Date.parse(snapshot.fetchedAt)>240000)){try{if(!boundary)boundary=await remoteJSON(url('data/euskadi.geojson'));snapshot=TrafficReports.envelope(await TrafficReports.load(remoteJSON,boundary));}catch(e){snapshot=DataFreshness.fallback(snapshot,e);}}
   if(snapshot?.data)memory.set(key,snapshot);return snapshot;
  }
  async function publicationStatus(){await ready;if(mode!=='static')return null;try{publication=await remoteJSON(url('data/live/manifest.json'));}catch{publication={...publication,error:true};}return publication;}

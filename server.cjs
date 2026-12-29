@@ -24,7 +24,7 @@ const sources={
  quakes:{ttl:300000,name:'Sismos · SismoLive / IGN',url:'https://sismolive-api.saulcastillo.es/api/areas'},
  space:{ttl:300000,name:'Actividad geomagnética y auroras · NOAA SWPC',url:'https://www.swpc.noaa.gov/products/aurora-30-minute-forecast'}
 };
-function load(key) { if(resources.has(key))return resources.get(key);let v={};try{v=JSON.parse(fs.readFileSync(path.join(CACHE,key+'.json'),'utf8'));}catch{}resources.set(key,v);return v; }
+function load(key) { if(resources.has(key))return resources.get(key);let v={};try{v=JSON.parse(fs.readFileSync(path.join(CACHE,key+'.json'),'utf8'));}catch{try{const published=JSON.parse(fs.readFileSync(path.join(PUBLIC,'data/live',key+'.json'),'utf8'));if(published.data&&published.fetchedAt)v=published;}catch{}}resources.set(key,v);return v; }
 async function save(key,e){await fsp.writeFile(path.join(CACHE,key+'.json'),JSON.stringify(e),'utf8');}
 const jplQueue=require('./jpl-queue.cjs').createQueue();
 async function getRemote(url,options={}){return new URL(url).hostname==='ssd-api.jpl.nasa.gov'?jplQueue(()=>fetchRemote(url,options)):fetchRemote(url,options);}
@@ -54,7 +54,7 @@ async function fetchCameras(){
  return {items:valid,total:valid.length,withImage:valid.filter(c=>c.imageUrl).length,warnings,coverageNote:'Trafikoa, Bizkaia y Vitoria. Bilbao y el inventario municipal de Donostia pendientes de resolver.'};
 }
 const loaders={
- traffic:async()=>require('./traffic-live.cjs').load(getRemote,boundary),
+ traffic:async()=>require('./traffic-live.cjs').load(getRemote,boundary,undefined,()=>require('./public/traffic-reports.js').load(async url=>JSON.parse((await getRemote(url)).text),boundary)),
  stations:async()=>normalizeStations(JSON.parse((await getRemote(sources.stations.url)).text)),
  gateways:async()=>{let raw=[];for(let offset=0;offset<5000;offset+=1000){const page=JSON.parse((await getRemote(sources.gateways.url.replace('offset=0','offset='+offset))).text);if(!Array.isArray(page))throw new Error('Pasarelas no reconocidas');raw.push(...page);if(page.length<1000)break;if(offset===4000)throw new Error('Inventario de pasarelas incompleto');}return core.normalizeGateways(raw,boundary);},
  cameras:fetchCameras,
@@ -112,7 +112,7 @@ async function resource(key,options={}){
    finally{e.refreshing=false;await save(key,e);}
  })();pending.set(key,job);try{await job;}finally{pending.delete(key);}return envelope(key,spec,e);
 }
-function envelope(key,spec,e){let data=e.data;if(data&&key==='stations')data={...data,items:data.items.filter(i=>!['C039','C001','C003'].includes(i.id))};if(data&&['cameras','sdr','sea'].includes(key)){const items=(data.items||[]).filter(i=>key==='cameras'?!!i.imageUrl:key==='sdr'?i.state==='available':!i.error&&i.measurements?.length);data={...data,items,total:items.length,warnings:key==='sdr'?[]:data.warnings};}let state=core.resourceState(e,spec.ttl);if(state.state==='available'&&data?.warnings?.length)state={state:'partial',label:'Información parcial'};return {key,source:spec.name,url:spec.url,expectedIntervalMs:spec.ttl,units:spec.units||'Consultar ficha',nature:spec.nature||'observación o catálogo',official:spec.official??null,coverage:spec.coverage||'Consultar descripción de la fuente',license:spec.license||'Consultar condiciones del proveedor',fetchedAt:e.fetchedAt||null,attemptedAt:e.attemptedAt||null,nextCheckAt:new Date(Math.max(Date.parse(e.fetchedAt||0)+spec.ttl,Date.parse(e.attemptedAt||0)+(spec.minAttempt||0))).toISOString(),...state,error:e.error||null,data:data||null};}
+function envelope(key,spec,e){let data=e.data;if(data&&key==='stations')data={...data,items:data.items.filter(i=>!['C039','C001','C003'].includes(i.id))};if(data&&['cameras','sdr','sea'].includes(key)){const items=(data.items||[]).filter(i=>key==='cameras'?!!i.imageUrl:key==='sdr'?i.state==='available':!i.error&&i.measurements?.length);data={...data,items,total:items.length,warnings:key==='sdr'?[]:data.warnings};}let state=core.resourceState(e,spec.ttl);if(state.state==='available'&&data?.warnings?.length)state={state:'partial',label:'Información parcial'};return {key,source:data?.mode==='recent-reports'?'Tráfico · Open Data Euskadi':spec.name,url:data?.queriedUrl||spec.url,expectedIntervalMs:spec.ttl,units:spec.units||'Consultar ficha',nature:spec.nature||'observación o catálogo',official:spec.official??null,coverage:spec.coverage||'Consultar descripción de la fuente',license:spec.license||'Consultar condiciones del proveedor',fetchedAt:e.fetchedAt||null,attemptedAt:e.attemptedAt||null,nextCheckAt:new Date(Math.max(Date.parse(e.fetchedAt||0)+spec.ttl,Date.parse(e.attemptedAt||0)+(spec.minAttempt||0))).toISOString(),...state,error:e.error||null,data:data||null};}
 function madridParts(){return Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Madrid',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()).filter(p=>p.type!=='literal').map(p=>[p.type,p.value]));}
 async function station(id){
  await resource('stations');const item=load('stations').data?.items.find(s=>s.id===id);if(!item)throw Object.assign(new Error('Estación no encontrada'),{code:404});

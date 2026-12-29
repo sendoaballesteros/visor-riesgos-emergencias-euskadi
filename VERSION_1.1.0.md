@@ -14,3 +14,5 @@ La programación de Actions cada cinco minutos no garantiza una publicación cad
 Revisión de alternativas y límites: [REVISION_FUENTES_1.1.0.md](REVISION_FUENTES_1.1.0.md).
 
 Se mejora también el contraste del selector de escenario de inundabilidad en los temas oscuro y nocturno. El radar indica la antigüedad de su última imagen en minutos y ofrece accesos a Euskalmet y AEMET.
+
+Tráfico incorpora además un respaldo oficial de avisos recientes cuando no puede obtenerse el listado activo. Se señala como información parcial de actividad no confirmada; no se usa para afirmar cortes activos ni ausencia de incidencias. La API puede contener avisos ya resueltos y no cubre los iniciados antes de las últimas seis horas.

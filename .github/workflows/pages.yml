@@ -14,9 +14,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   build:
-    # This source is reachable from Windows; validate the scheduled collection
-    # in the same environment instead of relying on the failing Linux route.
-    runs-on: windows-latest
+    runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
