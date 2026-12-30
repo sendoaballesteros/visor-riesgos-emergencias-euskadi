@@ -8,7 +8,7 @@ const boundary=JSON.parse(fs.readFileSync(path.join(PUBLIC,'data/euskadi.geojson
 fs.mkdirSync(CACHE,{recursive:true});
 const resources=new Map(),pending=new Map(),photos=new Map();
 const sources={
- traffic:{ttl:300000,schemaVersion:3,name:'Tráfico · Gobierno Vasco',url:'https://apps.trafikoa.euskadi.eus/servicios/IncidenciasTDT/IncidenciasTrafikoTDTGeo'},
+ traffic:{ttl:300000,schemaVersion:4,name:'Tráfico · Gobierno Vasco',url:'https://apps.trafikoa.euskadi.eus/servicios/IncidenciasTDT/IncidenciasTrafikoTDTGeo'},
  stations:{ttl:86400000,name:'Estaciones · Euskalmet',url:'https://www.euskalmet.euskadi.eus/vamet/stations/stationList/webmet00-stationList.json'},
  gateways:{ttl:600000,name:'Pasarelas · Packet Broker / TTN',url:'https://mapper.packetbroker.net/api/v2/gateways?distanceWithin%5Blatitude%5D=42.95&distanceWithin%5Blongitude%5D=-2.55&distanceWithin%5Bdistance%5D=100000&limit=1000&offset=0'},
  cameras:{ttl:86400000,name:'Cámaras · fuentes públicas',url:'https://opendata.euskadi.eus/catalogo/-/camaras-de-trafico-de-las-administraciones-publicas-de-euskadi/'},

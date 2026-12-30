@@ -13,7 +13,7 @@
    if(item.municipalityId!=null){const p=byId.get(String(item.municipalityId));return compatible(p)?p:null;}
    const capital={donostia:'donostia',vitoria:'vitoria'}[item.feedId];if(capital){const p=byId.get(capital);return compatible(p)?p:null;}
    // GeoAraba's place is a road section, not a published municipality.
-   if(item.feedId==='araba')return null;
+   if(item.feedId==='araba'||item.category==='ports'&&item.portName)return null;
    const place=String(item.municipalityName||item.place||'').trim();if(!place)return null;
    for(const name of new Set([normal(place),normal(place.split(',')[0])])){const matches=(byName.get(name)||[]).filter(compatible);if(matches.length===1)return matches[0];}
    return null;

@@ -2,7 +2,7 @@
  'use strict';
  const labels={all:'Todos',bizkaia:'Bizkaia',gipuzkoa:'Gipuzkoa',araba:'Álava'};
  const aliases={bizkaia:['bizkaia','vizcaya','bi','es bi','48'],gipuzkoa:['gipuzkoa','guipuzcoa','ss','es ss','20'],araba:['araba','alava','alava araba','araba alava','vi','es vi','01','1']};
- const feedTerritories={bizkaia:'bizkaia',araba:'araba',arabaWorks:'araba',vitoria:'araba',donostia:'gipuzkoa',bidegi:'gipuzkoa'};
+ const feedTerritories={bizkaia:'bizkaia',bizkaiaPorts:'bizkaia',araba:'araba',arabaPorts:'araba',arabaWorks:'araba',vitoria:'araba',donostia:'gipuzkoa',bidegi:'gipuzkoa'};
  const normalized=value=>String(value??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
  function key(value){return Object.hasOwn(labels,value)?value:'all';}
  function province(item){const raw=normalized(item?.province);if(raw)return Object.keys(aliases).find(k=>aliases[k].includes(raw))||null;return feedTerritories[item?.feedId]||null;}
