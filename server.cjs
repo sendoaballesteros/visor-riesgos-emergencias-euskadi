@@ -8,7 +8,7 @@ const boundary=JSON.parse(fs.readFileSync(path.join(PUBLIC,'data/euskadi.geojson
 fs.mkdirSync(CACHE,{recursive:true});
 const resources=new Map(),pending=new Map(),photos=new Map();
 const sources={
- traffic:{ttl:60000,name:'Tráfico · Gobierno Vasco',url:'https://apps.trafikoa.euskadi.eus/servicios/IncidenciasTDT/IncidenciasTrafikoTDTGeo'},
+ traffic:{ttl:300000,schemaVersion:2,name:'Tráfico · Gobierno Vasco',url:'https://apps.trafikoa.euskadi.eus/servicios/IncidenciasTDT/IncidenciasTrafikoTDTGeo'},
  stations:{ttl:86400000,name:'Estaciones · Euskalmet',url:'https://www.euskalmet.euskadi.eus/vamet/stations/stationList/webmet00-stationList.json'},
  gateways:{ttl:600000,name:'Pasarelas · Packet Broker / TTN',url:'https://mapper.packetbroker.net/api/v2/gateways?distanceWithin%5Blatitude%5D=42.95&distanceWithin%5Blongitude%5D=-2.55&distanceWithin%5Bdistance%5D=100000&limit=1000&offset=0'},
  cameras:{ttl:86400000,name:'Cámaras · fuentes públicas',url:'https://opendata.euskadi.eus/catalogo/-/camaras-de-trafico-de-las-administraciones-publicas-de-euskadi/'},
@@ -54,7 +54,7 @@ async function fetchCameras(){
  return {items:valid,total:valid.length,withImage:valid.filter(c=>c.imageUrl).length,warnings,coverageNote:'Trafikoa, Bizkaia y Vitoria. Bilbao y el inventario municipal de Donostia pendientes de resolver.'};
 }
 const loaders={
- traffic:async()=>require('./traffic-live.cjs').load(getRemote,boundary,undefined,()=>require('./public/traffic-reports.js').load(async url=>JSON.parse((await getRemote(url)).text),boundary)),
+ traffic:async()=>require('./active-traffic.cjs').load(getRemote,boundary),
  stations:async()=>normalizeStations(JSON.parse((await getRemote(sources.stations.url)).text)),
  gateways:async()=>{let raw=[];for(let offset=0;offset<5000;offset+=1000){const page=JSON.parse((await getRemote(sources.gateways.url.replace('offset=0','offset='+offset))).text);if(!Array.isArray(page))throw new Error('Pasarelas no reconocidas');raw.push(...page);if(page.length<1000)break;if(offset===4000)throw new Error('Inventario de pasarelas incompleto');}return core.normalizeGateways(raw,boundary);},
  cameras:fetchCameras,
@@ -112,7 +112,7 @@ async function resource(key,options={}){
    finally{e.refreshing=false;await save(key,e);}
  })();pending.set(key,job);try{await job;}finally{pending.delete(key);}return envelope(key,spec,e);
 }
-function envelope(key,spec,e){let data=e.data;if(data&&key==='stations')data={...data,items:data.items.filter(i=>!['C039','C001','C003'].includes(i.id))};if(data&&['cameras','sdr','sea'].includes(key)){const items=(data.items||[]).filter(i=>key==='cameras'?!!i.imageUrl:key==='sdr'?i.state==='available':!i.error&&i.measurements?.length);data={...data,items,total:items.length,warnings:key==='sdr'?[]:data.warnings};}let state=core.resourceState(e,spec.ttl);if(state.state==='available'&&data?.warnings?.length)state={state:'partial',label:'Información parcial'};return {key,source:data?.mode==='recent-reports'?'Tráfico · Open Data Euskadi':spec.name,url:data?.queriedUrl||spec.url,expectedIntervalMs:spec.ttl,units:spec.units||'Consultar ficha',nature:spec.nature||'observación o catálogo',official:spec.official??null,coverage:spec.coverage||'Consultar descripción de la fuente',license:spec.license||'Consultar condiciones del proveedor',fetchedAt:e.fetchedAt||null,attemptedAt:e.attemptedAt||null,nextCheckAt:new Date(Math.max(Date.parse(e.fetchedAt||0)+spec.ttl,Date.parse(e.attemptedAt||0)+(spec.minAttempt||0))).toISOString(),...state,error:e.error||null,data:data||null};}
+function envelope(key,spec,e){let data=e.data;if(data&&key==='stations')data={...data,items:data.items.filter(i=>!['C039','C001','C003'].includes(i.id))};if(data&&['cameras','sdr','sea'].includes(key)){const items=(data.items||[]).filter(i=>key==='cameras'?!!i.imageUrl:key==='sdr'?i.state==='available':!i.error&&i.measurements?.length);data={...data,items,total:items.length,warnings:key==='sdr'?[]:data.warnings};}let state=core.resourceState(e,spec.ttl);if(state.state==='available'&&data?.warnings?.length)state={state:'partial',label:'Información parcial'};return {key,source:data?.mode==='active-mixed'?'Tráfico · Bizkaimove y Gobierno Vasco':data?.mode==='recent-reports'?'Tráfico · Open Data Euskadi':spec.name,url:data?.mode==='active-mixed'?'https://www.bizkaimove.eus/bm/inicio.html':data?.queriedUrl||spec.url,expectedIntervalMs:spec.ttl,units:spec.units||'Consultar ficha',nature:spec.nature||'observación o catálogo',official:spec.official??null,coverage:spec.coverage||'Consultar descripción de la fuente',license:spec.license||'Consultar condiciones del proveedor',fetchedAt:e.fetchedAt||null,attemptedAt:e.attemptedAt||null,nextCheckAt:new Date(Math.max(Date.parse(e.fetchedAt||0)+spec.ttl,Date.parse(e.attemptedAt||0)+(spec.minAttempt||0))).toISOString(),...state,error:e.error||null,data:data||null};}
 function madridParts(){return Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Madrid',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()).filter(p=>p.type!=='literal').map(p=>[p.type,p.value]));}
 async function station(id){
  await resource('stations');const item=load('stations').data?.items.find(s=>s.id===id);if(!item)throw Object.assign(new Error('Estación no encontrada'),{code:404});

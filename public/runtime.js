@@ -6,7 +6,10 @@ window.AppRuntime=(()=>{
  async function remoteJSON(target){const r=await fetch(target,{cache:'no-store',signal:AbortSignal.timeout(15000)});if(!r.ok)throw Error('HTTP '+r.status);return r.json();}
  async function publishedSource(key,target){let snapshot;try{snapshot=DataFreshness.assess(await remoteJSON(target));const previous=memory.get(key);if(previous?.data&&Date.parse(previous.fetchedAt)>Date.parse(snapshot?.fetchedAt||0))snapshot=DataFreshness.assess(previous);}catch(e){snapshot=DataFreshness.fallback(memory.get(key),e);}
   if(LiveData.supports(key)&&(key==='radar'||!snapshot?.data||DataFreshness.expired(snapshot)||snapshot.error)){try{snapshot=await LiveData.direct(key,remoteJSON,snapshot);}catch(e){snapshot=DataFreshness.fallback(snapshot,e);}}
-  if(key==='traffic'&&(!snapshot?.data||DataFreshness.expired(snapshot)||snapshot.error||snapshot.data?.mode==='recent-reports'&&Date.now()-Date.parse(snapshot.fetchedAt)>240000)){try{if(!boundary)boundary=await remoteJSON(url('data/euskadi.geojson'));snapshot=TrafficReports.envelope(await TrafficReports.load(remoteJSON,boundary));}catch(e){snapshot=DataFreshness.fallback(snapshot,e);}}
+  if(key==='traffic'){if(!boundary)boundary=await remoteJSON(url('data/euskadi.geojson'));let regional=snapshot.data?.mode==='active-mixed'?snapshot.data.regional:snapshot,bizkaia=snapshot.data?.mode==='active-mixed'?snapshot.data.bizkaia:null;
+   const results=await Promise.allSettled([(async()=>{if(!regional?.data||DataFreshness.expired(regional)||regional.error)return TrafficReports.envelope(await TrafficReports.load(remoteJSON,boundary));return regional;})(),(async()=>ActiveTraffic.bizEnvelope(ActiveTraffic.parseBizkaia(await TrafficJSONP.bizkaia(),boundary),Date.now(),'direct'))()]);
+   regional=results[0].status==='fulfilled'?results[0].value:DataFreshness.fallback(regional,results[0].reason);bizkaia=results[1].status==='fulfilled'?results[1].value:DataFreshness.fallback(bizkaia,results[1].reason);snapshot=ActiveTraffic.combine(regional,bizkaia);
+  }
   if(snapshot?.data)memory.set(key,snapshot);return snapshot;
  }
  async function publicationStatus(){await ready;if(mode!=='static')return null;try{publication=await remoteJSON(url('data/live/manifest.json'));}catch{publication={...publication,error:true};}return publication;}

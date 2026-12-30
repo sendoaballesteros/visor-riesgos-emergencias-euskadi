@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:23:44.467Z",
+  "updatedAt": "2026-12-30",
   "sources": {
     "traffic": {
       "ttl": 60000,
@@ -7,8 +7,8 @@
       "url": "https://apps.trafikoa.euskadi.eus/servicios/IncidenciasTDT/IncidenciasTrafikoTDTGeo",
       "nature": "incidencias viarias publicadas",
       "official": true,
-      "coverage": "Carreteras incluidas en Trafikoa; cobertura no exhaustiva",
-      "license": "Gobierno Vasco · condiciones de reutilización y atribución de Open Data Euskadi",
+      "coverage": "Bizkaimove: red de Bizkaia. Trafikoa y registro regional identificados por separado; cobertura no exhaustiva",
+      "license": "Atribución a Diputación Foral de Bizkaia / Bizkaimove y Gobierno Vasco. Cada publicador conserva sus condiciones; no se asigna al feed de Bizkaimove una licencia CC específica no publicada",
       "units": "Ubicación, carretera, estado y fechas originales"
     },
     "stations": {

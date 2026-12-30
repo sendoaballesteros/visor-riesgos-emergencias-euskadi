@@ -1,10 +1,10 @@
-**Visor Interactivo de Riesgos y Emergencias de Euskadi · versión 1.1.0**
+**Visor Interactivo de Riesgos y Emergencias de Euskadi · versión 1.2.0**
 
 [Acceder al visor](https://sendoaballesteros.github.io/visor-riesgos-emergencias-euskadi/) · [Repositorio](https://github.com/sendoaballesteros/visor-riesgos-emergencias-euskadi).
 
-**Cita del proyecto** — Ballesteros Peña, S. (2026). *Euskadi Observa: Visor interactivo de riesgos y emergencias de Euskadi* (versión 1.1.0) [Software]. Zenodo. [10.5281/zenodo.25657970](https://doi.org/10.5281/zenodo.25657970). Este DOI representa todas las versiones. La primera entrega conserva su DOI específico [10.5281/zenodo.25657971](https://doi.org/10.5281/zenodo.25657971).
+**Cita del proyecto** — Ballesteros Peña, S. (2026). *Euskadi Observa: Visor interactivo de riesgos y emergencias de Euskadi* (versión 1.2.0) [Software]. Zenodo. [10.5281/zenodo.25657970](https://doi.org/10.5281/zenodo.25657970). Este DOI representa todas las versiones. La primera entrega conserva su DOI específico [10.5281/zenodo.25657971](https://doi.org/10.5281/zenodo.25657971).
 
-Cambios de esta entrega: [VERSION_1.1.0.md](VERSION_1.1.0.md). Revisión de tráfico, actualización y recuperación ante fallos. El historial de la primera entrega se conserva en [VERSION_1.0.0.md](VERSION_1.0.0.md).
+Cambios de esta entrega: [VERSION_1.2.0.md](VERSION_1.2.0.md). Incidencias activas de Bizkaimove, consulta directa y clasificación de cortes. Se conserva la revisión anterior en [VERSION_1.1.0.md](VERSION_1.1.0.md). El historial de la primera entrega se conserva en [VERSION_1.0.0.md](VERSION_1.0.0.md).
 
 Visor público informativo, académico y divulgativo de Euskadi y su entorno. Autor: Sendoa Ballesteros Peña, Euskal Herriko Unibertsitatea / Universidad del País Vasco (EHU). Contacto: sendoa.ballesteros@ehu.eus. La afiliación no supone respaldo institucional. No sustituye a ES-Alert, SOS Deiak, Protección Civil ni al 112.
 
