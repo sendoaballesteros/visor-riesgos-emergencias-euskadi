@@ -1,8 +1,10 @@
-Publicación en GitHub y Zenodo · versión 1.1.0.
+Publicación en GitHub y Zenodo.
 
 DOI del proyecto: [10.5281/zenodo.25657970](https://doi.org/10.5281/zenodo.25657970).
 
 CITATION.cff y Acerca de usan el DOI general de todas las versiones. .zenodo.json incluye ese DOI como relación isVersionOf, sin asignarlo como DOI de un depósito nuevo. Para conservar esta familia de versiones, crear la nueva versión desde el registro existente de Zenodo, no un depósito independiente. La integración automática GitHub–Zenodo no se activa sobre otro registro sin comprobar que conserva esta familia.
+
+El workflow `Publicar releases en Zenodo` automatiza esa operación mediante la API. Su configuración y el único secreto necesario se explican en [ZENODO_AUTOMATICO.md](ZENODO_AUTOMATICO.md). Se ejecuta al publicar una release estable; no con cada consulta de datos. La versión 1.6.1 está archivada en [Zenodo](https://zenodo.org/records/25795962). La activación requiere que el titular guarde `ZENODO_ACCESS_TOKEN` en los secretos de GitHub.
 
 Antes de una publicación externa:
 
