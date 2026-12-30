@@ -5,8 +5,9 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: Tag de la release (vX.Y.Z)
+        description: Tag vX.Y.Z, o main para comprobar la conexión sin publicar
         required: true
+        default: main
         type: string
       mode:
         description: Comprobar sin escribir o publicar una release estable
@@ -49,6 +50,7 @@ jobs:
         env:
           ZENODO_TAG: ${{ inputs.tag }}
           ZENODO_SOURCE_DIR: ${{ github.workspace }}/release
+          ZENODO_ACCESS_TOKEN: ${{ secrets.ZENODO_ACCESS_TOKEN }}
       - name: Publicar una nueva versión en la familia existente
         if: github.event_name == 'release' || inputs.mode == 'publish'
         run: node --use-system-ca scripts/zenodo-release.cjs

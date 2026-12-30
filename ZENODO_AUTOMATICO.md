@@ -8,7 +8,7 @@ La automatización necesita un token de la cuenta que gestiona el depósito. El 
 
 1. En [Zenodo · Personal access tokens](https://zenodo.org/account/settings/applications/tokens/new/), crear un token llamado `Euskadi Observa · GitHub releases` con los permisos **deposit:write** y **deposit:actions**. No añadir otros permisos.
 2. Guardarlo en [GitHub · Actions secrets](https://github.com/sendoaballesteros/visor-riesgos-emergencias-euskadi/settings/secrets/actions) como secreto del repositorio llamado **ZENODO_ACCESS_TOKEN**. No pegar el token en el código, en issues, en el chat ni en las notas de una release.
-3. En Actions, abrir **Publicar releases en Zenodo** y ejecutar **Run workflow**, indicando el tag de una release estable y el modo **check**. Solo consulta el registro público; no crea depósitos. El tag debe existir y su commit debe pertenecer a `main`.
+3. En Actions, abrir **Publicar releases en Zenodo** y ejecutar **Run workflow**, con `main` y el modo **check**. Consulta el registro público y prueba el token mediante una lectura autenticada del depósito existente. No crea depósitos ni modifica datos. También permite indicar el tag de una release estable que pertenezca a `main`.
 4. Publicar una release estable futura para verificar el ciclo completo. La versión 1.6.1 ya está archivada en [Zenodo](https://zenodo.org/records/25795962) y no debe volver a publicarse con cambios de contenido.
 
 La creación y el almacenamiento del token son una acción del titular. El token debe permanecer en el almacén de secretos de GitHub. Se puede revocar en Zenodo para desactivar las publicaciones.
@@ -31,4 +31,4 @@ Los pushes y las consultas de datos cada cinco minutos no generan versiones de Z
 - Una discrepancia de familia DOI, nombre, tamaño o checksum del ZIP impide publicar. No se imprime el token ni se transmite fuera de `https://zenodo.org/api/`.
 - El modo `publish` de la ejecución manual permite reintentar una entrega estable. Para una comprobación sin cambios, utilizar `check`.
 
-La prueba completa de autenticación y publicación solo puede hacerse después de guardar el secreto. Las pruebas locales simulan la API y comprueban los límites de modificación, el historial y los fallos de subida.
+El modo `check` verifica la lectura autenticada después de guardar el secreto. La creación, subida y publicación se comprueban con la siguiente release estable; este modo no las ejecuta para evitar depósitos de prueba en la familia del proyecto. Las pruebas locales simulan esas operaciones y comprueban los límites de modificación, el historial y los fallos de subida.
