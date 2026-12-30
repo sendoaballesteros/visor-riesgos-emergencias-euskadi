@@ -7,7 +7,7 @@
       "url": "https://apps.trafikoa.euskadi.eus/servicios/IncidenciasTDT/IncidenciasTrafikoTDTGeo",
       "nature": "incidencias viarias publicadas",
       "official": true,
-      "coverage": "Bizkaimove: red de Bizkaia. Trafikoa y registro regional identificados por separado; cobertura no exhaustiva",
+      "coverage": "Bizkaimove: red de Bizkaia. GeoAraba: vialidad invernal. Bidegi: avisos AP-1/AP-8. Donostia y Vitoria: programación municipal; Álava: boletín de afecciones. Cobertura no exhaustiva",
       "license": "Atribución a Diputación Foral de Bizkaia / Bizkaimove y Gobierno Vasco. Cada publicador conserva sus condiciones; no se asigna al feed de Bizkaimove una licencia CC específica no publicada",
       "units": "Ubicación, carretera, estado y fechas originales"
     },

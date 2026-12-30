@@ -1,0 +1,4 @@
+#map .leaflet-popup-content{min-width:0;max-width:none;overflow-wrap:anywhere;overscroll-behavior:contain;scrollbar-width:thin}
+#map .leaflet-popup-scrolled{overflow-y:auto;overflow-x:hidden;padding-right:8px;touch-action:pan-y}
+#map .leaflet-popup-content img{max-width:100%;height:auto}
+#map .leaflet-popup-close-button{z-index:2;min-width:28px;min-height:28px}

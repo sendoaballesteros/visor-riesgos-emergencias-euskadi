@@ -1,13 +1,13 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "generatedAt": "2026-12-29T15:39:44.593Z",
   "scheduled": true,
   "sources": [
     {
       "key": "traffic",
       "state": "available",
-      "source": "Tráfico · Bizkaimove y Gobierno Vasco",
-      "fetchedAt": "2026-12-30T08:10:28.925Z",
+      "source": "Tráfico · fuentes oficiales de Euskadi",
+      "fetchedAt": "2026-12-30T08:41:54.352Z",
       "error": null
     },
     {
