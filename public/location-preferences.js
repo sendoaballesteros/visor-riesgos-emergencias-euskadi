@@ -17,5 +17,6 @@ window.LocationPreferences=(()=>{
  function initialize(){if(initialized||!WeatherLocations.ready)return;initialized=true;apply(P.prefs.preferredPlaceId);}
  document.addEventListener('change',e=>{const el=e.target;if(el.id==='preferred-place'&&!el.closest('#preferences-form'))apply(el.value);const key=el.dataset.proximityEnabled||el.dataset.proximityPlace;if(key){P.prefs.proximity={...P.prefs.proximity,[key]:{...state(key),...(el.dataset.proximityEnabled?{enabled:el.checked}:{placeId:el.value,enabled:true})}};if(key==='cameras')P.nearCameraPoint=null;P.persist();P.requestRender();}});
  const render=P.render;P.render=key=>{if(key==='airSummary')applyEnvironment();render(key);};window.addEventListener('weather-locations-ready',initialize);initialize();
- return {options,preferred,controls,reference,point,enabled,sorted,distanceLabel,environmentNote,apply,follow};
+ function resetEnvironment(){pendingEnvironment=true;applyEnvironment();}
+ return {options,preferred,controls,reference,point,enabled,sorted,distanceLabel,environmentNote,apply,follow,resetEnvironment};
 })();

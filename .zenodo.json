@@ -1,7 +1,7 @@
 {
   "title": "Euskadi Observa: Visor interactivo de riesgos y emergencias de Euskadi",
   "upload_type": "software",
-  "version": "1.6.7",
+  "version": "1.7.0",
   "description": "Visor informativo, académico y divulgativo de riesgos, emergencias y comunicaciones para Euskadi y su entorno. Autor: Sendoa Ballesteros Peña. La afiliación Euskal Herriko Unibertsitatea / Universidad del País Vasco (EHU) no implica respaldo institucional. El código original se distribuye bajo la licencia MIT. La documentación y los contenidos divulgativos originales se distribuyen bajo CC BY 4.0. Los materiales y datos de terceros conservan sus condiciones.",
   "creators": [
     {
