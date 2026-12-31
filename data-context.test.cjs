@@ -7,6 +7,7 @@ test('Data age separates observation time, successful query and forecast validit
 test('Missing timezone, invalid calendars and future observation dates are never given a reassuring age',()=>{
  for(const t of [null,'','2026-12-31T12:00','2026-02-31T12:00:00Z','2026-12-31T25:00:00Z']){assert.equal(A.parse(t),null);assert.equal(A.describe(t,'observation',now).level,'unknown');}
  assert.match(A.describe('2026-12-31T14:00:00Z','observation',now).text,/fecha futura/);assert.match(A.describe(null,'unknown-zone',now).text,/no calculable/);
+ assert.equal(A.parse('Thu, 31 Dec 2026 13:00:00 GMT'),now);assert.equal(A.parse('Tue, 31 Feb 2026 13:00:00 GMT'),null);assert.match(A.describe('Thu, 31 Dec 2026 12:48:00 GMT','file',now).text,/Modificación del archivo de hace 12 min/);
  assert.equal(A.describe('2026-12-30','daily',now).text,'Dato diario del 30/12/2026');assert.equal(A.describe('2026-02-31','daily',now).level,'unknown');assert.equal(A.parse('2026-03-29T03:30:00+02:00')-A.parse('2026-03-29T01:30:00+01:00'),3600000);
  assert.doesNotMatch(A.html('\"><img src=x onerror=alert(1)>','query',now),/<img/);
 });
