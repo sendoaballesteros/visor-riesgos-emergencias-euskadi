@@ -10,5 +10,5 @@ window.PortusPanel=(()=>{
  window.addEventListener('preferred-location-changed',()=>{P.prefs.portusZone=P.prefs.portusStation=null;P.persist();if(P.currentBoard==='coast')P.requestRender();});
  document.addEventListener('change',e=>{const id=e.target.id;if(!['portus-mode','portus-zone','portus-chart'].includes(id))return;const kind=P.prefs.portusMode==='measurement'?'measurement':'prediction';if(id==='portus-mode')P.prefs.portusMode=e.target.value;else if(id==='portus-zone')P.prefs[kind==='prediction'?'portusZone':'portusStation']=e.target.value;else P.prefs[kind==='prediction'?'portusForecastChart':'portusMeasuredChart']=e.target.value;P.persist();P.requestRender();});
  document.addEventListener('click',async e=>{if(!e.target.closest('#portus-refresh')||refreshing)return;refreshing=true;P.requestRender();try{sources.portus=await fetchJSON('/api/data?source=portus');}catch(error){sources.portus=DataFreshness.fallback(sources.portus,error);}finally{refreshing=false;if(P.currentBoard==='coast')P.requestRender();}});
- return {section};
+ return {section,selection};
 })();

@@ -9,6 +9,7 @@ window.ReferenceActions=(()=>{
   else if(context==='personal')window.PersonalPanel?.usePreferredPlace(place.id);
   else if(['proximity:cameras','proximity:cameraLinks','proximity:traffic'].includes(context)){const key=context.split(':')[1];P.prefs.proximity={...P.prefs.proximity,[key]:{...P.prefs.proximity?.[key],placeId:place.id,enabled:true}};if(key==='cameras')P.nearCameraPoint=null;}
   else return;
+  if(context==='portus'||context==='coast')window.CoastSync?.useReference();
   P.persist();P.requestRender();
  }
  function attach(){const place=window.LocationPreferences?.preferred();if(!place)return;const controls=[['#portus-zone','portus'],['#coast-zone','coast'],['#board-city','weather'],['#astronomy-city','astronomy'],['#environment-town','environment'],['#personal-place','personal']];for(const select of document.querySelectorAll('[data-proximity-place]'))controls.push(['[data-proximity-place="'+select.dataset.proximityPlace+'"]','proximity:'+select.dataset.proximityPlace]);
