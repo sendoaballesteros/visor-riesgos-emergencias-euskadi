@@ -25,8 +25,7 @@ window.AppRuntime=(()=>{
   }
   else if(/^\/api\/landscape-camera\/[A-Za-z0-9_-]+\/info$/.test(route)){
    const src=await json('/api/data?source=landscapeCameras'),c=src.data?.items?.find(c=>c.id===route.split('/')[3]);
-   if(!c?.url||c.dynamic)return {state:'unavailable',message:c?.dynamic?'La distribución estática no puede resolver la imagen actual de Gorbea. Abre la web del refugio.':'Sin imagen disponible'};
-   return {state:'unverified',imageUrl:c.url,source:c.provider,message:'Fecha de captura y modificación no disponibles en esta consulta. La imagen se comprueba al cargarla.'};
+   return LandscapeImage.info(c,src);
   }else if(/^\/api\/camera\/[A-Za-z0-9_-]+\/info$/.test(route)){
    if(!catalog)catalog=(await json('/api/data?source=cameras')).data?.items||[];const camera=catalog.find(c=>c.id===route.split('/')[3]);
    return camera?.imageUrl?{state:'unverified',imageUrl:camera.imageUrl,message:'Imagen pública; se comprueba al cargarla.'}:{state:'unavailable',message:'La fuente no publica una dirección de imagen.'};
