@@ -28,8 +28,8 @@ function load(key) { if(resources.has(key))return resources.get(key);let v={};tr
 async function save(key,e){await fsp.writeFile(path.join(CACHE,key+'.json'),JSON.stringify(e),'utf8');}
 const jplQueue=require('./jpl-queue.cjs').createQueue();
 async function getRemote(url,options={}){return new URL(url).hostname==='ssd-api.jpl.nasa.gov'?jplQueue(()=>fetchRemote(url,options)):fetchRemote(url,options);}
-async function fetchRemote(url,{binary=false,timeout=16000,maxBytes=6000000,accept,userAgent,method='GET'}={}) {
- const response=await fetch(url,{method,headers:{'User-Agent':userAgent|| (new URL(url).hostname==='ssd-api.jpl.nasa.gov'?'Euskadi-Observa/'+require('./public/release.js').version+' (mailto:sendoa.ballesteros@ehu.eus)':'Euskadi-Observa/'+require('./public/release.js').version),'Accept':accept||(binary?'image/*':'*/*')},signal:AbortSignal.timeout(timeout)});
+async function fetchRemote(url,{binary=false,timeout=16000,maxBytes=6000000,accept,userAgent,method='GET',body,contentType}={}) {
+ const response=await fetch(url,{method,body,headers:{'User-Agent':userAgent|| (new URL(url).hostname==='ssd-api.jpl.nasa.gov'?'Euskadi-Observa/'+require('./public/release.js').version+' (mailto:sendoa.ballesteros@ehu.eus)':'Euskadi-Observa/'+require('./public/release.js').version),'Accept':accept||(binary?'image/*':'*/*'),...(contentType?{'Content-Type':contentType}:{})},signal:AbortSignal.timeout(timeout)});
  if(!response.ok){const e=new Error('El proveedor devolvió HTTP '+response.status);e.code=response.status;throw e;}
  if(Number(response.headers.get('content-length'))>maxBytes)throw new Error('Respuesta demasiado grande');
  const chunks=[];let size=0;if(response.body)for await(const chunk of response.body){size+=chunk.length;if(size>maxBytes){await response.body.cancel().catch(()=>{});throw new Error('Respuesta demasiado grande');}chunks.push(chunk);}
@@ -166,6 +166,7 @@ require('./rar.cjs').register({sources,loaders,getRemote,boundary});
 require('./storms.cjs').register({sources,loaders,getRemote});
 const seismic=require('./seismic.cjs').register({sources,loaders,resource,load,getRemote,pool,boundary});
 require('./coastal.cjs').register({sources,loaders,getRemote});
+require('./portus.cjs').register({sources,loaders,getRemote,load,pool});
 const localWeather=require('./local-weather.cjs').register({resource,getRemote,boundary});
 const personalApi=require('./personal-api.cjs').register({resource,getRemote,boundary,localWeather});
 require('./hydrology.cjs').register({sources,loaders,resource,load,station,pool});
