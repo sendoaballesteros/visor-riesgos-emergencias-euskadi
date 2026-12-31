@@ -1,0 +1,9 @@
+(function(root,factory){if(typeof module==='object'&&module.exports)module.exports=factory(require('./location-data.js'));else root.CameraOptions=factory(root.LocationData);})(typeof window!=='undefined'?window:globalThis,function(L){
+ 'use strict';
+ function key(url){let h=14695981039346656037n;for(const c of String(url))h=BigInt.asUintN(64,(h^BigInt(c.charCodeAt(0)))*1099511628211n);return h.toString(16);}
+ function catalog({traffic=[],landscape=[],external=[],places=[],point=null,mode='static'}={}){const rows=[...traffic.map(c=>({...c,uid:'traffic:'+c.id,kind:'Tráfico',origin:'https://opendata.euskadi.eus/catalogo/-/camaras-de-trafico-de-las-administraciones-publicas-de-euskadi/',external:false})),...landscape.map(c=>({...c,uid:'landscape:'+c.id,kind:c.group||'Paisaje',lat:c.location?.lat,lon:c.location?.lon,origin:c.source,external:mode==='static'&&!!c.dynamic})),...external.filter(c=>/^https?:\/\//.test(c.url||'')).map(c=>{const reference=L.reference(c.name,places);return {...c,uid:'external:'+key(c.url),kind:'Acceso al proveedor',origin:c.url,reference,approximate:!!reference,external:true,lat:reference?.lat??null,lon:reference?.lon??null};})];const seen=new Set();return rows.filter(c=>c.uid&&!seen.has(c.uid)&&seen.add(c.uid)).map(c=>({...c,distance:L.distance(point,c)})).sort((a,b)=>(a.distance??Infinity)-(b.distance??Infinity)||a.name.localeCompare(b.name,'es'));
+ }
+ function filter(items,query='',provider=''){const q=L.normal(query);return items.filter(c=>(!provider||c.provider===provider)&&(!q||L.normal([c.name,c.provider,c.road,c.reference?.name,c.kind].filter(Boolean).join(' ')).includes(q)));}
+ function distanceLabel(c,format=n=>n.toFixed(1)){return c.distance==null?'Distancia no disponible':(c.approximate?'≈ ':'')+format(c.distance)+' km'+(c.approximate?' · referencia municipal':'');}
+ return {key,catalog,filter,distanceLabel};
+});

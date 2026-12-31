@@ -11,7 +11,7 @@ const sources={
  traffic:{ttl:300000,schemaVersion:4,name:'Tráfico · Gobierno Vasco',url:'https://apps.trafikoa.euskadi.eus/servicios/IncidenciasTDT/IncidenciasTrafikoTDTGeo'},
  stations:{ttl:86400000,name:'Estaciones · Euskalmet',url:'https://www.euskalmet.euskadi.eus/vamet/stations/stationList/webmet00-stationList.json'},
  gateways:{ttl:600000,name:'Pasarelas · Packet Broker / TTN',url:'https://mapper.packetbroker.net/api/v2/gateways?distanceWithin%5Blatitude%5D=42.95&distanceWithin%5Blongitude%5D=-2.55&distanceWithin%5Bdistance%5D=100000&limit=1000&offset=0'},
- cameras:{ttl:86400000,name:'Cámaras · fuentes públicas',url:'https://opendata.euskadi.eus/catalogo/-/camaras-de-trafico-de-las-administraciones-publicas-de-euskadi/'},
+ cameras:{ttl:300000,schemaVersion:2,name:'Cámaras · fuentes públicas',url:'https://opendata.euskadi.eus/catalogo/-/camaras-de-trafico-de-las-administraciones-publicas-de-euskadi/'},
  radio:{ttl:3600000,minAttempt:3600000,name:'Radio · HamQSL / N0NBH',url:'https://www.hamqsl.com/solarxml.php'},
  radar:{ttl:300000,name:'Radar · RainViewer',url:'https://api.rainviewer.com/public/weather-maps.json'},
  fire:{ttl:300000,minAttempt:300000,name:'Salidas · Bomberos de Bizkaia',url:'https://www.bizkaia.eus/es/bomberas-bomberos-bizkaia#salidas'},
@@ -45,13 +45,13 @@ function govCamera(c){return {id:'gv-'+c.cameraId,name:c.cameraName,provider:'Go
 async function fetchCameras(){
  const warnings=[],items=[];
  await Promise.all([
-  (async()=>{try{const first=JSON.parse((await getRemote('https://api.euskadi.eus/traffic/v1.0/cameras/bySource/1')).text);const pages=[first,...await pool(Array.from({length:Math.max(0,(first.totalPages||1)-1)},(_,i)=>i+2),3,async p=>JSON.parse((await getRemote('https://api.euskadi.eus/traffic/v1.0/cameras/bySource/1?_page='+p)).text))];items.push(...pages.flatMap(p=>p.cameras||[]).map(govCamera));}catch(e){warnings.push('Trafikoa: '+e.message);}})(),
+  (async()=>{try{const first=JSON.parse((await getRemote('https://api.euskadi.eus/traffic/v1.0/cameras/bySource/1')).text);if(!Array.isArray(first.cameras)||!Number.isInteger(first.totalPages)||first.totalPages<0||first.totalPages>100)throw Error('Inventario de Trafikoa no reconocido');const pages=[first,...await pool(Array.from({length:Math.max(0,(first.totalPages||1)-1)},(_,i)=>i+2),3,async p=>JSON.parse((await getRemote('https://api.euskadi.eus/traffic/v1.0/cameras/bySource/1?_page='+p)).text))];if(pages.some(p=>!Array.isArray(p.cameras)||p.totalPages!==first.totalPages))throw Error('Inventario de Trafikoa incompleto');items.push(...pages.flatMap(p=>p.cameras).map(govCamera));}catch(e){warnings.push('Trafikoa: '+e.message);}})(),
   (async()=>{try{const d=JSON.parse((await getRemote('https://www.opendatabizkaia.eus/es/dump/a0222f71-1b4a-4285-924d-b62f888eabe1/camaras-trafico?format=json')).text);const names=d.fields.map(f=>f.id);for(const row of d.records){const o=Object.fromEntries(names.map((n,i)=>[n,row[i]]));const lat=core.number(o['KOORD_GEOGRAFIKOAK_LATITUDEA/COORD_GEOGRAFICAS_LATITUD']),lon=core.number(o['KOORD_GEOGRAFIKOAK_LONGITUDEA/COORD_GEOGRAFICAS_LONGITUD']);const u=/^https?:\/\//.test(o.URL||'')?o.URL.replace(/^https?:\/\/www\.bizkaimove\.(com|eus)/,'https://www.bizkaimove.eus'):null;items.push({id:'bi-'+o._id,name:o['IZENA/NOMBRE'],provider:'Diputación de Bizkaia',lat,lon,road:o['ERREPIDEA/CARRETERA']||'',imageUrl:u});}}catch(e){warnings.push('Bizkaia: '+e.message);}})(),
-  (async()=>{try{const d=JSON.parse((await getRemote('https://www.vitoria-gasteiz.org/c11-01w/cameras?action=list&format=GEOJSON')).text);for(const f of d.features||[]){items.push({id:'vg-'+f.id,name:(f.properties.nombre||f.id).split('#')[0],provider:'Ayuntamiento de Vitoria-Gasteiz',lon:core.number(f.geometry?.coordinates?.[0]),lat:core.number(f.geometry?.coordinates?.[1]),road:'',imageUrl:f.properties.imagen});}}catch(e){warnings.push('Vitoria: '+e.message);}})()
+  (async()=>{try{const d=JSON.parse((await getRemote('https://www.vitoria-gasteiz.org/c11-01w/cameras?action=list&format=GEOJSON')).text);if(!Array.isArray(d.features))throw Error('Inventario de Vitoria no reconocido');for(const f of d.features){items.push({id:'vg-'+f.id,name:(f.properties.nombre||f.id).split('#')[0],provider:'Ayuntamiento de Vitoria-Gasteiz',lon:core.number(f.geometry?.coordinates?.[0]),lat:core.number(f.geometry?.coordinates?.[1]),road:'',imageUrl:f.properties.imagen});}}catch(e){warnings.push('Vitoria: '+e.message);}})()
  ]);
  if(!items.length)throw new Error('No se pudo obtener ningún catálogo de cámaras');
  const valid=items.filter(c=>core.insideBoundary(c.lat,c.lon,boundary));
- return {items:valid,total:valid.length,withImage:valid.filter(c=>c.imageUrl).length,warnings,coverageNote:'Trafikoa, Bizkaia y Vitoria. Bilbao y el inventario municipal de Donostia pendientes de resolver.'};
+ let seed=null;try{seed=JSON.parse(fs.readFileSync(path.join(PUBLIC,'data/live/cameras.json'),'utf8'));}catch{}return require('./camera-catalog.cjs').combine(valid,warnings,[load('cameras'),seed]);
 }
 const loaders={
  traffic:async()=>require('./active-traffic.cjs').load(getRemote,boundary,load('traffic').data||{}),
