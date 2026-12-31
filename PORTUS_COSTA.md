@@ -27,3 +27,9 @@ La interfaz no lee el contenido de un iframe de otro origen. El evento de carga 
 Se comprobaron los catálogos de ubicaciones y estaciones, los enlaces de cada combinación de parámetros y 63 referencias temporales: 27 de mediciones y 36 de previsiones. Las pruebas cubren formatos, valores nulos y cero, fechas futuras, periodos sin datos o desordenados, copias tras fallos, caducidad, orden territorial y rechazo de gráficos ajenos o de nivel del mar. La publicación se comprueba visualmente antes de crear el tag estable.
 
 La documentación general también describe otros productos de Portus. No se ofrecen como datos locales confirmados si no se ha validado una estación o un punto concreto para ellos.
+
+## Selección por localidad de referencia
+
+Al abrir el visor, Costa propone la zona de predicción o estación de medición más próxima a la localidad de referencia de Preferencias. Se calcula la distancia en línea recta entre esa localidad y las coordenadas del catálogo de Portus, sin confundirlas con las del punto de modelo. Si no hay coordenadas utilizables, se conserva la referencia de respaldo de Bilbao. El desplegable mantiene todas las opciones y su orden territorial y alfabético.
+
+La elección manual se conserva durante la sesión, también al cambiar de panel o actualizar datos. Se vuelve a proponer la ubicación más próxima al abrir de nuevo el visor o cambiar la localidad de referencia, incluida su actualización mediante «La localidad más cercana a mí». Las incidencias, fechas y límites de cobertura siguen mostrándose; proximidad no acredita una medición actual ni representatividad de toda la costa.
