@@ -28,11 +28,11 @@ function load(key) { if(resources.has(key))return resources.get(key);let v={};tr
 async function save(key,e){await fsp.writeFile(path.join(CACHE,key+'.json'),JSON.stringify(e),'utf8');}
 const jplQueue=require('./jpl-queue.cjs').createQueue();
 async function getRemote(url,options={}){return new URL(url).hostname==='ssd-api.jpl.nasa.gov'?jplQueue(()=>fetchRemote(url,options)):fetchRemote(url,options);}
-async function fetchRemote(url,{binary=false,timeout=16000,maxBytes=6000000,accept,userAgent}={}) {
- const response=await fetch(url,{headers:{'User-Agent':userAgent|| (new URL(url).hostname==='ssd-api.jpl.nasa.gov'?'Euskadi-Observa/'+require('./public/release.js').version+' (mailto:sendoa.ballesteros@ehu.eus)':'Euskadi-Observa/'+require('./public/release.js').version),'Accept':accept||(binary?'image/*':'*/*')},signal:AbortSignal.timeout(timeout)});
+async function fetchRemote(url,{binary=false,timeout=16000,maxBytes=6000000,accept,userAgent,method='GET'}={}) {
+ const response=await fetch(url,{method,headers:{'User-Agent':userAgent|| (new URL(url).hostname==='ssd-api.jpl.nasa.gov'?'Euskadi-Observa/'+require('./public/release.js').version+' (mailto:sendoa.ballesteros@ehu.eus)':'Euskadi-Observa/'+require('./public/release.js').version),'Accept':accept||(binary?'image/*':'*/*')},signal:AbortSignal.timeout(timeout)});
  if(!response.ok){const e=new Error('El proveedor devolvió HTTP '+response.status);e.code=response.status;throw e;}
  if(Number(response.headers.get('content-length'))>maxBytes)throw new Error('Respuesta demasiado grande');
- const chunks=[];let size=0;for await(const chunk of response.body){size+=chunk.length;if(size>maxBytes){await response.body.cancel().catch(()=>{});throw new Error('Respuesta demasiado grande');}chunks.push(chunk);}
+ const chunks=[];let size=0;if(response.body)for await(const chunk of response.body){size+=chunk.length;if(size>maxBytes){await response.body.cancel().catch(()=>{});throw new Error('Respuesta demasiado grande');}chunks.push(chunk);}
  const buffer=Buffer.concat(chunks),type=response.headers.get('content-type')||'';
  let charset=/charset\s*=\s*([^;]+)/i.exec(type)?.[1]?.replace(/["']/g,'')||'utf-8';
  // The traffic endpoint sends UTF-8 bytes but declares ISO-8859-1 inside XML.

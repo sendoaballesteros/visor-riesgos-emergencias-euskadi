@@ -69,7 +69,7 @@ Los encabezados ofrecen explicaciones al pulsar y los valores, al pasar el curso
 
 | Proveedor | Cobertura y forma de acceso | Fechas y renovación | Condiciones y límites |
 |---|---|---|---|
-| [Gorbeiako Aterpea](https://gorbeiakoaterpea.eus/es/aterpea/webcam/) | Una imagen del refugio, resuelta desde la página original | Catálogo cada cinco minutos; imagen bajo demanda. Consulta y modificación del archivo separadas | Derechos del proveedor. Dirección fechada variable; sin hora de captura verificable. En distribución estática queda su web como referencia, sin ofrecer la imagen fechada antigua como actual |
+| [Gorbeiako Aterpea](https://gorbeiakoaterpea.eus/es/aterpea/webcam/) | Una imagen del refugio, resuelta desde la página original | Catálogo cada cinco minutos; imagen bajo demanda. Consulta y modificación del archivo separadas | Derechos del proveedor. Dirección fechada variable; sin hora de captura verificable. Desde 1.6.4 la imagen resuelta también se muestra en Pages, con su fecha de catálogo y captura sin verificar |
 | [Valdezcaray](https://www.valdezcaray.es/web-cam/) | Cuatro imágenes públicas: aparcamiento, principal, Colocobia y cota 1.800 | La cámara abierta se renueva cada cinco minutos y manualmente; se muestra modificación si consta | Derechos del proveedor; no se acredita licencia abierta de redistribución |
 | [CANTUR / Alto Campoo](https://altocampoo.com/WEBCAMS/) | Calgosa, El Chivo y Tres Mares | Igual criterio de imagen y fecha | Se excluye una imagen antigua de Valle. No se extrae vídeo |
 | [Albergues y Refugios / FAM](https://www.alberguesyrefugios.com/webcams) | Belagua, Linza, Lizara, Respomuso, Góriz, Pineta, Estós y La Renclusa | Igual criterio de imagen y fecha | Derechos de sus titulares; consulta bajo demanda, sin archivo histórico de imágenes |
@@ -77,7 +77,7 @@ Los encabezados ofrecen explicaciones al pulsar y los valores, al pasar el curso
 | [SkylineWebcams](https://www.skylinewebcams.com/es/webcam/espana/comunidad-autonoma-vasca.html) | Cuatro accesos: Sestao, Lekeitio, La Concha y Urdaibai | No se atribuye actualidad a las miniaturas del catálogo | Sus [condiciones](https://www.skylinewebcams.com/es/terms-of-use.html) prevén el código oficial Insertar sin modificar y restringen la extracción. En esta versión se enlaza el reproductor original |
 | [Outdooractive](https://www.outdooractive.com/es/webcams/pais-vasco/webcams-en-el-pais-vasco/227979585/) | Doce accesos a fichas del directorio público | Disponibilidad de la cámara no certificada por el listado | No se ha validado una señal propia reutilizable; se abre la ficha externa |
 
-Las 16 imágenes de montaña funcionan en el modo local. En estático se ofrecen las 15 de dirección estable y el enlace de referencia de Gorbea. Se comprobaron imágenes JPEG HTTP 200; no implica que no puedan congelarse después. Los cuatro enlaces antiguos ensayados de Astún/Candanchú devolvieron 404 y se excluyen. La hora de consulta no se presenta como captura. Los enlaces a directorios no se contabilizan como cámaras cuya emisión haya sido validada.
+Las 16 imágenes de montaña se integran en modo local y en Pages desde 1.6.4. Se comprobaron imágenes JPEG HTTP 200; no implica que no puedan congelarse después. Los cuatro enlaces antiguos ensayados de Astún/Candanchú devolvieron 404 y se excluyen. La hora de consulta no se presenta como captura. Los enlaces a directorios no se contabilizan como cámaras cuya emisión haya sido validada.
 
 **Verificación de esta ampliación**
 
@@ -89,3 +89,12 @@ La copia de datos del 27/12/2026 contiene 33 fuentes: 30 disponibles y tres parc
 
 
 Revisión del 27/12/2026: Sismología con registros miniSEED reales, helicorder y comparación; última pestaña Mi cuadro de mando con 104 indicadores, 21 escenarios, hasta veinte tarjetas y dos webcams, perfiles locales y exportación JSON. RAR se incorpora al mapa radiológico conservando la fecha original y sin asignar una agregación no publicada. Hidrología permite cuatro selectores y curvas de caudal. Las ayudas de observación y mareas, tamaños de gráficos y disposición de tarjetas se han revisado. Véase [AMPLIACION_SISMICA_CUADRO.md](AMPLIACION_SISMICA_CUADRO.md) para fuentes, arquitectura, verificaciones y límites. Suite actual: 122 pruebas aprobadas.
+
+
+**Revisión 31/12/2026 · versión 1.6.5: fechas de las webcams**
+
+El recolector consulta cada cinco minutos las cabeceras de las 16 imágenes mediante HEAD, con hasta cuatro peticiones simultáneas. Si el proveedor rechaza HEAD con 405 o 501, se comprueba la imagen por GET sin guardarla. Se conserva Last-Modified como fecha del archivo, separada de la consulta y de una captura no confirmada. Una comprobación fallida conserva su última fecha válida únicamente si corresponde a la misma URL. No se renueva artificialmente al publicar otro catálogo.
+
+Cámaras, Montaña y las webcams de proximidad muestran las fechas en hora local. Se destaca como antigua una imagen cuya fecha supera una hora; el aviso indica posible congelación sin afirmar una avería. La ausencia de fecha o una comprobación fallida, antigua (más de 15 minutos) o con catálogo pendiente genera un aviso de actualización sin verificar. Una fecha reciente tampoco prueba que los píxeles cambien. No se deduce la captura de un nombre de archivo sin zona horaria, no se emplea OCR y no se mantiene un archivo de fotografías. Las renovaciones en Pages dependen de GitHub Actions y pueden retrasarse.
+
+La validación de las cabeceras obtuvo fechas válidas para las 16 cámaras; las tres imágenes de Alto Campoo seguían fechadas el 30/12/2026 y activaban el aviso. La carga visual de las 16 se comprobó en la revisión previa.
