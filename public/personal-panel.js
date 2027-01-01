@@ -51,5 +51,5 @@ window.PersonalPanel=(()=>{
  document.addEventListener('change',e=>{if(e.target.id!=='personal-camera-provider')return;cameraProvider=e.target.value;filterCameraOptions();});
  fetch(AppRuntime.url('data/camera-links.json'),{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Directorio no disponible');return r.json();}).then(data=>{if(!Array.isArray(data.items))throw Error('Directorio no reconocido');cameraLinks=data.items;cameraLinksState='ready';if(P.currentBoard==='personal')P.requestRender();}).catch(()=>{cameraLinksState='error';if(P.currentBoard==='personal')P.requestRender();});
  fetch(AppRuntime.url('data/dashboard-places.json')).then(r=>r.json()).then(data=>{places=Array.isArray(data)?data:data.items||[];if(!initialized&&P.currentBoard==='personal'&&sources.forecast?.data){state=D.addCards(state,recommended().map(r=>r.id),true);initialized=true;}render();}).catch(()=>{message='No se pudo cargar el catálogo de localidades.';render();});
- return {get state(){return state;},usePreferredPlace(id){state.placeId=id;save();if(P.currentBoard==='personal')P.requestRender();}};
+ return {get state(){return state;},get currentPlace(){return place();},usePreferredPlace(id){state.placeId=id;save();if(P.currentBoard==='personal')P.requestRender();}};
 })();

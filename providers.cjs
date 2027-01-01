@@ -35,15 +35,8 @@ function parsePuertosAscii(ascii,now=Date.now()){
  const epoch=Date.UTC(1950,0,1),values=time.map((d,i)=>({time:new Date(Math.round((epoch+d*86400000)/1000)*1000).toISOString(),value:levels[i],quality:qc[i]})).filter(p=>[1,2].includes(p.quality)&&Number.isFinite(p.value)&&Math.abs(p.value)<100&&Date.parse(p.time)<=now+60000);
  return {...tideSummary(values,now),sample:'Muestra de nivel cada 10 minutos; calidad buena o probablemente buena según el proveedor.'};
 }
-function parseAlerts(html,lastModified){
- if(!/widget-meteoadversa|component-meteoadversa|without-alerts|meteo-alert/i.test(html))throw new Error('Boletín meteorológico no reconocido');
- if(/No hay meteoalertas para los pr[oó]ximos 3 d[ií]as|No hay avisos activos/i.test(text(html)))return {items:[],confirmedNone:true,publishedAt:lastModified||null,scope:'Hoy y los próximos dos días, según la página pública de Euskalmet.'};
- // Preserve dated official text when a nonempty bulletin uses a different layout.
- const clean=text(html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,'').replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi,''));
- if(!/amarill|naranj|roj|aviso|alerta|alarma/i.test(clean))throw new Error('No se puede determinar si hay avisos');
- const level=/roja|rojo/i.test(clean)?'red':/naranja/i.test(clean)?'orange':'yellow';
- return {items:[{title:'Euskalmet publica avisos meteorológicos',level,text:clean.slice(0,20000)}],confirmedNone:false,publishedAt:lastModified||null,scope:'Boletín completo de hoy y los dos días siguientes. Comprueba zona, fecha y franja horaria en el texto oficial.'};
-}
+function parseAlerts(html,lastModified){return require('./public/weather-alerts.js').parse(html,lastModified);}
+
 function parseAirStations(raw,boundary){
  if(!Array.isArray(raw?.features))throw new Error('Catálogo de aire no reconocido');
  const items=raw.features.filter(f=>f.geometry?.type==='Point').map(f=>({id:String(f.properties?.id),name:f.properties?.name,place:f.properties?.location?.municipality,province:f.properties?.location?.county,lat:f.geometry.coordinates[1],lon:f.geometry.coordinates[0]})).filter(s=>/^\d+$/.test(s.id)&&core.insideBoundary(s.lat,s.lon,boundary));

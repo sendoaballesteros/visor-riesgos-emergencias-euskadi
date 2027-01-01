@@ -18,7 +18,7 @@ const sources={
  sea:{ttl:300000,name:'Estado de la mar · Euskalmet',url:'https://www.euskalmet.euskadi.eus/la-mar/informacion-oceano-meteorologica/'},
  tides:{ttl:300000,name:'Mareas · Puertos del Estado / EUSKOOS',url:'https://portus.puertos.es/'},
  sdr:{ttl:1800000,name:'Receptores SDR · Radio Club Foronda',url:'https://www.ea2rcf.org/RXonline/receptores.html'},
- alerts:{ttl:300000,name:'Avisos meteorológicos · Euskalmet',url:'https://www.euskalmet.euskadi.eus/vamet/meteoadversa/es/webmet00-latest.html'},
+ alerts:{ttl:300000,schemaVersion:2,name:'Avisos meteorológicos · Euskalmet',url:'https://www.euskalmet.euskadi.eus/vamet/meteoadversa/es/webmet00-latest.html'},
  flood:{ttl:86400000,name:'Zonas inundables · URA / geoEuskadi',url:'https://www.geo.euskadi.eus/geoeuskadi/rest/services/V06GIS/URA_CAS_EUS/MapServer/190?f=pjson'},
  air:{ttl:86400000,name:'Calidad del aire · Gobierno Vasco',url:'https://api.euskadi.eus/air-quality/stations'},
  quakes:{ttl:300000,name:'Sismos · SismoLive / IGN',url:'https://sismolive-api.saulcastillo.es/api/areas'},
@@ -112,7 +112,7 @@ async function resource(key,options={}){
    finally{e.refreshing=false;await save(key,e);}
  })();pending.set(key,job);try{await job;}finally{pending.delete(key);}return envelope(key,spec,e);
 }
-function envelope(key,spec,e){let data=e.data;if(data&&key==='stations')data={...data,items:data.items.filter(i=>!['C039','C001','C003'].includes(i.id))};if(data&&['cameras','sdr','sea'].includes(key)){const items=(data.items||[]).filter(i=>key==='cameras'?!!i.imageUrl:key==='sdr'?i.state==='available':!i.error&&i.measurements?.length);data={...data,items,total:items.length,warnings:key==='sdr'?[]:data.warnings};}let state=core.resourceState(e,spec.ttl);if(state.state==='available'&&data?.warnings?.length)state={state:'partial',label:'Información parcial'};return {key,source:data?.mode==='active-mixed'?'Tráfico · fuentes oficiales de Euskadi':data?.mode==='recent-reports'?'Tráfico · Open Data Euskadi':spec.name,url:data?.mode==='active-mixed'?'https://www.bizkaimove.eus/bm/inicio.html':data?.queriedUrl||spec.url,expectedIntervalMs:spec.ttl,units:spec.units||'Consultar ficha',nature:spec.nature||'observación o catálogo',official:spec.official??null,coverage:spec.coverage||'Consultar descripción de la fuente',license:spec.license||'Consultar condiciones del proveedor',fetchedAt:e.fetchedAt||null,attemptedAt:e.attemptedAt||null,nextCheckAt:new Date(Math.max(Date.parse(e.fetchedAt||0)+spec.ttl,Date.parse(e.attemptedAt||0)+(spec.minAttempt||0))).toISOString(),...state,error:e.error||null,data:data||null};}
+function envelope(key,spec,e){let data=e.data;if(data&&key==='stations')data={...data,items:data.items.filter(i=>!['C039','C001','C003'].includes(i.id))};if(data&&['cameras','sdr','sea'].includes(key)){const items=(data.items||[]).filter(i=>key==='cameras'?!!i.imageUrl:key==='sdr'?i.state==='available':!i.error&&i.measurements?.length);data={...data,items,total:items.length,warnings:key==='sdr'?[]:data.warnings};}let state=core.resourceState(e,spec.ttl);if(state.state==='available'&&data?.warnings?.length)state={state:'partial',label:'Información parcial'};const result={key,source:data?.mode==='active-mixed'?'Tráfico · fuentes oficiales de Euskadi':data?.mode==='recent-reports'?'Tráfico · Open Data Euskadi':spec.name,url:data?.mode==='active-mixed'?'https://www.bizkaimove.eus/bm/inicio.html':data?.queriedUrl||spec.url,expectedIntervalMs:spec.ttl,units:spec.units||'Consultar ficha',nature:spec.nature||'observación o catálogo',official:spec.official??null,coverage:spec.coverage||'Consultar descripción de la fuente',license:spec.license||'Consultar condiciones del proveedor',fetchedAt:e.fetchedAt||null,attemptedAt:e.attemptedAt||null,nextCheckAt:new Date(Math.max(Date.parse(e.fetchedAt||0)+spec.ttl,Date.parse(e.attemptedAt||0)+(spec.minAttempt||0))).toISOString(),...state,error:e.error||null,data:data||null};return key==='alerts'?require('./public/weather-alerts.js').assess(result):result;}
 function madridParts(){return Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Madrid',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()).filter(p=>p.type!=='literal').map(p=>[p.type,p.value]));}
 async function station(id){
  await resource('stations');const item=load('stations').data?.items.find(s=>s.id===id);if(!item)throw Object.assign(new Error('Estación no encontrada'),{code:404});
@@ -164,6 +164,7 @@ for(const key of ['fire','esalert','segments','radiation']){delete sources[key];
 require('./radiation.cjs').register({sources,loaders,getRemote,boundary});
 require('./rar.cjs').register({sources,loaders,getRemote,boundary});
 require('./storms.cjs').register({sources,loaders,getRemote});
+require('./official-warnings.cjs').register({sources,loaders,getRemote,pool});
 const seismic=require('./seismic.cjs').register({sources,loaders,resource,load,getRemote,pool,boundary});
 require('./coastal.cjs').register({sources,loaders,getRemote});
 require('./portus.cjs').register({sources,loaders,getRemote,load,pool});

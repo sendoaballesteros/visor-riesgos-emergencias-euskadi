@@ -272,3 +272,5 @@ Revisión del 28/12/2026: localidad preferida compartida por cabecera, cuadro de
 
 
 Revisión posterior del 28/12/2026: vuelos de Bilbao/Loiu integrados con el módulo gratuito de Flightera y fecha de actualización del panel diferenciada de la consulta; línea Ahora en el gráfico del día civil; cabecera Reducir/Ampliar; X para quitar cámaras previsualizadas. Fuentes, condiciones y comprobaciones en [VUELOS_CABECERA_CAMARAS.md](VUELOS_CABECERA_CAMARAS.md).
+
+Avisos meteorológicos por zonas: AEMET, distribuidos por el canal Atom y CAP público de Meteoalarm; cartografía de nueve zonas obtenida directamente de AEMET. Fuente seleccionable y desactivada por defecto. Conserva emisión, vigencia, consulta y textos originales; las consultas fallidas o de diez minutos o más se indican y no colorean el mapa. Revisión automática cada cinco minutos, sujeta a la disponibilidad del colector. Condiciones equivalentes a CC BY 4.0 con requisitos adicionales de Meteoalarm. Cobertura, atribución, limitaciones y validación en [Avisos por zonas](VALORACION_MAPA_AVISOS_METEOROLOGICOS.md).

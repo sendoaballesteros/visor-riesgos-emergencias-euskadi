@@ -9,6 +9,8 @@ Bibliotecas incluidas:
 - Leaflet 1.9.4: BSD-2-Clause, [aviso incluido](public/vendor/LEAFLET-LICENSE.txt).
 - SunCalc 1.9.0: BSD-2-Clause, [aviso incluido](public/vendor/SUNCALC-LICENSE.txt).
 - Astronomy Engine 2.1.19: MIT, [aviso incluido](public/vendor/ASTRONOMY-LICENSE.txt).
+- qrcode-generator 2.0.4: MIT, Kazuhiko Arase, [aviso incluido](public/vendor/QRCODE-GENERATOR-LICENSE.txt). [Código original](https://github.com/kazuhikoarase/qrcode-generator/tree/83b7e8fe3fddd3b0368dbafd6ce56995bd25e3c8/js); copia local sin modificar, SHA-256 `79ec86f82856005b1c887905cfccfcfbec3821ca61c7fd5a952faa5f778f791c`.
+- html2canvas 1.4.1: MIT, Niklas von Hertzen, [aviso incluido](public/vendor/HTML2CANVAS-LICENSE.txt). [Código original](https://github.com/niklasvh/html2canvas/tree/v1.4.1); distribución de npm sin modificar, SHA-256 `e87e550794322e574a1fda0c1549a3c70dae5a93d9113417a429016838eab8cb`.
 
 Cada proveedor conserva sus condiciones. La posibilidad técnica de consultar una URL no acredita por sí sola el derecho de redistribución, la ausencia de límites de uso o la estabilidad del servicio. Véase [FUENTES.md](FUENTES.md).
 
@@ -19,3 +21,5 @@ Seisplotjs 3.3.1: MIT, copyright Philip Crotwell, 2015. Se conserva el aviso en 
 
 Productos de Tormentas: imágenes oficiales de Euskalmet / Gobierno Vasco / LINET y actividad óptica LI de EUMETSAT, mostradas directamente desde sus servicios públicos con atribución. No se asigna a estas imágenes la licencia del código original ni se redistribuye una base de impactos. Véase TORMENTAS_Y_AJUSTES.md.
 
+
+Avisos de AEMET distribuidos por EUMETNET – MeteoAlarm: condiciones equivalentes a CC BY 4.0 con requisitos adicionales del [apartado 5 de sus condiciones](https://meteoalarm.org/en/live/page/terms-and-conditions). Se conservan emisor, emisión, vigencia y texto original, con enlace y aviso de posibles retrasos. Cartografía de zonas Meteoalerta © AEMET: uso y reproducción autorizados citando a AEMET. La geometría se convierte a WGS84 sin simplificar. Fuentes, condiciones y límites en [Avisos por zonas](VALORACION_MAPA_AVISOS_METEOROLOGICOS.md).

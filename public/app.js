@@ -22,7 +22,7 @@ let tileErrors=0;
 function setBase(value){tileErrors=0;for(const layer of Object.values(tiles))if(map.hasLayer(layer))map.removeLayer(layer);if(value==='callejero')tiles.KARTO.addTo(map);else tiles.ORTO.addTo(map);if(value==='hibrido')tiles.HIBRIDO.addTo(map);$('#map-notice').hidden=true;}
 setBase('callejero');
 for(const key of Object.keys(visible))layers[key]=L.layerGroup().addTo(map);
-fetch(AppRuntime.url('data/euskadi.geojson')).then(r=>r.json()).then(data=>{L.geoJSON(data,{pane:'boundary',style:{color:'#527d73',weight:1.6,opacity:.6,fillOpacity:.015,dashArray:'5 6'},interactive:false}).addTo(map);map.fitBounds(L.geoJSON(data).getBounds(),{padding:innerWidth<760?[12,25]:[35,30]});}).catch(()=>showMapNotice('No se ha podido cargar el límite de Euskadi.'));
+fetch(AppRuntime.url('data/euskadi.geojson')).then(r=>r.json()).then(data=>{L.geoJSON(data,{pane:'boundary',style:{color:'#527d73',weight:1.6,opacity:.6,fillOpacity:.015,dashArray:'5 6'},interactive:false}).addTo(map);if(!window.SharedViewSession?.incoming?.state)map.fitBounds(L.geoJSON(data).getBounds(),{padding:innerWidth<760?[12,25]:[35,30]});}).catch(()=>showMapNotice('No se ha podido cargar el límite de Euskadi.'));
 const dismissedMapNotices=new Set();
 function showMapNotice(text){$('#map-notice-text').textContent=text;$('#map-notice').hidden=dismissedMapNotices.has(text);}
 $('#map-notice-close').addEventListener('click',()=>{dismissedMapNotices.add($('#map-notice-text').textContent);$('#map-notice').hidden=true;});
@@ -133,7 +133,7 @@ async function refresh(manual=false){
  }));loading=false;$('#refresh').disabled=false;renderSources();for(const m of markerRegistry)if(m.marker.isPopupOpen?.())m.marker.fire('popupopen');window.dispatchEvent(new CustomEvent('map-refreshed',{detail:{at:Date.now(),manual}}));
 }
 function toggleRadio(show){if(show)window.Platform?.board('comms');}
-function goPlace(key){const p=places[key];map.setView([p.lat,p.lon],p.zoom);$$('[data-place]').forEach(b=>b.classList.toggle('selected',b.dataset.place===key));}
+function goPlace(key){const p=places[key];map.setView([p.lat,p.lon],p.zoom);$('[data-place]').forEach(b=>b.classList.toggle('selected',b.dataset.place===key));window.dispatchEvent(new CustomEvent('map-place-selected',{detail:{id:key}}));}
 function normalize(s){return String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();}
 function searchResults(q){const entries=[...Object.entries(places).map(([id,p])=>({...p,place:id})),...markerRegistry];return entries.filter(p=>normalize(p.name).includes(normalize(q))).slice(0,7);}
 function selectSearch(p){$('#search-results').hidden=true;$('#search').value=p.name;if(p.place)return goPlace(p.place);visible[p.key]=true;const check=$(`[data-layer="${p.key}"]`);if(check)check.checked=true;applyVisibility();map.setView([p.lat,p.lon],13);p.marker.openPopup();}

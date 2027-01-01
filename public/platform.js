@@ -1,8 +1,8 @@
 'use strict';
 window.Platform=(()=>{
  let saved={};try{saved=JSON.parse(localStorage.getItem('euskadi-observa.preferences.v1')||'{}');}catch{}
- const prefs=InitialState.startup(saved);
- const persist=()=>{try{localStorage.setItem('euskadi-observa.preferences.v1',JSON.stringify(prefs));}catch{}};
+ const prefs=InitialState.startup(saved);window.SharedViewSession?.capture(prefs);
+ const persist=()=>{try{localStorage.setItem('euskadi-observa.preferences.v1',JSON.stringify(window.SharedViewSession?.persisted(prefs)||prefs));}catch{}};
  function reset(){if(window.ResetOptions){ResetOptions.open();return;}try{InitialState.resetStorage(localStorage);}catch{}history.scrollRestoration='manual';window.scrollTo(0,0);location.reload();}
  const moduleList=[['map','Mapa'],['overview','Situación'],['weather','Meteorología'],['hydrology','Hidrología'],['tides','Mareas'],['coast','Costa'],['mountain','Montaña'],['fires','Incendios'],['environment','Ambiente'],['radiation','Radiación'],['traffic','Tráfico'],['mobility','Movilidad'],['emergency','Salud'],['comms','Comunicaciones'],['cameras','Cámaras'],['astronomy','Astronomía'],['alerts','Centro de alertas'],['settings','Preferencias'],['about','Acerca de']];
  const additions={forecast:['Predicción horaria y UVI','https://open-meteo.com/en/docs'],marine:['Predicción costera y mareas','https://open-meteo.com/en/docs/marine-weather-api'],mesh:['Meshtastic · nodos publicados','https://meshmap.net/'],heat:['Focos de calor · NASA FIRMS','https://firms.modaps.eosdis.nasa.gov/'],v16:['Balizas V16 publicadas','https://nap.dgt.es/'],dea:['Registro de desfibriladores','https://www.geo.euskadi.eus/desfibriladores-externos-automatizados-de-euskadi/webgeo00-dataset/es/'],radiation:['Radiación ambiental diaria · Gobierno Vasco','https://www.euskadi.eus/web01-a2indust/es/ad31aVigilanciaWar?locale=es'],esalert:['ES-Alert · disponibilidad de monitorización','https://ran-vmap.proteccioncivil.es/'],segments:['Tráfico por segmentos','https://opendata.euskadi.eus/api-traffic/?api=traffic'],spaceScales:['Escalas y avisos NOAA','https://www.swpc.noaa.gov/'],approaches:['Aproximaciones de asteroides · CNEOS','https://cneos.jpl.nasa.gov/']};
@@ -34,13 +34,13 @@ window.Platform=(()=>{
  const scopeBox=document.createElement('div');scopeBox.className='scope-control';scopeBox.innerHTML='<label for="territory-scope">Entorno de seguimiento</label><select id="territory-scope"><option value="0">Solo Euskadi</option><option value="50">Euskadi + 50 km</option><option value="150">Euskadi + 150 km</option><option value="300">Euskadi + 300 km</option></select><small>Según cobertura de cada fuente. Los inventarios locales conservan su ámbito.</small>';$('.search-wrap').after(scopeBox);$('#territory-scope').value=String(prefs.scope);
  const privacyNote=document.createElement('p');privacyNote.className='static-notice';privacyNote.hidden=true;privacyNote.textContent='Actualización cada cinco minutos con el visor abierto. El radar y el respaldo de avisos recientes de tráfico admiten consulta directa. Los archivos de GitHub pueden retrasarse: comprueba la hora del dato y de su consulta en cada fuente.';$('#map').parentElement.append(privacyNote);
  const notices=$('#floating-alerts');for(const old of notices.children)old.dataset.legacyNotice='true';document.body.append(notices);document.documentElement.classList.add('platform-active');
- const sizing=new ResizeObserver(()=>{document.documentElement.style.setProperty('--header-height',h.offsetHeight+'px');document.documentElement.style.setProperty('--footer-height',footer.offsetHeight+'px');if(!dashboard.hidden)return;map.invalidateSize({pan:false});});sizing.observe(h);sizing.observe(footer);
+ const sizing=new ResizeObserver(()=>{document.documentElement.style.setProperty('--header-height',h.offsetHeight+'px');document.documentElement.style.setProperty('--footer-height',footer.offsetHeight+'px');if(!dashboard.hidden)return;map.invalidateSize({pan:true,animate:false});});sizing.observe(h);sizing.observe(footer);
  let currentBoard='map',renderQueued=false,geoposition=null;
  function board(id,options={}){
   if(id==='resources')id='emergency';
   if(!moduleList.some(m=>m[0]===id))id='map';currentBoard=id;prefs.board=id;persist();window.RadarPanel?.sync();
   $('.workspace').hidden=id!=='map';dashboard.hidden=id==='map';$$('[data-board]').forEach(b=>b.classList.toggle('active',b.dataset.board===id));
-  if(id==='astronomy')window.WeatherLocations?.ensure(prefs.astronomyCity||'bilbao');if(id!=='map')map.closePopup();if(id==='map'){requestAnimationFrame(()=>map.invalidateSize({pan:false}));return;}
+  if(id==='astronomy')window.WeatherLocations?.ensure(prefs.astronomyCity||'bilbao');if(id!=='map')map.closePopup();if(id==='map'){requestAnimationFrame(()=>{map.invalidateSize({pan:true,animate:false});window.dispatchEvent(new Event('map-view-ready'));});return;}
   if(dashboard.contains($('#radio-panel')))radioStorage.append($('#radio-panel'));const view=window.BoardViews?.[id];dashboard.innerHTML=view?view():`<div class="dashboard-heading"><h2>${esc(moduleList.find(m=>m[0]===id)[1])}</h2><p>El módulo está cargando las fuentes disponibles.</p></div>`;
   if(options.focus!==false)dashboard.scrollTop=0;window.BoardViews?.afterRender?.(id);
  }

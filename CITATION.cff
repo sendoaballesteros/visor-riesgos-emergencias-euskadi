@@ -3,8 +3,8 @@ message: "Para citar Euskadi Observa, utilice el DOI general de todas las versio
 type: software
 license: MIT
 title: "Euskadi Observa: Visor interactivo de riesgos y emergencias de Euskadi"
-version: "1.7.2"
-date-released: "2026-12-31"
+version: "1.8.0"
+date-released: "2027-01-01"
 repository-code: "https://github.com/sendoaballesteros/visor-riesgos-emergencias-euskadi"
 url: "https://sendoaballesteros.github.io/visor-riesgos-emergencias-euskadi/"
 abstract: "Visor informativo, académico y divulgativo de riesgos, emergencias y comunicaciones para Euskadi y su entorno. No es un sistema oficial ni un recurso operativo certificado."
